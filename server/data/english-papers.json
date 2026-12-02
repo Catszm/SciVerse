@@ -1,0 +1,782 @@
+[
+  {
+    "id": "g7-reading-1",
+    "grade": 7,
+    "title": "阅读理解 · 校园与社会",
+    "kind": "阅读理解",
+    "passage": "Mia is a new student at Green School. She walks to school with her brother at seven thirty. Her favourite subject is science because she likes asking questions. On Tuesday afternoons, she works in the school garden. She waters the plants and writes their names in a small notebook. She wants to grow tomatoes for the school kitchen.",
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "How does Mia go to school?",
+        "options": [
+          "On foot.",
+          "By bus.",
+          "By bike.",
+          "By car."
+        ],
+        "answer": 0,
+        "explanation": "walks to school 表示步行上学。"
+      },
+      {
+        "id": "2",
+        "prompt": "Why does she like science?",
+        "options": [
+          "Her brother teaches it.",
+          "She likes asking questions.",
+          "It is always easy.",
+          "She has no homework."
+        ],
+        "answer": 1,
+        "explanation": "原因位于 because 后。"
+      },
+      {
+        "id": "3",
+        "prompt": "When does she work in the garden?",
+        "options": [
+          "Every morning.",
+          "On Mondays.",
+          "On Tuesday afternoons.",
+          "At weekends."
+        ],
+        "answer": 2,
+        "explanation": "时间信息为 On Tuesday afternoons。"
+      },
+      {
+        "id": "4",
+        "prompt": "What does she want to grow?",
+        "options": [
+          "Flowers.",
+          "Trees.",
+          "Rice.",
+          "Tomatoes."
+        ],
+        "answer": 3,
+        "explanation": "末句说明她想种番茄。"
+      }
+    ],
+    "source": "SciVerse 原创练习，非官方教材或真题",
+    "published": true
+  },
+  {
+    "id": "g8-reading-1",
+    "grade": 8,
+    "title": "阅读理解 · 校园与社会",
+    "kind": "阅读理解",
+    "passage": "Last spring, our class planned a book exchange. At first, we wanted to sell old books and buy new ones. Then Leo suggested exchanging them instead. We put a table near the library and asked students to bring books they had finished. More than eighty students joined us. No one paid any money, but everyone went home with a different book. We learned that sharing can make a small collection useful to many people.",
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "What was the original plan?",
+        "options": [
+          "Exchange notebooks.",
+          "Sell old books.",
+          "Build a library.",
+          "Buy a table."
+        ],
+        "answer": 1,
+        "explanation": "At first 引出最初卖旧书的计划。"
+      },
+      {
+        "id": "2",
+        "prompt": "Who suggested exchanging books?",
+        "options": [
+          "The writer.",
+          "The librarian.",
+          "Leo.",
+          "Eighty teachers."
+        ],
+        "answer": 2,
+        "explanation": "Leo suggested exchanging them instead。"
+      },
+      {
+        "id": "3",
+        "prompt": "How much did students pay?",
+        "options": [
+          "Nothing.",
+          "Eighty yuan.",
+          "Ten yuan.",
+          "Different prices."
+        ],
+        "answer": 0,
+        "explanation": "No one paid any money。"
+      },
+      {
+        "id": "4",
+        "prompt": "What is the main idea?",
+        "options": [
+          "New books are always better.",
+          "Libraries need bigger tables.",
+          "Reading must cost money.",
+          "Sharing helps more people use resources."
+        ],
+        "answer": 3,
+        "explanation": "末句总结共享使小小的藏书惠及更多人。"
+      }
+    ],
+    "source": "SciVerse 原创练习，非官方教材或真题",
+    "published": true
+  },
+  {
+    "id": "g9-reading-1",
+    "grade": 9,
+    "title": "阅读理解 · 校园与社会",
+    "kind": "阅读理解",
+    "passage": "When a town introduced a repair cafe, some residents doubted its value. Why repair a cheap lamp when a new one is easy to buy? Volunteers offered a different answer. They taught visitors to identify simple problems and replace damaged parts safely. In six months, the cafe helped keep hundreds of objects out of the waste stream. More importantly, people began to question the habit of replacing everything. The project did not solve every environmental problem, but it showed how practical skills could support a change in attitudes.",
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "Why did some residents doubt the cafe?",
+        "options": [
+          "It sold expensive coffee.",
+          "Buying replacements seemed easier.",
+          "It had no volunteers.",
+          "It refused lamps."
+        ],
+        "answer": 1,
+        "explanation": "疑问句指出买新的很容易，因此怀疑维修价值。"
+      },
+      {
+        "id": "2",
+        "prompt": "What did volunteers do?",
+        "options": [
+          "Sold every object.",
+          "Collected money only.",
+          "Taught practical repair skills.",
+          "Replaced all town services."
+        ],
+        "answer": 2,
+        "explanation": "identify problems 和 replace parts 是具体维修技能。"
+      },
+      {
+        "id": "3",
+        "prompt": "What was more important than reducing waste?",
+        "options": [
+          "Changing attitudes towards replacement.",
+          "Making lamps cheaper.",
+          "Opening hundreds of cafes.",
+          "Avoiding all technology."
+        ],
+        "answer": 0,
+        "explanation": "More importantly 引出人们开始反思随意替换的习惯。"
+      },
+      {
+        "id": "4",
+        "prompt": "Which title fits best?",
+        "options": [
+          "A Town Without Waste",
+          "Why Cheap Lamps Fail",
+          "The End of Shopping",
+          "Repairing Objects, Rethinking Habits"
+        ],
+        "answer": 3,
+        "explanation": "标题应兼顾维修行动与观念转变，不夸大为完全解决问题。"
+      }
+    ],
+    "source": "SciVerse 原创练习，非官方教材或真题",
+    "published": true
+  },
+  {
+    "id": "g7-reading-2",
+    "grade": 7,
+    "title": "阅读理解 · 信息提取与推断",
+    "kind": "阅读理解",
+    "passage": "Community Sports Day\nSaturday, 9:00 a.m. to 12:00 noon\nPlace: River Park\nActivities: football, running and a family walking game\nBring: water and a hat\nStudents under twelve must come with an adult. Entry is free. Please do not bring pets.",
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "Where is the event?",
+        "options": [
+          "River Park.",
+          "Green School.",
+          "The library.",
+          "A sports shop."
+        ],
+        "answer": 0,
+        "explanation": "通知的 Place 标明地点。"
+      },
+      {
+        "id": "2",
+        "prompt": "How long does it last?",
+        "options": [
+          "Two hours.",
+          "Three hours.",
+          "Four hours.",
+          "All day."
+        ],
+        "answer": 1,
+        "explanation": "上午九点到中午十二点共三小时。"
+      },
+      {
+        "id": "3",
+        "prompt": "What should visitors bring?",
+        "options": [
+          "Pets.",
+          "Books.",
+          "Water and a hat.",
+          "A football ticket."
+        ],
+        "answer": 2,
+        "explanation": "Bring 一栏列出水和帽子。"
+      },
+      {
+        "id": "4",
+        "prompt": "Who needs an adult?",
+        "options": [
+          "All teachers.",
+          "Every visitor.",
+          "Only parents.",
+          "Students under twelve."
+        ],
+        "answer": 3,
+        "explanation": "通知明确要求十二岁以下学生由成人陪同。"
+      }
+    ],
+    "source": "SciVerse 原创练习，非官方教材或真题",
+    "published": true
+  },
+  {
+    "id": "g8-reading-2",
+    "grade": 8,
+    "title": "阅读理解 · 信息提取与推断",
+    "kind": "阅读理解",
+    "passage": "Dear Ben,\nYou asked whether I enjoyed the mountain trip. The first day was rainy, so we stayed inside and studied a map. The next morning, the weather cleared. Our guide chose a shorter route because the ground was still wet. We saw birds beside a quiet lake and returned before sunset. I did not reach the highest point, but I learned that a good trip is not a competition.\nYours, Amy",
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "Why did they stay inside on day one?",
+        "options": [
+          "They lost a map.",
+          "It was raining.",
+          "The lake was closed.",
+          "Amy felt hungry."
+        ],
+        "answer": 1,
+        "explanation": "首日下雨，因此在室内。"
+      },
+      {
+        "id": "2",
+        "prompt": "Why choose a shorter route?",
+        "options": [
+          "To win a race.",
+          "To avoid birds.",
+          "The ground was wet.",
+          "They disliked lakes."
+        ],
+        "answer": 2,
+        "explanation": "because 引导原因，路面仍湿。"
+      },
+      {
+        "id": "3",
+        "prompt": "When did they return?",
+        "options": [
+          "Before sunset.",
+          "At midnight.",
+          "The following week.",
+          "After sunrise on day three."
+        ],
+        "answer": 0,
+        "explanation": "原文明确 returned before sunset。"
+      },
+      {
+        "id": "4",
+        "prompt": "What did Amy learn?",
+        "options": [
+          "Always climb highest.",
+          "Never read maps.",
+          "Rain ruins every trip.",
+          "Enjoying a trip matters more than competing."
+        ],
+        "answer": 3,
+        "explanation": "末句 not a competition 体现对旅行意义的理解。"
+      }
+    ],
+    "source": "SciVerse 原创练习，非官方教材或真题",
+    "published": true
+  },
+  {
+    "id": "g9-reading-2",
+    "grade": 9,
+    "title": "阅读理解 · 信息提取与推断",
+    "kind": "阅读理解",
+    "passage": "A school compared two revision methods. One group reread a chapter three times in one evening. Another group answered questions on three separate days. A week later, the second group remembered more. However, the groups were small, and students chose their own method. The results therefore suggest that spaced practice may help, but they do not prove that it works equally well for everyone. A larger study with randomly assigned groups would provide stronger evidence.",
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "What did the second group do?",
+        "options": [
+          "Read once and stop.",
+          "Answer questions on separate days.",
+          "Avoid revision.",
+          "Choose the first method."
+        ],
+        "answer": 1,
+        "explanation": "第二组在分开的三天回答问题。"
+      },
+      {
+        "id": "2",
+        "prompt": "When was memory checked?",
+        "options": [
+          "That evening.",
+          "Three months later.",
+          "A week later.",
+          "Before revision."
+        ],
+        "answer": 2,
+        "explanation": "时间提示 A week later。"
+      },
+      {
+        "id": "3",
+        "prompt": "What limits the conclusion?",
+        "options": [
+          "Small groups and self-selection.",
+          "Too many random groups.",
+          "No students participated.",
+          "Both groups used identical methods."
+        ],
+        "answer": 0,
+        "explanation": "人数少且自主选方法，不能排除其他因素。"
+      },
+      {
+        "id": "4",
+        "prompt": "What is the writer’s attitude?",
+        "options": [
+          "Certain that one method always works.",
+          "Against all studies.",
+          "Uninterested in evidence.",
+          "Positive but cautious."
+        ],
+        "answer": 3,
+        "explanation": "承认可能有效，也明确证据限制，态度积极而审慎。"
+      }
+    ],
+    "source": "SciVerse 原创练习，非官方教材或真题",
+    "published": true
+  },
+  {
+    "id": "g7-grammar",
+    "grade": 7,
+    "title": "语法综合 · 核心结构",
+    "kind": "语法综合",
+    "passage": "根据句意与语法选择最佳答案。",
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "My sister ___ to school by bus every day.",
+        "options": [
+          "go",
+          "goes",
+          "going",
+          "went"
+        ],
+        "answer": 1,
+        "explanation": "一般现在时中，第三人称单数主语用 goes。"
+      },
+      {
+        "id": "2",
+        "prompt": "There ___ two books on the desk.",
+        "options": [
+          "is",
+          "be",
+          "are",
+          "am"
+        ],
+        "answer": 2,
+        "explanation": "there be 结构与复数 two books 一致。"
+      },
+      {
+        "id": "3",
+        "prompt": "This is ___ orange.",
+        "options": [
+          "a",
+          "an",
+          "the a",
+          "/"
+        ],
+        "answer": 1,
+        "explanation": "orange 以元音音素开头，使用 an。"
+      },
+      {
+        "id": "4",
+        "prompt": "We have English ___ Monday.",
+        "options": [
+          "in",
+          "at",
+          "on",
+          "to"
+        ],
+        "answer": 2,
+        "explanation": "具体星期前使用 on。"
+      },
+      {
+        "id": "5",
+        "prompt": "___ do you like music? Because it is relaxing.",
+        "options": [
+          "Why",
+          "Where",
+          "Who",
+          "When"
+        ],
+        "answer": 0,
+        "explanation": "用 Why 提问原因，与 Because 对应。"
+      }
+    ],
+    "source": "SciVerse 原创练习，非官方教材或真题",
+    "published": true
+  },
+  {
+    "id": "g7-cloze",
+    "grade": 7,
+    "title": "完形填空 · 合作解决问题",
+    "kind": "完形填空",
+    "passage": "Our class wanted to make the school cleaner. At first, everyone worked (1) ___. We did not finish much. Then our teacher asked us to make a (2) ___. Some students collected paper while others cleaned tables. We listened to one another and (3) ___ ideas. By the end of the afternoon, the room looked much better. We learned that working together can turn a difficult task into a (4) ___ one.",
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "第 (1) 空",
+        "options": [
+          "alone",
+          "together",
+          "happily together",
+          "in groups"
+        ],
+        "answer": 0,
+        "explanation": "后文转向分工合作，与一开始独自做事形成对比。"
+      },
+      {
+        "id": "2",
+        "prompt": "第 (2) 空",
+        "options": [
+          "noise",
+          "plan",
+          "mistake",
+          "wish only"
+        ],
+        "answer": 1,
+        "explanation": "老师要求制定计划，后文列出具体分工。"
+      },
+      {
+        "id": "3",
+        "prompt": "第 (3) 空",
+        "options": [
+          "hid",
+          "forgot",
+          "shared",
+          "lost"
+        ],
+        "answer": 2,
+        "explanation": "倾听彼此并分享想法，使用 shared。"
+      },
+      {
+        "id": "4",
+        "prompt": "第 (4) 空",
+        "options": [
+          "harder",
+          "dangerous",
+          "hopeless",
+          "manageable"
+        ],
+        "answer": 3,
+        "explanation": "合作让困难任务变得可处理，manageable 表示可应对的。"
+      }
+    ],
+    "source": "SciVerse 原创练习，非官方教材或真题",
+    "published": true
+  },
+  {
+    "id": "g7-writing",
+    "grade": 7,
+    "title": "书面表达 · 我的学习与行动",
+    "kind": "书面表达",
+    "passage": "Write 50–70 words about your school day. Include when you go to school, a subject you enjoy, and an activity after school.",
+    "questions": [],
+    "source": "SciVerse 原创练习，非官方教材或真题",
+    "published": true,
+    "rubric": "自评检查：回应全部要点；段落顺序清晰；时态与主谓一致；拼写标点正确。开放写作不自动判定标准分，可交给学习助手获取建议。",
+    "sample": "I usually walk to school at half past seven. Science is my favourite subject because I enjoy learning how things work. After school, I often play basketball with my friends. On rainy days, I read in the library. These activities make my school day interesting and help me learn something new."
+  },
+  {
+    "id": "g8-grammar",
+    "grade": 8,
+    "title": "语法综合 · 核心结构",
+    "kind": "语法综合",
+    "passage": "根据句意与语法选择最佳答案。",
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "I ___ my grandparents last weekend.",
+        "options": [
+          "visit",
+          "visited",
+          "am visiting",
+          "visits"
+        ],
+        "answer": 1,
+        "explanation": "last weekend 对应一般过去时。"
+      },
+      {
+        "id": "2",
+        "prompt": "If it rains tomorrow, we ___ at home.",
+        "options": [
+          "stayed",
+          "stay",
+          "will stay",
+          "staying"
+        ],
+        "answer": 2,
+        "explanation": "真实条件句主将从现。"
+      },
+      {
+        "id": "3",
+        "prompt": "Tom is ___ than he was last year.",
+        "options": [
+          "tall",
+          "taller",
+          "tallest",
+          "the tallest"
+        ],
+        "answer": 1,
+        "explanation": "than 提示比较级 taller。"
+      },
+      {
+        "id": "4",
+        "prompt": "While I ___, the phone rang.",
+        "options": [
+          "read",
+          "am reading",
+          "was reading",
+          "will read"
+        ],
+        "answer": 2,
+        "explanation": "过去进行中的动作被一般过去时动作打断。"
+      },
+      {
+        "id": "5",
+        "prompt": "You ___ wear a helmet when riding here.",
+        "options": [
+          "must",
+          "mustn’t",
+          "can’t",
+          "needn’t"
+        ],
+        "answer": 0,
+        "explanation": "此处表达必须戴头盔。"
+      }
+    ],
+    "source": "SciVerse 原创练习，非官方教材或真题",
+    "published": true
+  },
+  {
+    "id": "g8-cloze",
+    "grade": 8,
+    "title": "完形填空 · 合作解决问题",
+    "kind": "完形填空",
+    "passage": "Our class wanted to make the school cleaner. At first, everyone worked (1) ___. We did not finish much. Then our teacher asked us to make a (2) ___. Some students collected paper while others cleaned tables. We listened to one another and (3) ___ ideas. By the end of the afternoon, the room looked much better. We learned that working together can turn a difficult task into a (4) ___ one.",
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "第 (1) 空",
+        "options": [
+          "alone",
+          "together",
+          "happily together",
+          "in groups"
+        ],
+        "answer": 0,
+        "explanation": "后文转向分工合作，与一开始独自做事形成对比。"
+      },
+      {
+        "id": "2",
+        "prompt": "第 (2) 空",
+        "options": [
+          "noise",
+          "plan",
+          "mistake",
+          "wish only"
+        ],
+        "answer": 1,
+        "explanation": "老师要求制定计划，后文列出具体分工。"
+      },
+      {
+        "id": "3",
+        "prompt": "第 (3) 空",
+        "options": [
+          "hid",
+          "forgot",
+          "shared",
+          "lost"
+        ],
+        "answer": 2,
+        "explanation": "倾听彼此并分享想法，使用 shared。"
+      },
+      {
+        "id": "4",
+        "prompt": "第 (4) 空",
+        "options": [
+          "harder",
+          "dangerous",
+          "hopeless",
+          "manageable"
+        ],
+        "answer": 3,
+        "explanation": "合作让困难任务变得可处理，manageable 表示可应对的。"
+      }
+    ],
+    "source": "SciVerse 原创练习，非官方教材或真题",
+    "published": true
+  },
+  {
+    "id": "g8-writing",
+    "grade": 8,
+    "title": "书面表达 · 我的学习与行动",
+    "kind": "书面表达",
+    "passage": "Write 70–90 words about a time you worked with others to solve a problem. Explain the problem, your actions and what you learned.",
+    "questions": [],
+    "source": "SciVerse 原创练习，非官方教材或真题",
+    "published": true,
+    "rubric": "自评检查：回应全部要点；段落顺序清晰；时态与主谓一致；拼写标点正确。开放写作不自动判定标准分，可交给学习助手获取建议。",
+    "sample": "Last month, our group had to prepare a class poster. At first, we disagreed about the design and made little progress. Then we listed our ideas and divided the work. I wrote the introduction while my friends drew pictures. We checked the poster together before handing it in. The experience taught me that listening and planning are as important as working hard."
+  },
+  {
+    "id": "g9-grammar",
+    "grade": 9,
+    "title": "语法综合 · 核心结构",
+    "kind": "语法综合",
+    "passage": "根据句意与语法选择最佳答案。",
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "The bridge ___ in 2010.",
+        "options": [
+          "built",
+          "was built",
+          "is building",
+          "has built"
+        ],
+        "answer": 1,
+        "explanation": "桥是被建造的，时间为过去，使用过去时被动。"
+      },
+      {
+        "id": "2",
+        "prompt": "I wonder ___ tomorrow.",
+        "options": [
+          "whether he will come",
+          "will he come",
+          "whether will he come",
+          "does he come"
+        ],
+        "answer": 0,
+        "explanation": "宾语从句用陈述语序，tomorrow 对应将来时。"
+      },
+      {
+        "id": "3",
+        "prompt": "This is the book ___ helped me most.",
+        "options": [
+          "who",
+          "where",
+          "that",
+          "when"
+        ],
+        "answer": 2,
+        "explanation": "先行词 book 为物，定语从句缺主语，使用 that。"
+      },
+      {
+        "id": "4",
+        "prompt": "She ___ here for five years.",
+        "options": [
+          "lives",
+          "lived",
+          "has lived",
+          "will live"
+        ],
+        "answer": 2,
+        "explanation": "for five years 与现在完成时连用表达持续。"
+      },
+      {
+        "id": "5",
+        "prompt": "If I ___ more time, I would join you.",
+        "options": [
+          "have",
+          "had",
+          "will have",
+          "am having"
+        ],
+        "answer": 1,
+        "explanation": "对现在情况的假设，if 从句用过去式。"
+      }
+    ],
+    "source": "SciVerse 原创练习，非官方教材或真题",
+    "published": true
+  },
+  {
+    "id": "g9-cloze",
+    "grade": 9,
+    "title": "完形填空 · 合作解决问题",
+    "kind": "完形填空",
+    "passage": "Our class wanted to make the school cleaner. At first, everyone worked (1) ___. We did not finish much. Then our teacher asked us to make a (2) ___. Some students collected paper while others cleaned tables. We listened to one another and (3) ___ ideas. By the end of the afternoon, the room looked much better. We learned that working together can turn a difficult task into a (4) ___ one.",
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "第 (1) 空",
+        "options": [
+          "alone",
+          "together",
+          "happily together",
+          "in groups"
+        ],
+        "answer": 0,
+        "explanation": "后文转向分工合作，与一开始独自做事形成对比。"
+      },
+      {
+        "id": "2",
+        "prompt": "第 (2) 空",
+        "options": [
+          "noise",
+          "plan",
+          "mistake",
+          "wish only"
+        ],
+        "answer": 1,
+        "explanation": "老师要求制定计划，后文列出具体分工。"
+      },
+      {
+        "id": "3",
+        "prompt": "第 (3) 空",
+        "options": [
+          "hid",
+          "forgot",
+          "shared",
+          "lost"
+        ],
+        "answer": 2,
+        "explanation": "倾听彼此并分享想法，使用 shared。"
+      },
+      {
+        "id": "4",
+        "prompt": "第 (4) 空",
+        "options": [
+          "harder",
+          "dangerous",
+          "hopeless",
+          "manageable"
+        ],
+        "answer": 3,
+        "explanation": "合作让困难任务变得可处理，manageable 表示可应对的。"
+      }
+    ],
+    "source": "SciVerse 原创练习，非官方教材或真题",
+    "published": true
+  },
+  {
+    "id": "g9-writing",
+    "grade": 9,
+    "title": "书面表达 · 我的学习与行动",
+    "kind": "书面表达",
+    "passage": "Write 90–110 words proposing one practical improvement to your school. Explain the problem, give reasons for your proposal, and discuss a possible difficulty.",
+    "questions": [],
+    "source": "SciVerse 原创练习，非官方教材或真题",
+    "published": true,
+    "rubric": "自评检查：回应全部要点；段落顺序清晰；时态与主谓一致；拼写标点正确。开放写作不自动判定标准分，可交给学习助手获取建议。",
+    "sample": "I suggest creating a quiet reading corner in our school. Some students want to read during lunch, but the playground is often noisy. We could use an empty classroom and collect books from students. A weekly volunteer team could keep the room tidy. Finding enough volunteers might be difficult, so each class could take a turn. This small change would give more students a comfortable place to read and share ideas."
+  }
+]

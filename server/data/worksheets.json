@@ -1,0 +1,4429 @@
+[
+  {
+    "id": "grammar-1",
+    "subject": "english",
+    "kind": "语法专项",
+    "title": "九下二轮复习 · 冠词专项",
+    "description": "专项（1） · 选择、词形或句子表达",
+    "source": "用户提供《九下二轮复习语法3》；原卷来源标注未经核验；英语答案为独立编写的参考答案。",
+    "pages": [
+      "/worksheets/grammar/page-01.jpg",
+      "/worksheets/grammar/page-02.jpg",
+      "/worksheets/grammar/page-03.jpg",
+      "/worksheets/grammar/page-04.jpg",
+      "/worksheets/grammar/page-05.jpg",
+      "/worksheets/grammar/page-06.jpg",
+      "/worksheets/grammar/page-07.jpg",
+      "/worksheets/grammar/page-08.jpg",
+      "/worksheets/grammar/page-09.jpg",
+      "/worksheets/grammar/page-10.jpg",
+      "/worksheets/grammar/page-11.jpg",
+      "/worksheets/grammar/page-12.jpg"
+    ],
+    "questions": [
+      {
+        "id": "g1-1",
+        "number": 1,
+        "part": "单项选择",
+        "prompt": "He ordered a washing machine by phone two days ago, and _______ machine has arrived.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "/"
+        ],
+        "label": "单项选择 · 原第 1 题",
+        "answer": 2,
+        "explanation": "第二次提及已经订购的洗衣机，用 the 特指。"
+      },
+      {
+        "id": "g1-2",
+        "number": 2,
+        "part": "单项选择",
+        "prompt": "My pen pal enjoys watching football matches, but he doesn't like playing  ____________football.",
+        "options": [
+          "a",
+          "an",
+          "/",
+          "the"
+        ],
+        "label": "单项选择 · 原第 2 题",
+        "answer": 2,
+        "explanation": "球类运动前通常不用冠词：play football。"
+      },
+      {
+        "id": "g1-3",
+        "number": 3,
+        "part": "单项选择",
+        "prompt": "Would you like _______ apple juice?",
+        "options": [
+          "an",
+          "any",
+          "a",
+          "some"
+        ],
+        "label": "单项选择 · 原第 3 题",
+        "answer": 3,
+        "explanation": "表示邀请或请求，希望得到肯定回答，juice 为不可数名词，用 some。"
+      },
+      {
+        "id": "g1-4",
+        "number": 4,
+        "part": "单项选择",
+        "prompt": "________young man beside me is _________ university student.",
+        "options": [
+          "An, a",
+          "An, /",
+          "The, an",
+          "The, a"
+        ],
+        "label": "单项选择 · 原第 4 题",
+        "answer": 3,
+        "explanation": "beside me 限定了特指的人，用 the；university 以辅音 /j/ 开头，用 a。"
+      },
+      {
+        "id": "g1-5",
+        "number": 5,
+        "part": "单项选择",
+        "prompt": "His father is ________engineer. He always wears_________uniform at work.",
+        "options": [
+          "a, a",
+          "a, an",
+          "an, a",
+          "an, an"
+        ],
+        "label": "单项选择 · 原第 5 题",
+        "answer": 2,
+        "explanation": "engineer 以元音开头，用 an；uniform 以辅音 /j/ 开头，用 a。"
+      },
+      {
+        "id": "g1-6",
+        "number": 6,
+        "part": "单项选择",
+        "prompt": "Just wait for _________while and then I'll help you.",
+        "options": [
+          "a",
+          "the",
+          "an",
+          "/"
+        ],
+        "label": "单项选择 · 原第 6 题",
+        "answer": 0,
+        "explanation": "固定短语 for a while，意为一会儿。"
+      },
+      {
+        "id": "g1-7",
+        "number": 7,
+        "part": "单项选择",
+        "prompt": "I have __________ information about the  2022  Winter  Olympic  Games  in  Beijing.",
+        "options": [
+          "a",
+          "an",
+          "a piece of",
+          "a  lot"
+        ],
+        "label": "单项选择 · 原第 7 题",
+        "answer": 2,
+        "explanation": "information 不可数，用 a piece of 表示一条信息。"
+      },
+      {
+        "id": "g1-8",
+        "number": 8,
+        "part": "单项选择",
+        "prompt": "Jane wants to go to ____________Tsinghua University when she finishes secondary school.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "/"
+        ],
+        "label": "单项选择 · 原第 8 题",
+        "answer": 3,
+        "explanation": "专有名称 Tsinghua University 前通常不用冠词。"
+      },
+      {
+        "id": "g1-9",
+        "number": 9,
+        "part": "单项选择",
+        "prompt": "_________Johnsons adopted(收养)__________ homeless boy out of charity ten years ago.",
+        "options": [
+          "/, a",
+          "/, an",
+          "The, a",
+          "The, an"
+        ],
+        "label": "单项选择 · 原第 9 题",
+        "answer": 2,
+        "explanation": "the Johnsons 表示约翰逊一家；homeless 以辅音开头，用 a。"
+      },
+      {
+        "id": "g1-10",
+        "number": 10,
+        "part": "单项选择",
+        "prompt": "__________girl with a toy in her hand is my little sister.",
+        "options": [
+          "A",
+          "An",
+          "The",
+          "/"
+        ],
+        "label": "单项选择 · 原第 10 题",
+        "answer": 2,
+        "explanation": "with a toy in her hand 限定特指女孩，用 the。"
+      },
+      {
+        "id": "g1-11",
+        "number": 11,
+        "part": "单项选择",
+        "prompt": "It's about half _________hour's walk from here to __________ nearest underground station.",
+        "options": [
+          "a, the",
+          "an, the",
+          "/, the",
+          "the, a"
+        ],
+        "label": "单项选择 · 原第 11 题",
+        "answer": 1,
+        "explanation": "hour 以元音开头，用 an；最高级 nearest 前用 the。"
+      },
+      {
+        "id": "g1-12",
+        "number": 12,
+        "part": "单项选择",
+        "prompt": "Can you see ___________ one-eyed  cow  in __________field?",
+        "options": [
+          "an, the",
+          "a, the",
+          "/, the",
+          "a, a"
+        ],
+        "label": "单项选择 · 原第 12 题",
+        "explanation": "one 以 /w/ 开头，用 a；按特指那块田地理解用 the。若表示任意一块田地，a field 也成立。",
+        "reference": "B / D，取决于 field 是否特指",
+        "reviewNote": "原题存在不同解释，本题不计自动得分。"
+      },
+      {
+        "id": "g1-13",
+        "number": 13,
+        "part": "单项选择",
+        "prompt": "Little Tony is _________honest boy. He never tells lies.",
+        "options": [
+          "a",
+          "an",
+          "/",
+          "the"
+        ],
+        "label": "单项选择 · 原第 13 题",
+        "answer": 1,
+        "explanation": "honest 的 h 不发音，以元音开头，用 an。"
+      },
+      {
+        "id": "g1-14",
+        "number": 14,
+        "part": "单项选择",
+        "prompt": "John, you forgot to add _________ \"s\" to  the  word  “book”here. Be  careful  next  time, please!",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "/"
+        ],
+        "label": "单项选择 · 原第 14 题",
+        "answer": 2,
+        "explanation": "字母 s 的读音 /es/ 以元音开头，用 an。"
+      },
+      {
+        "id": "g1-15",
+        "number": 15,
+        "part": "单项选择",
+        "prompt": "My grandpa used to have ___________walk in the garden after _________ supper.",
+        "options": [
+          "a, /",
+          "/, /",
+          "/, a",
+          "a, a"
+        ],
+        "label": "单项选择 · 原第 15 题",
+        "answer": 0,
+        "explanation": "have a walk 为固定搭配；三餐名称前通常不用冠词。"
+      },
+      {
+        "id": "g1-16",
+        "number": 16,
+        "part": "单项选择",
+        "prompt": "What ___________beautiful music!I've been  listening  for _________half hour.",
+        "options": [
+          "a, an",
+          "a, a",
+          "/, an",
+          "/, a"
+        ],
+        "label": "单项选择 · 原第 16 题",
+        "answer": 3,
+        "explanation": "music 不可数，不用冠词；a half hour 表示半小时，也可说 half an hour。"
+      },
+      {
+        "id": "g1-17",
+        "number": 17,
+        "part": "单项选择",
+        "prompt": "________Beijing, an  old  modern  city, is  developing  rapidly. We  are  going  to  visit  it            ___________third time.",
+        "options": [
+          "The, the",
+          "/, a",
+          "/, the",
+          "The, a"
+        ],
+        "label": "单项选择 · 原第 17 题",
+        "explanation": "Beijing 前不用冠词；a third time 表示再一次。若强调第三次这个次序，也可以说 the third time。",
+        "reference": "B / C，取决于表示再一次还是强调第三次",
+        "reviewNote": "原题存在不同解释，本题不计自动得分。"
+      },
+      {
+        "id": "g1-18",
+        "number": 18,
+        "part": "单项选择",
+        "prompt": "Amy was good at Chinese painting, but she is __________ European  artist.",
+        "options": [
+          "/",
+          "a",
+          "an",
+          "the"
+        ],
+        "label": "单项选择 · 原第 18 题",
+        "answer": 1,
+        "explanation": "European 以 /j/ 开头，用 a。"
+      },
+      {
+        "id": "g1-19",
+        "number": 19,
+        "part": "单项选择",
+        "prompt": "My uncle was knocked by a motorcycle yesterday. Now he is in ___________hospital.",
+        "options": [
+          "a",
+          "an",
+          "/",
+          "the"
+        ],
+        "label": "单项选择 · 原第 19 题",
+        "answer": 2,
+        "explanation": "因生病或受伤住院，英式英语常用 in hospital。"
+      },
+      {
+        "id": "g1-20",
+        "number": 20,
+        "part": "单项选择",
+        "prompt": "What _________useful language it is!",
+        "options": [
+          "a",
+          "an",
+          "/",
+          "the"
+        ],
+        "label": "单项选择 · 原第 20 题",
+        "answer": 0,
+        "explanation": "useful 以 /j/ 开头，用 a。"
+      },
+      {
+        "id": "g1-21",
+        "number": 21,
+        "part": "单项选择",
+        "prompt": "He has tried twice, and he is asked to have __________third try.",
+        "options": [
+          "the",
+          "a",
+          "an",
+          "/"
+        ],
+        "label": "单项选择 · 原第 21 题",
+        "answer": 1,
+        "explanation": "a third try 表示在两次之外再试一次。"
+      },
+      {
+        "id": "g1-22",
+        "number": 22,
+        "part": "单项选择",
+        "prompt": "—How long does it take us to go to your hometown from here?\n—It takes you  _________hour or more to go to my hometown by ________ train.",
+        "options": [
+          "an; a",
+          "a; a",
+          "an; /",
+          "a:/"
+        ],
+        "label": "单项选择 · 原第 22 题",
+        "answer": 2,
+        "explanation": "hour 用 an；交通方式 by train 不用冠词。"
+      },
+      {
+        "id": "g1-23",
+        "number": 23,
+        "part": "单项选择",
+        "prompt": "We played for _______hour in the park. It was _______great  fun!",
+        "options": [
+          "a; a",
+          "an; /",
+          "a; /",
+          "/; a"
+        ],
+        "label": "单项选择 · 原第 23 题",
+        "answer": 1,
+        "explanation": "an hour；fun 为不可数名词，great fun 前不用 a。"
+      },
+      {
+        "id": "g1-24",
+        "number": 24,
+        "part": "单项选择",
+        "prompt": "I have seen_______film  Mr:Six  and  it's  quite _______ educational  one.",
+        "options": [
+          "/; an",
+          "an; a",
+          "the; a",
+          "the; an"
+        ],
+        "label": "单项选择 · 原第 24 题",
+        "answer": 3,
+        "explanation": "特指电影 Mr. Six，用 the；educational 以元音开头，用 an。"
+      },
+      {
+        "id": "g1-25",
+        "number": 25,
+        "part": "单项选择",
+        "prompt": "—Who is_________girl behind the tree?\n—Which one?The one with ________ umbrella?",
+        "options": [
+          "a; the",
+          "the; an",
+          "the; a",
+          "a, an"
+        ],
+        "label": "单项选择 · 原第 25 题",
+        "answer": 1,
+        "explanation": "behind the tree 限定特指女孩，用 the；umbrella 用 an。"
+      },
+      {
+        "id": "g1-26",
+        "number": 26,
+        "part": "单项选择",
+        "prompt": "—Have you seen my notebook?I can't find it.\n—I saw________orange one on the teacher's  desk. Is it yours?",
+        "options": [
+          "the",
+          "a",
+          "/",
+          "an"
+        ],
+        "label": "单项选择 · 原第 26 题",
+        "answer": 3,
+        "explanation": "首次提到一个橙色笔记本，orange 以元音开头，用 an。"
+      },
+      {
+        "id": "g1-27",
+        "number": 27,
+        "part": "单项选择",
+        "prompt": "—Kate, are you ________only child in your family?\n—Yes, but ________ new baby is on the way.",
+        "options": [
+          "a, the",
+          "an, the",
+          "the, a",
+          "the, the"
+        ],
+        "label": "单项选择 · 原第 27 题",
+        "answer": 2,
+        "explanation": "the only child 特指独生子女；a new baby 表示将有一个新宝宝。"
+      },
+      {
+        "id": "g1-28",
+        "number": 28,
+        "part": "单项选择",
+        "prompt": "— Do you know how to spell________word “napkin” in English?\n—Yes. It begins with ________ “n”.",
+        "options": [
+          "the; a",
+          "the; an",
+          "a; the",
+          "the; the"
+        ],
+        "label": "单项选择 · 原第 28 题",
+        "answer": 1,
+        "explanation": "特指 napkin 这个词，用 the；字母 n 读 /en/，用 an。"
+      },
+      {
+        "id": "g1-29",
+        "number": 29,
+        "part": "单项选择",
+        "prompt": "We usually have three meals _______day. We have ______ breakfast at eight in the morning every day.",
+        "options": [
+          "a; the",
+          "a; a",
+          "a; /",
+          "/; the"
+        ],
+        "label": "单项选择 · 原第 29 题",
+        "answer": 2,
+        "explanation": "a day 表示每天；have breakfast 中三餐前不用冠词。"
+      },
+      {
+        "id": "g1-30",
+        "number": 30,
+        "part": "单项选择",
+        "prompt": "Brazil, _______country in South America, held________ 31st  Olympic  Games in August, 2016.",
+        "options": [
+          "a, a",
+          "a, the",
+          "the, a",
+          "the, the"
+        ],
+        "label": "单项选择 · 原第 30 题",
+        "answer": 1,
+        "explanation": "a country 作同位语；序数词 31st 前用 the。"
+      }
+    ]
+  },
+  {
+    "id": "grammar-2",
+    "subject": "english",
+    "kind": "语法专项",
+    "title": "九下二轮复习 · 介词、代词与句型",
+    "description": "专项（2） · 选择、词形或句子表达",
+    "source": "用户提供《九下二轮复习语法3》；原卷来源标注未经核验；英语答案为独立编写的参考答案。",
+    "pages": [
+      "/worksheets/grammar/page-01.jpg",
+      "/worksheets/grammar/page-02.jpg",
+      "/worksheets/grammar/page-03.jpg",
+      "/worksheets/grammar/page-04.jpg",
+      "/worksheets/grammar/page-05.jpg",
+      "/worksheets/grammar/page-06.jpg",
+      "/worksheets/grammar/page-07.jpg",
+      "/worksheets/grammar/page-08.jpg",
+      "/worksheets/grammar/page-09.jpg",
+      "/worksheets/grammar/page-10.jpg",
+      "/worksheets/grammar/page-11.jpg",
+      "/worksheets/grammar/page-12.jpg"
+    ],
+    "questions": [
+      {
+        "id": "g2-1",
+        "number": 1,
+        "part": "单项选择",
+        "prompt": "（2025重庆A卷）________ May 5th, 2025, the C919 took off successfully for the first time at Shanghai Pudong International Airport.",
+        "options": [
+          "On",
+          "In",
+          "At",
+          "Of"
+        ],
+        "label": "单项选择 · 原第 1 题",
+        "answer": 0,
+        "explanation": "具体某一天前用 on。原卷的年份与来源标注保留，不作为历史事实考查。"
+      },
+      {
+        "id": "g2-2",
+        "number": 2,
+        "part": "单项选择",
+        "prompt": "（2025重庆B卷）It’s good for us to drink milk ________ the morning.",
+        "options": [
+          "at",
+          "on",
+          "in",
+          "from"
+        ],
+        "label": "单项选择 · 原第 2 题",
+        "answer": 2,
+        "explanation": "固定搭配 in the morning。"
+      },
+      {
+        "id": "g2-3",
+        "number": 3,
+        "part": "单项选择",
+        "prompt": "（2025重庆A卷）Our reading club shares ideas with each other ________ one hour every Tuesday.",
+        "options": [
+          "to",
+          "on",
+          "at",
+          "for"
+        ],
+        "label": "单项选择 · 原第 3 题",
+        "answer": 3,
+        "explanation": "for 后接一段时间，for one hour。"
+      },
+      {
+        "id": "g2-4",
+        "number": 4,
+        "part": "单项选择",
+        "prompt": "（2025重庆B卷）Jim lives _____ a small village and the air there is very fresh.",
+        "options": [
+          "on",
+          "in",
+          "under",
+          "from"
+        ],
+        "label": "单项选择 · 原第 4 题",
+        "answer": 1,
+        "explanation": "住在小村庄用 live in a small village。"
+      },
+      {
+        "id": "g2-5",
+        "number": 5,
+        "part": "单项选择",
+        "prompt": "（2025云南）Most students in our school go home ________ bus on weekends.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "by"
+        ],
+        "label": "单项选择 · 原第 5 题",
+        "answer": 3,
+        "explanation": "表示交通方式用 by bus。"
+      },
+      {
+        "id": "g2-6",
+        "number": 6,
+        "part": "单项选择",
+        "prompt": "（2025成都）Xizang opened its first flight to Hong Kong ________ February 19th, 2025.",
+        "options": [
+          "in",
+          "on",
+          "at"
+        ],
+        "label": "单项选择 · 原第 6 题",
+        "answer": 1,
+        "explanation": "具体日期 February 19th 前用 on。"
+      },
+      {
+        "id": "g2-7",
+        "number": 7,
+        "part": "单项选择",
+        "prompt": "（2025重庆A卷）—Do you know ______ girl in a red dress?\n—Yes. She is ____exchange student from Canada.",
+        "options": [
+          "a; an",
+          "the; an",
+          "the; a",
+          "a; the"
+        ],
+        "label": "单项选择 · 原第 7 题",
+        "answer": 1,
+        "explanation": "in a red dress 限定女孩，用 the；exchange 以元音开头，用 an。"
+      },
+      {
+        "id": "g2-8",
+        "number": 8,
+        "part": "单项选择",
+        "prompt": "（2025重庆B卷）—What’s your dream job, Tom?\n—I want to be ______ pilot. It’s ______ exciting job.",
+        "options": [
+          "a; an",
+          "an; a",
+          "the; an",
+          "a; the"
+        ],
+        "label": "单项选择 · 原第 8 题",
+        "answer": 0,
+        "explanation": "pilot 为辅音开头，用 a；exciting 为元音开头，用 an。"
+      },
+      {
+        "id": "g2-9",
+        "number": 9,
+        "part": "单项选择",
+        "prompt": "（2025重庆A卷）______ Great Wall is one of ______ most famous places of interest in the world.",
+        "options": [
+          "A; the",
+          "The; a",
+          "The; the",
+          "A; a"
+        ],
+        "label": "单项选择 · 原第 9 题",
+        "answer": 2,
+        "explanation": "长城用 the Great Wall；最高级 most famous 前用 the。"
+      },
+      {
+        "id": "g2-10",
+        "number": 10,
+        "part": "单项选择",
+        "prompt": "（2025重庆B卷）—Would you like ______ cup of tea?\n—Yes, please. And I want ______ milk in it.",
+        "options": [
+          "a; some",
+          "an; any",
+          "the; some",
+          "a; any"
+        ],
+        "label": "单项选择 · 原第 10 题",
+        "answer": 0,
+        "explanation": "a cup of tea；milk 不可数，肯定表达中用 some。"
+      },
+      {
+        "id": "g2-11",
+        "number": 11,
+        "part": "单项选择",
+        "prompt": "（2025云南）—I have ______ English dictionary. It helps me a lot.\n—Where did you get it? I want to buy ______ one, too.",
+        "options": [
+          "a; the",
+          "an; a",
+          "the; an",
+          "an; the"
+        ],
+        "label": "单项选择 · 原第 11 题",
+        "answer": 1,
+        "explanation": "an English dictionary；再买一个用 a one，one 以 /w/ 开头。"
+      },
+      {
+        "id": "g2-12",
+        "number": 12,
+        "part": "单项选择",
+        "prompt": "（2025成都）______ apple a day keeps the doctor away.",
+        "options": [
+          "A",
+          "An",
+          "The"
+        ],
+        "label": "单项选择 · 原第 12 题",
+        "answer": 1,
+        "explanation": "an apple，apple 以元音开头。"
+      },
+      {
+        "id": "g2-13",
+        "number": 13,
+        "part": "单项选择",
+        "prompt": "（2025扬州）—Do you play ______ piano in your free time?\n—No. I like playing ______ basketball.",
+        "options": [
+          "the; the",
+          "/; the",
+          "the; /",
+          "/; /"
+        ],
+        "label": "单项选择 · 原第 13 题",
+        "answer": 2,
+        "explanation": "西洋乐器 piano 前通常用 the；球类 basketball 前不用冠词。"
+      },
+      {
+        "id": "g2-14",
+        "number": 14,
+        "part": "单项选择",
+        "prompt": "（2025重庆A卷）—Is this ______ (you)notebook, Mike?—No, it isn’t. ______(me) is in my schoolbag.",
+        "options": [],
+        "label": "单项选择 · 原第 14 题",
+        "explanation": "your 修饰 notebook，Mine 独立作主语，等于 my notebook。",
+        "reference": "your; Mine"
+      },
+      {
+        "id": "g2-15",
+        "number": 15,
+        "part": "单项选择",
+        "prompt": "（2025重庆B卷）There are many books on the desk. One is Lucy’s, and ______ are Lily’s.",
+        "options": [
+          "other",
+          "the other",
+          "others",
+          "the others"
+        ],
+        "label": "单项选择 · 原第 15 题",
+        "answer": 3,
+        "explanation": "已知桌上所有书，one 之外的其余全部用 the others。"
+      },
+      {
+        "id": "g2-16",
+        "number": 16,
+        "part": "单项选择",
+        "prompt": "（2025重庆A卷）—Who helped you finish the project?—Nobody. I did it all by ______.",
+        "options": [
+          "myself",
+          "me",
+          "I",
+          "mine"
+        ],
+        "label": "单项选择 · 原第 16 题",
+        "answer": 0,
+        "explanation": "by myself 表示独自，靠自己。"
+      },
+      {
+        "id": "g2-17",
+        "number": 17,
+        "part": "单项选择",
+        "prompt": "（2025重庆B卷）—Would you like ______ to drink?—Yes, a glass of orange juice, please.",
+        "options": [
+          "something",
+          "anything",
+          "nothing",
+          "everything"
+        ],
+        "label": "单项选择 · 原第 17 题",
+        "answer": 0,
+        "explanation": "Would you like something... 是希望得到肯定回答的邀请。"
+      },
+      {
+        "id": "g2-18",
+        "number": 18,
+        "part": "单项选择",
+        "prompt": "（2025云南）—Which T-shirt do you prefer, the red one or the blue one?—______ is OK. I don’t mind.",
+        "options": [
+          "Both",
+          "Either",
+          "Neither",
+          "All"
+        ],
+        "label": "单项选择 · 原第 18 题",
+        "answer": 1,
+        "explanation": "两者中任意一个都可以，用 either。"
+      },
+      {
+        "id": "g2-19",
+        "number": 19,
+        "part": "单项选择",
+        "prompt": "（2025成都）My parents bought a new flat. ______ is much bigger than ______ we used to live in.",
+        "options": [
+          "It; the one",
+          "They; one",
+          "It; one"
+        ],
+        "label": "单项选择 · 原第 19 题",
+        "answer": 0,
+        "explanation": "It 指代单数 flat；the one 特指过去住的那一套。"
+      },
+      {
+        "id": "g2-20",
+        "number": 20,
+        "part": "单项选择",
+        "prompt": "（2025重庆A卷）My grandmother’s birthday is on the ____ day of October. We will have a big party for her.",
+        "options": [
+          "twelve",
+          "twelfth",
+          "twenty",
+          "twentieth"
+        ],
+        "label": "单项选择 · 原第 20 题",
+        "explanation": "twelfth 和 twentieth 都是合语法的序数词；题干没有提供生日日期，无法唯一确定 B 或 D。",
+        "reference": "B / D，题干未给出具体日期",
+        "reviewNote": "原题存在不同解释，本题不计自动得分。"
+      },
+      {
+        "id": "g2-21",
+        "number": 21,
+        "part": "单项选择",
+        "prompt": "（2025重庆B卷）—How many students are there in your class?\n—There are ______ students. Twenty boys and eighteen girls.",
+        "options": [
+          "thirty-eight",
+          "thirty-eighth",
+          "forty-eight",
+          "forty-eighth"
+        ],
+        "label": "单项选择 · 原第 21 题",
+        "answer": 0,
+        "explanation": "20+18=38，用基数词 thirty-eight。"
+      },
+      {
+        "id": "g2-22",
+        "number": 22,
+        "part": "单项选择",
+        "prompt": "（2025重庆A卷）About ______ of the students in our school are from the countryside.",
+        "options": [
+          "two third",
+          "two thirds",
+          "second third",
+          "seconds thirds"
+        ],
+        "label": "单项选择 · 原第 22 题",
+        "answer": 1,
+        "explanation": "分数用基数词加序数词，分子大于一时分母加 s：two thirds。"
+      },
+      {
+        "id": "g2-23",
+        "number": 23,
+        "part": "单项选择",
+        "prompt": "（2025重庆B卷）—When is the sports meeting held in your school?\n—It’s on the ______ Friday of March every year.",
+        "options": [
+          "three",
+          "third",
+          "five",
+          "fiveth"
+        ],
+        "label": "单项选择 · 原第 23 题",
+        "answer": 1,
+        "explanation": "第三个星期五用 the third Friday；fiveth 拼写不正确。"
+      },
+      {
+        "id": "g2-24",
+        "number": 24,
+        "part": "单项选择",
+        "prompt": "（2025云南）—How old is your son?—He is ______. Today is his ______ birthday.",
+        "options": [
+          "nine; nine",
+          "nine; ninth",
+          "ninth; nine",
+          "ninth; ninth"
+        ],
+        "label": "单项选择 · 原第 24 题",
+        "answer": 1,
+        "explanation": "年龄用 nine；第九个生日用 ninth birthday。"
+      },
+      {
+        "id": "g2-25",
+        "number": 25,
+        "part": "单项选择",
+        "prompt": "（2025成都）______ of the land in that area is covered with trees and grass.",
+        "options": [
+          "Two fifth",
+          "Two fifths",
+          "Second five",
+          "Second fifths"
+        ],
+        "label": "单项选择 · 原第 25 题",
+        "answer": 1,
+        "explanation": "五分之二为 two fifths。"
+      },
+      {
+        "id": "g2-26",
+        "number": 26,
+        "part": "单项选择",
+        "prompt": "（2025重庆A卷）Work hard, ______ you will pass the final exam easily.",
+        "options": [
+          "or",
+          "and",
+          "but",
+          "so"
+        ],
+        "label": "单项选择 · 原第 26 题",
+        "answer": 1,
+        "explanation": "祈使句 + and + 将来结果，表示努力就会通过。"
+      },
+      {
+        "id": "g2-27",
+        "number": 27,
+        "part": "单项选择",
+        "prompt": "（2025重庆B卷）—I don’t like reading ______ watching TV. What about you?\n—I don’t like reading, ______ I like watching TV.",
+        "options": [
+          "and; or",
+          "or; but",
+          "or; and",
+          "and; but"
+        ],
+        "label": "单项选择 · 原第 27 题",
+        "answer": 1,
+        "explanation": "否定句中连接并列成分用 or；前后转折用 but。"
+      },
+      {
+        "id": "g2-28",
+        "number": 28,
+        "part": "单项选择",
+        "prompt": "（2025重庆A卷）You can’t cross the road ______ the traffic lights turn green.",
+        "options": [
+          "until",
+          "after",
+          "when",
+          "since"
+        ],
+        "label": "单项选择 · 原第 28 题",
+        "answer": 0,
+        "explanation": "not...until 表示直到……才。"
+      },
+      {
+        "id": "g2-29",
+        "number": 29,
+        "part": "单项选择",
+        "prompt": "（2025重庆B卷）______ it is raining heavily, the farmers are still working in the field.(填空)",
+        "options": [],
+        "label": "单项选择 · 原第 29 题",
+        "explanation": "让步从句，表示尽管下大雨。",
+        "reference": "Although / Though"
+      },
+      {
+        "id": "g2-30",
+        "number": 30,
+        "part": "单项选择",
+        "prompt": "（2025云南）______ my brother ______ I like playing basketball. We often play it together on weekends.",
+        "options": [
+          "Both; and",
+          "Either; or",
+          "Neither; nor",
+          "Not only; but also"
+        ],
+        "label": "单项选择 · 原第 30 题",
+        "answer": 0,
+        "explanation": "谓语 like，且两人一起打球，Both...and 符合句意和主谓一致。"
+      },
+      {
+        "id": "g2-31",
+        "number": 51,
+        "part": "词形填空",
+        "prompt": "（2025·重庆·模拟预测）The old man is in his       _____  , but he seems healthy and happy. (sixty)",
+        "options": [],
+        "label": "词形填空 · 原第 51 题",
+        "reference": "sixties",
+        "explanation": "in one's sixties 表示某人六十多岁。"
+      },
+      {
+        "id": "g2-32",
+        "number": 52,
+        "part": "词形填空",
+        "prompt": "（2024·甘肃·统考模拟预测）May comes after April and it is the      _______    (five) month of a year.",
+        "options": [],
+        "label": "词形填空 · 原第 52 题",
+        "reference": "fifth",
+        "explanation": "五月是第五个月，用序数词。"
+      },
+      {
+        "id": "g2-33",
+        "number": 53,
+        "part": "词形填空",
+        "prompt": "（2025·云南昆明·统考二模）Tree Planting Day is on the     _____     of March. We plant many trees that day every year. (twelve)",
+        "options": [],
+        "label": "词形填空 · 原第 53 题",
+        "reference": "twelfth",
+        "explanation": "三月十二日用序数词 twelfth。"
+      },
+      {
+        "id": "g2-34",
+        "number": 54,
+        "part": "词形填空",
+        "prompt": "（2025·甘肃平凉·校考模拟预测）I am in my      _______    (three) year in this middle school.",
+        "options": [],
+        "label": "词形填空 · 原第 54 题",
+        "reference": "third",
+        "explanation": "第三学年，用序数词 third。"
+      },
+      {
+        "id": "g2-35",
+        "number": 55,
+        "part": "词形填空",
+        "prompt": "（2024·上海静安·统考二模）Do you know which of the toy rabbits on the desk is    ____     ? (she)",
+        "options": [],
+        "label": "词形填空 · 原第 55 题",
+        "reference": "hers",
+        "explanation": "独立作表语，用名词性物主代词 hers。"
+      },
+      {
+        "id": "g2-36",
+        "number": 56,
+        "part": "词形填空",
+        "prompt": "（2025·上海普陀·统考二模）Some plants can produce chemicals to protect          from danger. (them)",
+        "options": [],
+        "label": "词形填空 · 原第 56 题",
+        "reference": "themselves",
+        "explanation": "protect themselves 保护它们自己。"
+      },
+      {
+        "id": "g2-37",
+        "number": 57,
+        "part": "词形填空",
+        "prompt": "（2025·上海奉贤·统考二模）Please check your ticket. You may be sitting in the wrong seat. It’s        . (I)",
+        "options": [],
+        "label": "词形填空 · 原第 57 题",
+        "reference": "mine",
+        "explanation": "It's mine，名词性物主代词表示我的座位。"
+      },
+      {
+        "id": "g2-38",
+        "number": 58,
+        "part": "词形填空",
+        "prompt": "（2025·上海嘉定·统考二模）Emily will go to university in another city. She needs to learn to depend on         . (she)",
+        "options": [],
+        "label": "词形填空 · 原第 58 题",
+        "reference": "herself",
+        "explanation": "depend on herself 依靠她自己。"
+      },
+      {
+        "id": "g2-39",
+        "number": 59,
+        "part": "词形填空",
+        "prompt": "（2025·上海金山·统考二模）To be frank, our reasons to the idea sounded more reasonable than           . (they)",
+        "options": [],
+        "label": "词形填空 · 原第 59 题",
+        "reference": "theirs",
+        "explanation": "比较双方的理由，用 theirs 代替 their reasons。"
+      },
+      {
+        "id": "g2-40",
+        "number": 60,
+        "part": "词形填空",
+        "prompt": "（2025·云南昆明·统考一模）Alice, trust               , you can do much better than you think. (you)",
+        "options": [],
+        "label": "词形填空 · 原第 60 题",
+        "reference": "yourself",
+        "explanation": "trust yourself 相信你自己。"
+      },
+      {
+        "id": "g2-41",
+        "number": 61,
+        "part": "词形填空",
+        "prompt": "（2025·云南昆明·统考一模）The boy enjoys riding          bike on weekends. (he)",
+        "options": [],
+        "label": "词形填空 · 原第 61 题",
+        "reference": "his",
+        "explanation": "bike 前用形容词性物主代词 his。"
+      },
+      {
+        "id": "g2-42",
+        "number": 62,
+        "part": "词形填空",
+        "prompt": "（2025·云南文山·统考一模）As volunteers, we visited an old people’s home and helped the old people there to do many things to cheer          up. (they)",
+        "options": [],
+        "label": "词形填空 · 原第 62 题",
+        "reference": "them",
+        "explanation": "cheer them up，动词后用宾格。"
+      },
+      {
+        "id": "g2-43",
+        "number": 63,
+        "part": "词形填空",
+        "prompt": "（2025·江苏扬州·校考三模）Many teens find it very difficult to pull          away from electronics. (they)",
+        "options": [],
+        "label": "词形填空 · 原第 63 题",
+        "reference": "themselves",
+        "explanation": "pull themselves away 让他们自己远离。"
+      },
+      {
+        "id": "g2-44",
+        "number": 64,
+        "part": "词形填空",
+        "prompt": "（2025·江苏南京·南师附中树人学校校考三模）A young Chinese diplomat (外交官) told our journalist about          (he) life and work in South Sudan.",
+        "options": [],
+        "label": "词形填空 · 原第 64 题",
+        "reference": "his",
+        "explanation": "life and work 前用形容词性物主代词。"
+      },
+      {
+        "id": "g2-45",
+        "number": 65,
+        "part": "词形填空",
+        "prompt": "（2025·江苏南京·统考二模）An old friend of          (me) is coming to Nanjing to see me soon.",
+        "options": [],
+        "label": "词形填空 · 原第 65 题",
+        "reference": "mine",
+        "explanation": "a friend of mine 为双重所有格。"
+      },
+      {
+        "id": "g2-46",
+        "number": 66,
+        "part": "词形填空",
+        "prompt": "（2024·江苏扬州·统考三模）A friend of        will come for a visit. So we are preparing something necessary. (we)",
+        "options": [],
+        "label": "词形填空 · 原第 66 题",
+        "reference": "ours",
+        "explanation": "a friend of ours 表示我们的一位朋友。"
+      },
+      {
+        "id": "g2-47",
+        "number": 67,
+        "part": "词形填空",
+        "prompt": "（2025·江苏淮安·校联考三模）—There is a beautiful scarf on the desk. Whose is it?\n—I saw Kate wear it and it may be          (her).",
+        "options": [],
+        "label": "词形填空 · 原第 67 题",
+        "reference": "hers",
+        "explanation": "独立表示她的围巾，用 hers。"
+      },
+      {
+        "id": "g2-48",
+        "number": 68,
+        "part": "词形填空",
+        "prompt": "（2024·云南昆明·昆明八中校考模拟预测）Kids, remember that helping others is helping         . (you)",
+        "options": [],
+        "label": "词形填空 · 原第 68 题",
+        "reference": "yourselves",
+        "explanation": "Kids 是复数，对应反身代词 yourselves。"
+      },
+      {
+        "id": "g2-49",
+        "number": 69,
+        "part": "词形填空",
+        "prompt": "（2025·甘肃临夏·统考模拟预测）If you borrow books from the library, give          (they) back on time.",
+        "options": [],
+        "label": "词形填空 · 原第 69 题",
+        "reference": "them",
+        "explanation": "give them back，动词后用宾格。"
+      },
+      {
+        "id": "g2-50",
+        "number": 70,
+        "part": "词形填空",
+        "prompt": "—I have trouble learning math. The countless numbers aren’t          cup of tea. (I)\n—I am the opposite. Math is my favorite subject.",
+        "options": [],
+        "label": "词形填空 · 原第 70 题",
+        "reference": "my",
+        "explanation": "my cup of tea 表示我喜欢的事物。"
+      },
+      {
+        "id": "g2-51",
+        "number": 71,
+        "part": "完成句子",
+        "prompt": "Luckily, he didn’t lose his life though he lost many things.（改为同义句）\nHe lost many things ___________ luckily he ____________ lose his life.",
+        "options": [],
+        "label": "完成句子 · 原第 71 题",
+        "reference": "but; didn't",
+        "explanation": "前后转折，用 but；过去否定为 didn't。"
+      },
+      {
+        "id": "g2-52",
+        "number": 72,
+        "part": "完成句子",
+        "prompt": "Liu Ruoying is not only a singer but also a director.（改为同义句）\nLiu Ruoying is a singer ____________    _____________ as a director.",
+        "options": [],
+        "label": "完成句子 · 原第 72 题",
+        "reference": "as well",
+        "explanation": "as well as 表示也，与 not only...but also 对应。"
+      },
+      {
+        "id": "g2-53",
+        "number": 73,
+        "part": "完成句子",
+        "prompt": "Tom doesn’t know the way to the station and neither do I.（改为同义句）\n____________ Tom _____________ I know the way to the station.",
+        "options": [],
+        "label": "完成句子 · 原第 73 题",
+        "reference": "Neither; nor",
+        "explanation": "两人都不知道，用 Neither...nor。"
+      },
+      {
+        "id": "g2-54",
+        "number": 74,
+        "part": "完成句子",
+        "prompt": "Not only she but also her cousin does the volunteer work every weekend.（改为同义句）\n____________ she ____________ her cousin do the volunteer work every weekend.",
+        "options": [],
+        "label": "完成句子 · 原第 74 题",
+        "reference": "Both; and",
+        "explanation": "两人都做志愿活动，用 Both...and，谓语用 do。"
+      },
+      {
+        "id": "g2-55",
+        "number": 75,
+        "part": "完成句子",
+        "prompt": "Take an umbrella with you, or you’ll get wet in the rain.（改为同义句）\n________________ you ________________ take an umbrella with you, you’ll get wet in the rain.",
+        "options": [],
+        "label": "完成句子 · 原第 75 题",
+        "reference": "If; don't",
+        "explanation": "不带伞就会淋湿，用 If you don't...。"
+      },
+      {
+        "id": "g2-56",
+        "number": 76,
+        "part": "完成句子",
+        "prompt": "生活就像一场比赛，你要么领先要么落后。（完成译句）\nLife is like a race. You _____________ take the lead ____________ fall behind.",
+        "options": [],
+        "label": "完成句子 · 原第 76 题",
+        "reference": "either; or",
+        "explanation": "要么领先要么落后，用 either...or。"
+      },
+      {
+        "id": "g2-57",
+        "number": 77,
+        "part": "完成句子",
+        "prompt": "不要吃太多甜食，否则你很容易长胖。（完成译句）\n____________ eat too much sweet food, ___________ you will put on weight easily.",
+        "options": [],
+        "label": "完成句子 · 原第 77 题",
+        "reference": "Don't; or",
+        "explanation": "否定祈使句用 Don't；否则用 or。"
+      },
+      {
+        "id": "g2-58",
+        "number": 78,
+        "part": "完成句子",
+        "prompt": "按时完成你的任务，然后你就会有更多空闲时间。（完成译句）\n____________ your tasks on time, _____________ you will have more free time.",
+        "options": [],
+        "label": "完成句子 · 原第 78 题",
+        "reference": "Finish; and",
+        "explanation": "Finish 开头的祈使句加 and 表结果。"
+      },
+      {
+        "id": "g2-59",
+        "number": 79,
+        "part": "完成句子",
+        "prompt": "我们不仅打扫干净了社区公园还种了一些花。（完成译句）\nWe ________________    __________________ cleaned up the community park but also planted some flowers.",
+        "options": [],
+        "label": "完成句子 · 原第 79 题",
+        "reference": "not only",
+        "explanation": "与 but also 构成不但……而且。"
+      },
+      {
+        "id": "g2-60",
+        "number": 80,
+        "part": "完成句子",
+        "prompt": "这个周末，我们要么去看电影要么去露营。（完成译句）\nThis weekend, we can ______________ go to the movies ______________ go camping.",
+        "options": [],
+        "label": "完成句子 · 原第 80 题",
+        "reference": "either; or",
+        "explanation": "两个备选活动用 either...or。"
+      },
+      {
+        "id": "g2-61",
+        "number": 81,
+        "part": "完成句子",
+        "prompt": "（2025·陕西渭南·统考模拟预测）到目前为止，我们班的同学已经为考试做好了准备。\nSo far, the students in our class have been       ___         _____        the exam.",
+        "options": [],
+        "label": "完成句子 · 原第 81 题",
+        "reference": "ready for / prepared for",
+        "explanation": "be ready/prepared for 表示准备好。"
+      },
+      {
+        "id": "g2-62",
+        "number": 82,
+        "part": "完成句子",
+        "prompt": "（2025·湖北黄冈·统考二模）回首过去的三年，我感觉很幸福。 (look)\nI feel very happy when I’m                        the past three years.",
+        "options": [],
+        "label": "完成句子 · 原第 82 题",
+        "reference": "looking back on / looking back at",
+        "explanation": "回顾过去用 look back on/at；I'm 后用 looking。"
+      },
+      {
+        "id": "g2-63",
+        "number": 83,
+        "part": "完成句子",
+        "prompt": "（2025·湖北黄冈·统考二模）我们拆掉旧房子，建了新房子。\nWe                        old houses and built new ones.",
+        "options": [],
+        "label": "完成句子 · 原第 83 题",
+        "reference": "tore down / pulled down",
+        "explanation": "过去拆除房屋用 tore down 或 pulled down。"
+      },
+      {
+        "id": "g2-64",
+        "number": 84,
+        "part": "完成句子",
+        "prompt": "（2025·重庆渝中·重庆巴蜀中学校考模拟预测）学生做了一个多小时，老师才告诉他们这道难题的答案。\nThe teacher          tell the students the answer to the difficult problem          they have been working on it for more than one hour.",
+        "options": [],
+        "label": "完成句子 · 原第 84 题",
+        "reference": "didn't; until",
+        "explanation": "not...until 表示直到……才；原句 have been 与过去叙述时态不一致，可规范为 had been。"
+      },
+      {
+        "id": "g2-65",
+        "number": 85,
+        "part": "完成句子",
+        "prompt": "（2025·甘肃定西·统考模拟预测）成功的第一步是了解你的目标并追逐它们。\nThe first step of success is to know your goals and                   them.",
+        "options": [],
+        "label": "完成句子 · 原第 85 题",
+        "reference": "go after / run after / chase",
+        "explanation": "追逐目标用 go after、run after 或 chase。"
+      }
+    ]
+  },
+  {
+    "id": "grammar-3",
+    "subject": "english",
+    "kind": "语法专项",
+    "title": "九下二轮复习 · 从句与句子表达",
+    "description": "专项（3） · 选择、词形或句子表达",
+    "source": "用户提供《九下二轮复习语法3》；原卷来源标注未经核验；英语答案为独立编写的参考答案。",
+    "pages": [
+      "/worksheets/grammar/page-01.jpg",
+      "/worksheets/grammar/page-02.jpg",
+      "/worksheets/grammar/page-03.jpg",
+      "/worksheets/grammar/page-04.jpg",
+      "/worksheets/grammar/page-05.jpg",
+      "/worksheets/grammar/page-06.jpg",
+      "/worksheets/grammar/page-07.jpg",
+      "/worksheets/grammar/page-08.jpg",
+      "/worksheets/grammar/page-09.jpg",
+      "/worksheets/grammar/page-10.jpg",
+      "/worksheets/grammar/page-11.jpg",
+      "/worksheets/grammar/page-12.jpg"
+    ],
+    "questions": [
+      {
+        "id": "g3-1",
+        "number": 1,
+        "part": "单项选择",
+        "prompt": "（2025·山东东营·中考真题）—I wonder ________.—The egg. Scientists from Switzerland believe so.",
+        "options": [
+          "how long the egg has been in the world",
+          "which came first, the egg or the chicken",
+          "whether you like the egg and the chicken",
+          "when scientists started to study the chicken"
+        ],
+        "label": "单项选择 · 原第 1 题",
+        "answer": 1,
+        "explanation": "回答 The egg，询问鸡和蛋哪个先出现，用 which came first。"
+      },
+      {
+        "id": "g3-2",
+        "number": 2,
+        "part": "单项选择",
+        "prompt": "（2025·山东东营·中考真题）______ you’ve finished your homework, you may go out and play.",
+        "options": [
+          "Since",
+          "Before",
+          "Unless",
+          "Although"
+        ],
+        "label": "单项选择 · 原第 2 题",
+        "answer": 0,
+        "explanation": "既然已完成作业，可以出去，用 since 表示原因。"
+      },
+      {
+        "id": "g3-3",
+        "number": 3,
+        "part": "单项选择",
+        "prompt": "（2025·江苏镇江·中考真题）—My parents will give me a red packet after my graduation!\n—I wonder ________.",
+        "options": [
+          "how much money have you got",
+          "what you bought with the money",
+          "if you will give it to your parents",
+          "that you will deal with the money"
+        ],
+        "label": "单项选择 · 原第 3 题",
+        "answer": 2,
+        "explanation": "宾语从句用陈述语序，询问是否会把钱给父母，用 if。"
+      },
+      {
+        "id": "g3-4",
+        "number": 4,
+        "part": "单项选择",
+        "prompt": "（2025·西藏·中考真题）________ or not you’re successful, you must try your best.",
+        "options": [
+          "Whether",
+          "If",
+          "Either",
+          "Neither"
+        ],
+        "label": "单项选择 · 原第 4 题",
+        "answer": 0,
+        "explanation": "whether or not 为固定搭配。"
+      },
+      {
+        "id": "g3-5",
+        "number": 5,
+        "part": "单项选择",
+        "prompt": "（2025·西藏·中考真题）The story ________ my grandfather told me about Qian Xuesen is touching.",
+        "options": [
+          "who",
+          "whom",
+          "whose",
+          "which"
+        ],
+        "label": "单项选择 · 原第 5 题",
+        "answer": 3,
+        "explanation": "先行词 story 指物，关系词在从句中作宾语，用 which。"
+      },
+      {
+        "id": "g3-6",
+        "number": 6,
+        "part": "单项选择",
+        "prompt": "（2025·江苏无锡·中考真题）—That sounds interesting! May I ask ________ to see the changes?\n—Well, it depends. Some people take a while, and some others take forever.",
+        "options": [
+          "how much will it cost",
+          "how long will it take",
+          "how much it will cost",
+          "how long it will take"
+        ],
+        "label": "单项选择 · 原第 6 题",
+        "answer": 3,
+        "explanation": "回答谈论时间长短，问 how long；宾语从句用陈述语序。"
+      },
+      {
+        "id": "g3-7",
+        "number": 7,
+        "part": "单项选择",
+        "prompt": "（2025·江苏无锡·中考真题）________ it may not work on everyone, it may work on you.",
+        "options": [
+          "Though",
+          "But",
+          "Because",
+          "Since"
+        ],
+        "label": "单项选择 · 原第 7 题",
+        "answer": 0,
+        "explanation": "虽然不适合所有人，可能适合你，用 though 表示让步。"
+      },
+      {
+        "id": "g3-8",
+        "number": 8,
+        "part": "单项选择",
+        "prompt": "（2025·江苏南通·中考真题）\n—Daniel, I want to read the book Journey to the West. But I don’t know ________.\n—You can try Nantong Library.",
+        "options": [
+          "how I can get one",
+          "what I should take with me",
+          "when I can borrow one",
+          "if I can take Underground Line 1"
+        ],
+        "label": "单项选择 · 原第 8 题",
+        "answer": 0,
+        "explanation": "回答建议去图书馆，询问如何获得一本书，用 how I can get one。"
+      },
+      {
+        "id": "g3-9",
+        "number": 9,
+        "part": "单项选择",
+        "prompt": "（2025·江苏常州·中考真题）—Could you tell me ________ two 30-minute breaks every day?\n—They help us stay healthy and energetic.",
+        "options": [
+          "why we have",
+          "what we do during",
+          "why do we have",
+          "what do we do during"
+        ],
+        "label": "单项选择 · 原第 9 题",
+        "answer": 0,
+        "explanation": "回答说明原因，问 why；宾语从句用陈述语序。"
+      },
+      {
+        "id": "g3-10",
+        "number": 10,
+        "part": "单项选择",
+        "prompt": "（2025·江苏宿迁·中考真题）— Excuse me, could you tell me ______?— It usually opens at nine o’clock.",
+        "options": [
+          "how I can get to the bank",
+          "where the bank is",
+          "how far the bank is",
+          "when the bank opens"
+        ],
+        "label": "单项选择 · 原第 10 题",
+        "answer": 3,
+        "explanation": "回答九点开门，问 when the bank opens。"
+      },
+      {
+        "id": "g3-11",
+        "number": 11,
+        "part": "单项选择",
+        "prompt": "（2024·四川攀枝花·中考真题）This old saying “Think twice before acting.” tells us ________.",
+        "options": [
+          "how should we take action",
+          "when should we think carefully",
+          "what we should do before making a decision",
+          "why we should think carefully before acting"
+        ],
+        "label": "单项选择 · 原第 11 题",
+        "answer": 2,
+        "explanation": "Think twice before acting 强调做决定前应该做什么。"
+      },
+      {
+        "id": "g3-12",
+        "number": 12,
+        "part": "单项选择",
+        "prompt": "（2024·四川攀枝花·中考真题）Mr. Smith has just given us a speech ________ was about developing reading skills.",
+        "options": [
+          "which",
+          "what",
+          "whom",
+          "who"
+        ],
+        "label": "单项选择 · 原第 12 题",
+        "answer": 0,
+        "explanation": "先行词 speech 指物，关系词作主语，用 which。"
+      },
+      {
+        "id": "g3-13",
+        "number": 13,
+        "part": "单项选择",
+        "prompt": "（2024·四川攀枝花·中考真题）We should keep our hearts open ________ we can find more and more chances to get to know more people and their cultures.",
+        "options": [
+          "so that",
+          "as soon as",
+          "as long as",
+          "even though"
+        ],
+        "label": "单项选择 · 原第 13 题",
+        "answer": 0,
+        "explanation": "so that 表示目的，以便发现更多机会。"
+      },
+      {
+        "id": "g3-14",
+        "number": 14,
+        "part": "单项选择",
+        "prompt": "（2025·四川乐山·中考真题）Chengdu is a city in China ________ has two airports because of the opening of Chengdu Tianfu International Airport.",
+        "options": [
+          "where",
+          "who",
+          "that"
+        ],
+        "label": "单项选择 · 原第 14 题",
+        "answer": 2,
+        "explanation": "先行词 city 指物，关系词在从句中作主语，用 that。"
+      },
+      {
+        "id": "g3-15",
+        "number": 15,
+        "part": "单项选择",
+        "prompt": "（2025·四川·中考真题）—Amy recently won a prize from the Help Save Our Society. Can you guess ______?\n—It’s said that she built a house out of rubbish.",
+        "options": [
+          "what did she do",
+          "what she did",
+          "what does she do",
+          "what she does"
+        ],
+        "label": "单项选择 · 原第 15 题",
+        "answer": 1,
+        "explanation": "询问已经做了什么，宾语从句用 what she did。"
+      },
+      {
+        "id": "g3-16",
+        "number": 16,
+        "part": "单项选择",
+        "prompt": "（2025·北京·中考真题）— Linda, do you know ________ for the school trip this term?\n— Yes. We are going to the Capital Museum.",
+        "options": [
+          "where we are going",
+          "where we went",
+          "where are we going",
+          "where did we go"
+        ],
+        "label": "单项选择 · 原第 16 题",
+        "answer": 0,
+        "explanation": "本学期将去何处，宾语从句用 where we are going。"
+      },
+      {
+        "id": "g3-17",
+        "number": 17,
+        "part": "单项选择",
+        "prompt": "（2025·湖北武汉·中考真题）—David, what’s the meaning of “A promise is a promise”? —It tells us ________.",
+        "options": [
+          "what promise we must keep",
+          "when do we make a promise",
+          "why should we make a promise",
+          "how important keeping a promise is"
+        ],
+        "label": "单项选择 · 原第 17 题",
+        "answer": 3,
+        "explanation": "强调守信的重要性，用 how important keeping a promise is。"
+      },
+      {
+        "id": "g3-18",
+        "number": 18,
+        "part": "单项选择",
+        "prompt": "（2025·吉林长春·中考真题）—Helen, your hat is cute. Could you tell me ______?\n—Thanks. At Huaxing Store.",
+        "options": [
+          "where did you buy it",
+          "where you bought it",
+          "when did you buy it",
+          "when you bought it"
+        ],
+        "label": "单项选择 · 原第 18 题",
+        "answer": 1,
+        "explanation": "回答商店地点，宾语从句用 where you bought it。"
+      },
+      {
+        "id": "g3-19",
+        "number": 19,
+        "part": "单项选择",
+        "prompt": "（2025·甘肃金昌·中考真题）—Excuse me, do you know_________?—Sure. It’s at 9:00 am next Monday.",
+        "options": [
+          "where I can find a supermarket",
+          "what happened after that",
+          "when the concert will start",
+          "who is the winner of the race"
+        ],
+        "label": "单项选择 · 原第 19 题",
+        "answer": 2,
+        "explanation": "回答下周一九点，问音乐会何时开始。"
+      },
+      {
+        "id": "g3-20",
+        "number": 20,
+        "part": "单项选择",
+        "prompt": "（2025·天津·中考真题）—Could you tell me ________?—Alice’s Adventures in Wonderland.",
+        "options": [
+          "what are you reading",
+          "why do you like reading",
+          "what you are reading",
+          "why you like reading"
+        ],
+        "label": "单项选择 · 原第 20 题",
+        "answer": 2,
+        "explanation": "回答书名，询问正在读什么，用 what you are reading。"
+      },
+      {
+        "id": "g3-21",
+        "number": 21,
+        "part": "单项选择",
+        "prompt": "（2025·江苏扬州·中考真题）—Could you tell me ________, sir?—Sure. It creates music in your own style.",
+        "options": [
+          "if the AI app is expensive",
+          "where the AI app was developed",
+          "when the AI app came into use",
+          "what the AI app can do"
+        ],
+        "label": "单项选择 · 原第 21 题",
+        "answer": 3,
+        "explanation": "回答应用能创作音乐，询问 what the AI app can do。"
+      },
+      {
+        "id": "g3-22",
+        "number": 22,
+        "part": "单项选择",
+        "prompt": "（2025·湖北襄阳·一模）—I wonder if Li Hua ______ to the party tomorrow.\n—I think she will come if she ______ free.",
+        "options": [
+          "comes; is",
+          "will come; is",
+          "comes; will be",
+          "will come; will be"
+        ],
+        "label": "单项选择 · 原第 22 题",
+        "answer": 1,
+        "explanation": "第一个 if 是是否，宾语从句用 will come；第二个 if 表条件，用一般现在时 is。"
+      },
+      {
+        "id": "g3-23",
+        "number": 23,
+        "part": "单项选择",
+        "prompt": "（2025·江苏徐州·模拟预测）Zhang Hong, a Chinese man, is the first Asian blind climber______ has reached the top of Qomolangma.",
+        "options": [
+          "when",
+          "whose",
+          "which",
+          "who"
+        ],
+        "label": "单项选择 · 原第 23 题",
+        "answer": 3,
+        "explanation": "先行词 climber 指人，作从句主语，用 who。"
+      },
+      {
+        "id": "g3-24",
+        "number": 24,
+        "part": "单项选择",
+        "prompt": "（2025·江苏泰州·二模）All the teachers think that he is _________ good storyteller _________ he will be a good writer in the future.",
+        "options": [
+          "so, that",
+          "such a, that",
+          "so a, that",
+          "quite a, that"
+        ],
+        "label": "单项选择 · 原第 24 题",
+        "answer": 1,
+        "explanation": "such a + 形容词 + 单数名词 + that，表示如此……以至于。"
+      },
+      {
+        "id": "g3-25",
+        "number": 25,
+        "part": "单项选择",
+        "prompt": "（2025·江苏南京·模拟预测）—How do you like this comedy?\n—I think it’s the most interesting program ______ I have ever watched.",
+        "options": [
+          "who",
+          "when",
+          "that",
+          "which"
+        ],
+        "label": "单项选择 · 原第 25 题",
+        "answer": 2,
+        "explanation": "先行词被最高级修饰时，通常用 that 引导定语从句。"
+      },
+      {
+        "id": "g3-26",
+        "number": 51,
+        "part": "完成句子",
+        "prompt": "（2025·广东广州·中考真题）他们担心自己能否学会这些技能。\nThey worried                             learn these skills.",
+        "options": [],
+        "label": "完成句子 · 原第 51 题",
+        "reference": "whether they could / if they could",
+        "explanation": "宾语从句表示能否，主句 worried 为过去时，从句通常用 could。"
+      },
+      {
+        "id": "g3-27",
+        "number": 52,
+        "part": "完成句子",
+        "prompt": "（2025·甘肃白银·中考真题）I think the computer can still work.（改为否定句）\nI            think the computer            still work.",
+        "options": [],
+        "label": "完成句子 · 原第 52 题",
+        "reference": "don't; can",
+        "explanation": "think 的否定转移；主句否定，从句保留 can。"
+      },
+      {
+        "id": "g3-28",
+        "number": 53,
+        "part": "完成句子",
+        "prompt": "（2025·贵州遵义·三模）Tom直到她妈妈回家才开始写作业。\nTom          start to do her homework          his mom came back home.",
+        "options": [],
+        "label": "完成句子 · 原第 53 题",
+        "reference": "didn't; until",
+        "explanation": "not...until，过去否定用 didn't。"
+      },
+      {
+        "id": "g3-29",
+        "number": 54,
+        "part": "完成句子",
+        "prompt": "（2025·贵州黔东南·模拟预测）为了赶上早班车他起得很早。\nHe got up early                     he could catch the early bus.",
+        "options": [],
+        "label": "完成句子 · 原第 54 题",
+        "reference": "so that",
+        "explanation": "so that 引导目的状语从句。"
+      },
+      {
+        "id": "g3-30",
+        "number": 55,
+        "part": "完成句子",
+        "prompt": "（2025·广东广州·三模）全世界人们都想知道他们是否能在六个月后安全回来。\nPeople all over the world wonder                                   to Earth safely in six months.",
+        "options": [],
+        "label": "完成句子 · 原第 55 题",
+        "reference": "whether they can return / if they can return",
+        "explanation": "询问是否能返回，用 whether/if + 陈述语序。"
+      },
+      {
+        "id": "g3-31",
+        "number": 56,
+        "part": "完成句子",
+        "prompt": "（2025·广东广州·三模）我的朋友们也想知道我们为什么对科技节感兴趣。\nMy friends also wondered                                      in the science festival.",
+        "options": [],
+        "label": "完成句子 · 原第 56 题",
+        "reference": "why we were interested",
+        "explanation": "wondered 后宾语从句用陈述语序，be interested in 表示感兴趣。"
+      },
+      {
+        "id": "g3-32",
+        "number": 57,
+        "part": "完成句子",
+        "prompt": "（2025·甘肃白银·三模）When did you complete the project? Can you tell me? (合并为一句)\nCan you tell me          you          the project?",
+        "options": [],
+        "label": "完成句子 · 原第 57 题",
+        "reference": "when; completed",
+        "explanation": "合并成宾语从句，用陈述语序和过去时。"
+      },
+      {
+        "id": "g3-33",
+        "number": 58,
+        "part": "完成句子",
+        "prompt": "（2025·甘肃陇南·模拟预测）Do you know? Will we hold an English party this term? (改为含宾语从句的复合句)\nDo you know          we          hold an English party this term?",
+        "options": [],
+        "label": "完成句子 · 原第 58 题",
+        "reference": "whether; will / if; will",
+        "explanation": "询问是否，用 whether 或 if，未来活动用 will。"
+      },
+      {
+        "id": "g3-34",
+        "number": 59,
+        "part": "完成句子",
+        "prompt": "（2025·广东广州·三模）指令长陈东是个有经验的宇航员，他能指导其他两名新宇航员。\nCommander Chen Dong is                    experienced astronaut          he can guide the two new astronauts.",
+        "options": [],
+        "label": "完成句子 · 原第 59 题",
+        "reference": "such an; that / so; an; that",
+        "explanation": "such an experienced astronaut that；也可用 so experienced an astronaut that，须按原卷空格位置填写。"
+      },
+      {
+        "id": "g3-35",
+        "number": 60,
+        "part": "完成句子",
+        "prompt": "（2025·广东广州·三模）如果你去参加庙会，就能了解到古代人民是如何沿着海上丝绸之路进行贸易的。\nIf you go to the Temple Fair, you can learn much about                               through the Maritime Silk Road in ancient times.",
+        "options": [],
+        "label": "完成句子 · 原第 60 题",
+        "reference": "how ancient people traded / how people traded",
+        "explanation": "宾语从句用陈述语序，古代交易用过去时 traded。"
+      },
+      {
+        "id": "g3-36",
+        "number": 61,
+        "part": "完成句子",
+        "prompt": "（2025·贵州黔东南·二模）全红婵如此努力地训练，以至于在2024年巴黎奥运会上获得金牌。\nQuan Hongchan trained                    that she won the gold medal at the Paris Olympic Games in 2024.",
+        "options": [],
+        "label": "完成句子 · 原第 61 题",
+        "reference": "so hard",
+        "explanation": "so + 副词 + that，训练如此努力。"
+      },
+      {
+        "id": "g3-37",
+        "number": 62,
+        "part": "完成句子",
+        "prompt": "（2025·广东广州·二模）例如，老师提到西班牙的传统服饰和法国的不一样。\nFor example, the teacher mentioned that traditional Spanish clothes                               French clothes.",
+        "options": [],
+        "label": "完成句子 · 原第 62 题",
+        "reference": "were different from",
+        "explanation": "过去转述，从句用 were；be different from 表示不同。"
+      },
+      {
+        "id": "g3-38",
+        "number": 63,
+        "part": "完成句子",
+        "prompt": "（2025·广东广州·二模）老师告诉我们，我们可以在活动中做什么。\nThe teacher told us                                         at the event.",
+        "options": [],
+        "label": "完成句子 · 原第 63 题",
+        "reference": "what we could do",
+        "explanation": "宾语从句用陈述语序，told 对应 could。"
+      },
+      {
+        "id": "g3-39",
+        "number": 64,
+        "part": "完成句子",
+        "prompt": "（2025·贵州铜仁·三模）我想知道什么时候适合户外运动。\nI wonder                    is suitable for outdoor exercise.",
+        "options": [],
+        "label": "完成句子 · 原第 64 题",
+        "reference": "when it",
+        "explanation": "when 引导宾语从句，it is suitable...。"
+      },
+      {
+        "id": "g3-40",
+        "number": 65,
+        "part": "完成句子",
+        "prompt": "（2025·贵州铜仁·一模）在她的努力下，山村的孩子们不仅学到了音乐知识，还获得了登上更大舞台的机会，为他们的生活带来了希望与光明。\nWith her efforts, the children                    in the mountain village not only learned music but also got the opportunity to stand on a larger stage, bringing hope and light to their lives.",
+        "options": [],
+        "label": "完成句子 · 原第 65 题",
+        "reference": "living / who live / who lived",
+        "explanation": "living 作后置定语，或用 who 引导定语从句修饰 children。"
+      }
+    ]
+  },
+  {
+    "id": "grammar-4",
+    "subject": "english",
+    "kind": "语法专项",
+    "title": "九下二轮复习 · 动词与时态",
+    "description": "专项（4） · 选择、词形或句子表达",
+    "source": "用户提供《九下二轮复习语法3》；原卷来源标注未经核验；英语答案为独立编写的参考答案。",
+    "pages": [
+      "/worksheets/grammar/page-01.jpg",
+      "/worksheets/grammar/page-02.jpg",
+      "/worksheets/grammar/page-03.jpg",
+      "/worksheets/grammar/page-04.jpg",
+      "/worksheets/grammar/page-05.jpg",
+      "/worksheets/grammar/page-06.jpg",
+      "/worksheets/grammar/page-07.jpg",
+      "/worksheets/grammar/page-08.jpg",
+      "/worksheets/grammar/page-09.jpg",
+      "/worksheets/grammar/page-10.jpg",
+      "/worksheets/grammar/page-11.jpg",
+      "/worksheets/grammar/page-12.jpg"
+    ],
+    "questions": [
+      {
+        "id": "g4-1",
+        "number": 1,
+        "part": "单项选择",
+        "prompt": "To protect the environment, supermarkets don't _____________free plastics bags for shoppers.",
+        "options": [
+          "take",
+          "show",
+          "provide",
+          "carry"
+        ],
+        "label": "单项选择 · 原第 1 题",
+        "answer": 2,
+        "explanation": "provide sth for sb 表示为某人提供某物。"
+      },
+      {
+        "id": "g4-2",
+        "number": 2,
+        "part": "单项选择",
+        "prompt": "The  task ____________in an hour. Then we can go home and have a good rest.",
+        "options": [
+          "was finished",
+          "will be finished",
+          "has been  finished",
+          "can't be finished"
+        ],
+        "label": "单项选择 · 原第 2 题",
+        "answer": 1,
+        "explanation": "in an hour 表示将来；task 是被完成，用 will be finished。"
+      },
+      {
+        "id": "g4-3",
+        "number": 3,
+        "part": "单项选择",
+        "prompt": "—I was at the cinema at nine o'clock yesterday evening. What about you?\n—I ___________TV at home.",
+        "options": [
+          "am watching",
+          "was watching",
+          "will watch",
+          "watched"
+        ],
+        "label": "单项选择 · 原第 3 题",
+        "answer": 1,
+        "explanation": "昨天九点正在做的事，用过去进行时 was watching。"
+      },
+      {
+        "id": "g4-4",
+        "number": 4,
+        "part": "单项选择",
+        "prompt": "一 _____________ we clean the classroom at once?\n—No, you ____________ . You__________ clean it after school.",
+        "options": [
+          "Must, needn't, may",
+          "Must, mustn't, can",
+          "Shall, can't, must",
+          "Need, mustn't, may"
+        ],
+        "label": "单项选择 · 原第 4 题",
+        "answer": 0,
+        "explanation": "Must 开头的一般疑问句，否定用 needn't；may 表示可以。"
+      },
+      {
+        "id": "g4-5",
+        "number": 5,
+        "part": "单项选择",
+        "prompt": "Hurry up! The play ____________ for ten minutes.",
+        "options": [
+          "has been on",
+          "has begun",
+          "had begun",
+          "began"
+        ],
+        "label": "单项选择 · 原第 5 题",
+        "answer": 0,
+        "explanation": "for ten minutes 要求延续性状态，用 has been on。"
+      },
+      {
+        "id": "g4-6",
+        "number": 6,
+        "part": "单项选择",
+        "prompt": "In England we have a saying:It's the thought that ____________",
+        "options": [
+          "minds",
+          "counts",
+          "needs",
+          "sounds"
+        ],
+        "label": "单项选择 · 原第 6 题",
+        "answer": 1,
+        "explanation": "It's the thought that counts 意为心意最重要。"
+      },
+      {
+        "id": "g4-7",
+        "number": 7,
+        "part": "单项选择",
+        "prompt": "—Why was he late for school yesterday?\n—He overslept. By the time he got to the bus stop, the bus _________already",
+        "options": [
+          "was, leaving",
+          "has, left",
+          "would, leave",
+          "had, left"
+        ],
+        "label": "单项选择 · 原第 7 题",
+        "answer": 3,
+        "explanation": "过去到站之前车已离开，用过去完成时 had left。"
+      },
+      {
+        "id": "g4-8",
+        "number": 8,
+        "part": "单项选择",
+        "prompt": "—I've just got a new MP4.\n—Where__________you___________it?\n—In a shopping mall near here.",
+        "options": [
+          "have, bought",
+          "did, buy",
+          "are, bought",
+          "were, getting"
+        ],
+        "label": "单项选择 · 原第 8 题",
+        "answer": 1,
+        "explanation": "询问购买这一过去动作发生在哪里，用 did...buy。"
+      },
+      {
+        "id": "g4-9",
+        "number": 9,
+        "part": "单项选择",
+        "prompt": "The magazine__________be Lily's, for we can find her name on the cover.",
+        "options": [
+          "may",
+          "might",
+          "could",
+          "must"
+        ],
+        "label": "单项选择 · 原第 9 题",
+        "answer": 3,
+        "explanation": "封面有名字作肯定推测，用 must。"
+      },
+      {
+        "id": "g4-10",
+        "number": 10,
+        "part": "单项选择",
+        "prompt": "—What's his brother?\n—He is a teacher. He__________ maths at a school.",
+        "options": [
+          "taught",
+          "has taught",
+          "teaches",
+          "will teach"
+        ],
+        "label": "单项选择 · 原第 10 题",
+        "answer": 2,
+        "explanation": "经常性工作用一般现在时 teaches。"
+      },
+      {
+        "id": "g4-11",
+        "number": 11,
+        "part": "单项选择",
+        "prompt": "—Where's  Lisa, Eric?\n—She___________to the library.",
+        "options": [
+          "goes",
+          "had gone",
+          "has gone",
+          "would go"
+        ],
+        "label": "单项选择 · 原第 11 题",
+        "answer": 2,
+        "explanation": "has gone to 表示去了尚未回来。"
+      },
+      {
+        "id": "g4-12",
+        "number": 12,
+        "part": "单项选择",
+        "prompt": "—Do you take exercise every day?\n—Yes, I  always___________thirty minutes walking after supper.",
+        "options": [
+          "spend",
+          "cost",
+          "take",
+          "pay"
+        ],
+        "label": "单项选择 · 原第 12 题",
+        "answer": 0,
+        "explanation": "spend + 时间 + doing sth。"
+      },
+      {
+        "id": "g4-13",
+        "number": 13,
+        "part": "单项选择",
+        "prompt": "—Who's singing in the next room?Is it Lucy?\n—It__________be her. She has gone to New York.",
+        "options": [
+          "can't",
+          "must",
+          "shouldn't",
+          "can"
+        ],
+        "label": "单项选择 · 原第 13 题",
+        "answer": 0,
+        "explanation": "她已去纽约，因此不可能在隔壁，用 can't。"
+      },
+      {
+        "id": "g4-14",
+        "number": 14,
+        "part": "单项选择",
+        "prompt": "—How long_________ your father ________the Party?—For more than twenty years.",
+        "options": [
+          "has, joined",
+          "did, join",
+          "has, been in",
+          "does, join"
+        ],
+        "label": "单项选择 · 原第 14 题",
+        "answer": 2,
+        "explanation": "join 是非延续动词，二十多年用 has been in。"
+      },
+      {
+        "id": "g4-15",
+        "number": 15,
+        "part": "单项选择",
+        "prompt": "In recent years, the economy of our country________rapidly.",
+        "options": [
+          "is increased",
+          "has increased",
+          "increased",
+          "has been increased"
+        ],
+        "label": "单项选择 · 原第 15 题",
+        "answer": 1,
+        "explanation": "in recent years 用现在完成时，increase 此处为不及物动词。"
+      },
+      {
+        "id": "g4-16",
+        "number": 16,
+        "part": "单项选择",
+        "prompt": "Jenny _________in the kitchen when you called her at 5o'clock this afternoon.",
+        "options": [
+          "is cooking",
+          "was cooking",
+          "cooks",
+          "cooked"
+        ],
+        "label": "单项选择 · 原第 16 题",
+        "answer": 1,
+        "explanation": "你打电话时正在做饭，用 was cooking。"
+      },
+      {
+        "id": "g4-17",
+        "number": 17,
+        "part": "单项选择",
+        "prompt": "—So many problems! I'm too tired.\n—You should try to__________ them by yourself. You're not a child any more.",
+        "options": [
+          "get over",
+          "get off",
+          "get on",
+          "get into"
+        ],
+        "label": "单项选择 · 原第 17 题",
+        "answer": 0,
+        "explanation": "get over problems 表示克服困难。"
+      },
+      {
+        "id": "g4-18",
+        "number": 18,
+        "part": "单项选择",
+        "prompt": "If anybody calls, tell them I'm out and ask them to _________their name and addresses.",
+        "options": [
+          "pass",
+          "write",
+          "take",
+          "leave"
+        ],
+        "label": "单项选择 · 原第 18 题",
+        "answer": 3,
+        "explanation": "leave one's name and address 表示留下姓名和地址。"
+      },
+      {
+        "id": "g4-19",
+        "number": 19,
+        "part": "单项选择",
+        "prompt": "—Hurry up! We're all waiting for you.\n—I ________ for an important phone call. Go without me.",
+        "options": [
+          "wait",
+          "was waiting",
+          "am waiting",
+          "waited"
+        ],
+        "label": "单项选择 · 原第 19 题",
+        "answer": 2,
+        "explanation": "正在等重要电话，用 am waiting。"
+      },
+      {
+        "id": "g4-20",
+        "number": 20,
+        "part": "单项选择",
+        "prompt": "This sentence ________ rights. Please write it down.",
+        "options": [
+          "feels",
+          "sounds",
+          "tastes",
+          "smells"
+        ],
+        "label": "单项选择 · 原第 20 题",
+        "answer": 1,
+        "explanation": "句子听起来正确，用 sounds。原题 rights 疑为 right 的笔误。"
+      },
+      {
+        "id": "g4-21",
+        "number": 1,
+        "part": "词形填空",
+        "prompt": "There_____________(be)still some milk in the fridge. It's not necessary to go to the store today.",
+        "options": [],
+        "label": "词形填空 · 原第 1 题",
+        "reference": "is",
+        "explanation": "some milk 不可数，there is。"
+      },
+      {
+        "id": "g4-22",
+        "number": 2,
+        "part": "词形填空",
+        "prompt": "The girl with two cats_____________________(play)in the yard when the earthquake happened.",
+        "options": [],
+        "label": "词形填空 · 原第 2 题",
+        "reference": "was playing",
+        "explanation": "主语是 girl，地震发生时正在玩，用 was playing。"
+      },
+      {
+        "id": "g4-23",
+        "number": 3,
+        "part": "词形填空",
+        "prompt": "Betty will ring me up when she ________________ (arrive)in Shanghai.",
+        "options": [],
+        "label": "词形填空 · 原第 3 题",
+        "reference": "arrives",
+        "explanation": "when 时间从句用一般现在时表示将来，第三人称单数加 s。"
+      },
+      {
+        "id": "g4-24",
+        "number": 4,
+        "part": "词形填空",
+        "prompt": "—Why don't you go to the movie with me, Betty?      —Because I _______________-(see)it before.",
+        "options": [],
+        "label": "词形填空 · 原第 4 题",
+        "reference": "have seen",
+        "explanation": "before 表示到目前已经看过，用现在完成时。"
+      },
+      {
+        "id": "g4-25",
+        "number": 5,
+        "part": "词形填空",
+        "prompt": "Yesterday morning my father______________ (ride)his bike to work instead of driving.",
+        "options": [],
+        "label": "词形填空 · 原第 5 题",
+        "reference": "rode",
+        "explanation": "yesterday morning，用 ride 的过去式 rode。"
+      },
+      {
+        "id": "g4-26",
+        "number": 6,
+        "part": "词形填空",
+        "prompt": "Mr. Smith__________________(write)a book about China since last year but I don't know whether he has finished it.",
+        "options": [],
+        "label": "词形填空 · 原第 6 题",
+        "reference": "has been writing / has written",
+        "explanation": "since last year 用现在完成时；强调持续写作用 has been writing，是否已完成未知。"
+      },
+      {
+        "id": "g4-27",
+        "number": 7,
+        "part": "词形填空",
+        "prompt": "—What did your son say in the letter?—He told me that he _________________ (visit)the Disney World the next day.",
+        "options": [],
+        "label": "词形填空 · 原第 7 题",
+        "reference": "would visit / was going to visit",
+        "explanation": "从过去的 told 看下一天，用过去将来时。"
+      },
+      {
+        "id": "g4-28",
+        "number": 8,
+        "part": "词形填空",
+        "prompt": "—I haven't heard from Li Jun for a long time. —What do you think _________________ (happen)to him?",
+        "options": [],
+        "label": "词形填空 · 原第 8 题",
+        "reference": "has happened",
+        "explanation": "过去发生的事对现在造成影响，用现在完成时。"
+      }
+    ]
+  },
+  {
+    "id": "grammar-5",
+    "subject": "english",
+    "kind": "语法专项",
+    "title": "九下二轮复习 · 被动语态",
+    "description": "专项（5） · 选择、词形或句子表达",
+    "source": "用户提供《九下二轮复习语法3》；原卷来源标注未经核验；英语答案为独立编写的参考答案。",
+    "pages": [
+      "/worksheets/grammar/page-01.jpg",
+      "/worksheets/grammar/page-02.jpg",
+      "/worksheets/grammar/page-03.jpg",
+      "/worksheets/grammar/page-04.jpg",
+      "/worksheets/grammar/page-05.jpg",
+      "/worksheets/grammar/page-06.jpg",
+      "/worksheets/grammar/page-07.jpg",
+      "/worksheets/grammar/page-08.jpg",
+      "/worksheets/grammar/page-09.jpg",
+      "/worksheets/grammar/page-10.jpg",
+      "/worksheets/grammar/page-11.jpg",
+      "/worksheets/grammar/page-12.jpg"
+    ],
+    "questions": [
+      {
+        "id": "g5-1",
+        "number": 1,
+        "part": "单项选择",
+        "prompt": "The telephone       by Alexander Graham Bell in 1876.",
+        "options": [
+          "is invented",
+          "invented",
+          "was invented",
+          "invents"
+        ],
+        "label": "单项选择 · 原第 1 题",
+        "answer": 2,
+        "explanation": "in 1876，过去被动语态 was invented。"
+      },
+      {
+        "id": "g5-2",
+        "number": 2,
+        "part": "单项选择",
+        "prompt": "The poor girl       by the unfriendly boys when she told her story.",
+        "options": [
+          "laughed at",
+          "was laughed at",
+          "laughs at",
+          "is laughed"
+        ],
+        "label": "单项选择 · 原第 2 题",
+        "answer": 1,
+        "explanation": "女孩被嘲笑，过去被动语态 was laughed at，介词 at 保留。"
+      },
+      {
+        "id": "g5-3",
+        "number": 3,
+        "part": "单项选择",
+        "prompt": "When you       a difficult task, try to continue with it and finish it.",
+        "options": [
+          "give",
+          "are giving",
+          "gave",
+          "are given"
+        ],
+        "label": "单项选择 · 原第 3 题",
+        "answer": 3,
+        "explanation": "你被给予一项任务，用 are given。"
+      },
+      {
+        "id": "g5-4",
+        "number": 4,
+        "part": "单项选择",
+        "prompt": "She          to give a talk about how to save water yesterday.",
+        "options": [
+          "invite",
+          "invited",
+          "is invited",
+          "was invited"
+        ],
+        "label": "单项选择 · 原第 4 题",
+        "answer": 3,
+        "explanation": "yesterday，过去被动语态 was invited。"
+      },
+      {
+        "id": "g5-5",
+        "number": 5,
+        "part": "单项选择",
+        "prompt": "—Your scarf feels soft. Did you buy it in China?\n—No, I bought it in France. But it        in China.",
+        "options": [
+          "is making",
+          "was made",
+          "makes",
+          "made"
+        ],
+        "label": "单项选择 · 原第 5 题",
+        "answer": 1,
+        "explanation": "围巾在中国制造，过去被动语态 was made。"
+      },
+      {
+        "id": "g5-6",
+        "number": 6,
+        "part": "单项选择",
+        "prompt": "In order to make our hometown more beautiful, lots of trees      last year.",
+        "options": [
+          "are planted",
+          "have planted",
+          "were planted",
+          "planted"
+        ],
+        "label": "单项选择 · 原第 6 题",
+        "answer": 2,
+        "explanation": "last year，树被种，用 were planted。"
+      },
+      {
+        "id": "g5-7",
+        "number": 7,
+        "part": "单项选择",
+        "prompt": "—Do you know the old school       next month?\n—Really? It's great!",
+        "options": [
+          "is going to rebuild",
+          "is going to be rebuilt",
+          "will rebuild",
+          "is rebuilt"
+        ],
+        "label": "单项选择 · 原第 7 题",
+        "answer": 1,
+        "explanation": "next month，将来被动语态 is going to be rebuilt。"
+      },
+      {
+        "id": "g5-8",
+        "number": 8,
+        "part": "单项选择",
+        "prompt": "—Hobo, can I eat the hamburger?\n—Sure, if the dishes",
+        "options": [
+          "wash",
+          "are washed",
+          "will wash",
+          "will be washed"
+        ],
+        "label": "单项选择 · 原第 8 题",
+        "answer": 1,
+        "explanation": "if 条件从句用一般现在时；餐具被洗，用 are washed。"
+      },
+      {
+        "id": "g5-9",
+        "number": 9,
+        "part": "单项选择",
+        "prompt": "—China's hot words, like tuhao, dama and renxing,        widely in the western media(媒 体)last year.\n—Really?",
+        "options": [
+          "use",
+          "are used",
+          "used",
+          "were used"
+        ],
+        "label": "单项选择 · 原第 9 题",
+        "answer": 3,
+        "explanation": "last year，热词被使用，用 were used。"
+      },
+      {
+        "id": "g5-10",
+        "number": 10,
+        "part": "单项选择",
+        "prompt": "The maths problem can be",
+        "options": [
+          "easy worked out",
+          "easy to be worked out",
+          "easily worked out",
+          "easily to work out"
+        ],
+        "label": "单项选择 · 原第 10 题",
+        "answer": 2,
+        "explanation": "情态动词被动式 can be worked out；副词 easily 修饰动作。"
+      },
+      {
+        "id": "g5-11",
+        "number": 11,
+        "part": "单项选择",
+        "prompt": "Who do you know        to his wedding party?",
+        "options": [
+          "inviting",
+          "being invited",
+          "was invited",
+          "to be invited"
+        ],
+        "label": "单项选择 · 原第 11 题",
+        "answer": 2,
+        "explanation": "do you know 作插入语，主干 Who was invited...？"
+      },
+      {
+        "id": "g5-12",
+        "number": 12,
+        "part": "单项选择",
+        "prompt": "A conductor_      to keep us in time in the singing yesterday.",
+        "options": [
+          "needs",
+          "is needing",
+          "was needed",
+          "has been needed"
+        ],
+        "label": "单项选择 · 原第 12 题",
+        "answer": 2,
+        "explanation": "yesterday，指挥被需要，用 was needed。"
+      },
+      {
+        "id": "g5-13",
+        "number": 13,
+        "part": "单项选择",
+        "prompt": "When and where to build the new factory       yet.",
+        "options": [
+          "is not decided",
+          "are not decided",
+          "has not decided",
+          "have not decided"
+        ],
+        "label": "单项选择 · 原第 13 题",
+        "answer": 0,
+        "explanation": "疑问词加不定式作主语按单数处理，被动式 is not decided。"
+      },
+      {
+        "id": "g5-14",
+        "number": 14,
+        "part": "单项选择",
+        "prompt": "Ways      to stop pollution by now.",
+        "options": [
+          "must find",
+          "will be found",
+          "are found",
+          "have been found"
+        ],
+        "label": "单项选择 · 原第 14 题",
+        "answer": 3,
+        "explanation": "by now，方法已被找到，用 have been found。"
+      },
+      {
+        "id": "g5-15",
+        "number": 15,
+        "part": "单项选择",
+        "prompt": "一   that the sports meet might be put off —Yes, it all depends on the weather.",
+        "options": [
+          "I've been told",
+          "I've told",
+          "I'm told",
+          "I told"
+        ],
+        "label": "单项选择 · 原第 15 题",
+        "explanation": "主语 I 被告知，用 I've been told；若强调现在获知，I'm told 在语法上也可成立。",
+        "reference": "A；C 在特定语境也可成立",
+        "reviewNote": "原题存在不同解释，本题不计自动得分。"
+      },
+      {
+        "id": "g5-16",
+        "number": 16,
+        "part": "单项选择",
+        "prompt": "A library with five thousand books_       to the nation as a gift.",
+        "options": [
+          "is offered",
+          "has offered",
+          "are offered",
+          "have offered"
+        ],
+        "label": "单项选择 · 原第 16 题",
+        "answer": 0,
+        "explanation": "主语 a library 单数，被提供，用 is offered。"
+      },
+      {
+        "id": "g5-17",
+        "number": 17,
+        "part": "单项选择",
+        "prompt": "Betty has never been heard        ill of others.",
+        "options": [
+          "speak",
+          "spoken",
+          "to speak",
+          "was said"
+        ],
+        "label": "单项选择 · 原第 17 题",
+        "answer": 2,
+        "explanation": "hear sb do sth 变被动时不定式 to 要还原：be heard to speak。"
+      },
+      {
+        "id": "g5-18",
+        "number": 18,
+        "part": "单项选择",
+        "prompt": "How long       the English party   _?",
+        "options": [
+          "has; been lasted",
+          "did; last",
+          "was; lasted",
+          "will; be lasted"
+        ],
+        "label": "单项选择 · 原第 18 题",
+        "answer": 1,
+        "explanation": "last 表示持续时不用被动，只有 did...last 合适。"
+      },
+      {
+        "id": "g5-19",
+        "number": 19,
+        "part": "单项选择",
+        "prompt": "—We could have walked to the station. It was so near.\n—Yes, a taxi        at all necessary.",
+        "options": [
+          "wasn't",
+          "hadn't been",
+          "wouldn't be",
+          "won't be"
+        ],
+        "label": "单项选择 · 原第 19 题",
+        "answer": 0,
+        "explanation": "过去其实不必打车，用 wasn't necessary。"
+      },
+      {
+        "id": "g5-20",
+        "number": 20,
+        "part": "单项选择",
+        "prompt": "—My watch       twelve  o'clock. It's so late. ——Let's hurry up.",
+        "options": [
+          "is said",
+          "says",
+          "is told",
+          "tells"
+        ],
+        "label": "单项选择 · 原第 20 题",
+        "answer": 1,
+        "explanation": "钟表显示时间可用 says。"
+      },
+      {
+        "id": "g5-21",
+        "number": 21,
+        "part": "单项选择",
+        "prompt": "Something             in our hometown since 2015. Now it          very modern.",
+        "options": [
+          "is changed; looks",
+          "has changed; looks",
+          "has been changed; looked",
+          "changed; looked"
+        ],
+        "label": "单项选择 · 原第 21 题",
+        "answer": 1,
+        "explanation": "since 2015 用现在完成时；change 此处主动不及物；Now 对应 looks。"
+      },
+      {
+        "id": "g5-22",
+        "number": 22,
+        "part": "单项选择",
+        "prompt": "—Hurry up!Parents are coming back!\n—Don't worry!The cleaning       in 10 minutes.",
+        "options": [
+          "is finished",
+          "was finished",
+          "will be finished",
+          "will finish"
+        ],
+        "label": "单项选择 · 原第 22 题",
+        "answer": 2,
+        "explanation": "in 10 minutes 将来被动，用 will be finished。"
+      },
+      {
+        "id": "g5-23",
+        "number": 23,
+        "part": "单项选择",
+        "prompt": "Nancy         a job in a university, but to my surprise, she refused it and chose to work in the poor areas.",
+        "options": [
+          "is offered",
+          "offered",
+          "was offered",
+          "has offered"
+        ],
+        "label": "单项选择 · 原第 23 题",
+        "answer": 2,
+        "explanation": "过去被提供工作，用 was offered。"
+      },
+      {
+        "id": "g5-24",
+        "number": 24,
+        "part": "单项选择",
+        "prompt": "—Mum, may I watch TV for a while?\n—As soon as your homework            , you can.",
+        "options": [
+          "will finish",
+          "will be finished",
+          "is finished",
+          "finish"
+        ],
+        "label": "单项选择 · 原第 24 题",
+        "answer": 2,
+        "explanation": "as soon as 时间从句用一般现在时表示将来，被动 is finished。"
+      },
+      {
+        "id": "g5-25",
+        "number": 25,
+        "part": "单项选择",
+        "prompt": "---As China grows stronger and stronger, Chinese        in more and more schools out of country.\n---That's true. As a Chinese , I feel very proud.",
+        "options": [
+          "teaches",
+          "has taught",
+          "is taught",
+          "was taught"
+        ],
+        "label": "单项选择 · 原第 25 题",
+        "answer": 2,
+        "explanation": "汉语被教授，表一般情况，用 is taught。"
+      },
+      {
+        "id": "g5-26",
+        "number": 26,
+        "part": "单项选择",
+        "prompt": "When you go abroad, you'll find that so many products in the local shop         in China.",
+        "options": [
+          "make",
+          "have made",
+          "are made",
+          "made"
+        ],
+        "label": "单项选择 · 原第 26 题",
+        "answer": 2,
+        "explanation": "products 是被制造，用 are made。原卷 D 选项缺少点号，已恢复选项分隔。"
+      },
+      {
+        "id": "g5-27",
+        "number": 27,
+        "part": "单项选择",
+        "prompt": "---Why does the earth look blue in space?\n---Because most of the earth 's surface_        by water.",
+        "options": [
+          "covers",
+          "is covered",
+          "cover",
+          "are covered"
+        ],
+        "label": "单项选择 · 原第 27 题",
+        "answer": 1,
+        "explanation": "surface 单数，被水覆盖，用 is covered。"
+      },
+      {
+        "id": "g5-28",
+        "number": 28,
+        "part": "单项选择",
+        "prompt": "---How often      your school sports meeting        ?\n---Every two years.",
+        "options": [
+          "does; hold",
+          "are; held",
+          "was; held",
+          "is; held"
+        ],
+        "label": "单项选择 · 原第 28 题",
+        "answer": 3,
+        "explanation": "主语 school sports meeting 单数，用 is...held。"
+      },
+      {
+        "id": "g5-29",
+        "number": 29,
+        "part": "单项选择",
+        "prompt": "We learn how to surf the Internet because it        widely       in the world.",
+        "options": [
+          "is; used",
+          "is ;  using",
+          "does; use",
+          "was; uesed"
+        ],
+        "label": "单项选择 · 原第 29 题",
+        "answer": 0,
+        "explanation": "Internet 被使用，用 is used。"
+      },
+      {
+        "id": "g5-30",
+        "number": 30,
+        "part": "单项选择",
+        "prompt": "---Long time no see!\n---I've just returned. I       to Zhengzhou for a meeting last month.",
+        "options": [
+          "am sent",
+          "was sent",
+          "am sending",
+          "was sending"
+        ],
+        "label": "单项选择 · 原第 30 题",
+        "answer": 1,
+        "explanation": "last month，过去被动语态 was sent。"
+      },
+      {
+        "id": "g5-31",
+        "number": 1,
+        "part": "词形填空",
+        "prompt": "I am looking for a man    _____    (name)Tom.",
+        "options": [],
+        "label": "词形填空 · 原第 1 题",
+        "reference": "named",
+        "explanation": "a man named Tom，过去分词作定语，表示名叫汤姆的人。"
+      },
+      {
+        "id": "g5-32",
+        "number": 2,
+        "part": "词形填空",
+        "prompt": "Lunyu    ______      (think)to be one of the great Chinese books.",
+        "options": [],
+        "label": "词形填空 · 原第 2 题",
+        "reference": "is thought",
+        "explanation": "be thought to be 被认为是。"
+      },
+      {
+        "id": "g5-33",
+        "number": 3,
+        "part": "词形填空",
+        "prompt": "Lucy is often seen     _____    (help)her classmates with homework.",
+        "options": [],
+        "label": "词形填空 · 原第 3 题",
+        "reference": "to help",
+        "explanation": "see sb do 的被动形式恢复 to：be seen to help。"
+      },
+      {
+        "id": "g5-34",
+        "number": 4,
+        "part": "词形填空",
+        "prompt": "The  Iphone8   _____   (sell)well so that all the phones    ______     (sell)out.",
+        "options": [],
+        "label": "词形填空 · 原第 4 题",
+        "reference": "sells; are sold / sells; have been sold",
+        "explanation": "sell well 主动表销售情况；售罄用被动 sell out，具体时态可随语境。"
+      },
+      {
+        "id": "g5-35",
+        "number": 5,
+        "part": "词形填空",
+        "prompt": "Neither of them    ____      (make)in U. S. A.",
+        "options": [],
+        "label": "词形填空 · 原第 5 题",
+        "reference": "is made / was made",
+        "explanation": "Neither of them 传统考点按单数，被动语态；原句未给出明确时间。"
+      },
+      {
+        "id": "g5-36",
+        "number": 6,
+        "part": "词形填空",
+        "prompt": "The Great Wall    ______     (know)all over the world",
+        "options": [],
+        "label": "词形填空 · 原第 6 题",
+        "reference": "is known",
+        "explanation": "be known 为被知晓，一般现在时。"
+      }
+    ]
+  },
+  {
+    "id": "grammar-6",
+    "subject": "english",
+    "kind": "语法专项",
+    "title": "九下二轮复习 · 情态动词",
+    "description": "专项（6） · 选择、词形或句子表达",
+    "source": "用户提供《九下二轮复习语法3》；原卷来源标注未经核验；英语答案为独立编写的参考答案。",
+    "pages": [
+      "/worksheets/grammar/page-01.jpg",
+      "/worksheets/grammar/page-02.jpg",
+      "/worksheets/grammar/page-03.jpg",
+      "/worksheets/grammar/page-04.jpg",
+      "/worksheets/grammar/page-05.jpg",
+      "/worksheets/grammar/page-06.jpg",
+      "/worksheets/grammar/page-07.jpg",
+      "/worksheets/grammar/page-08.jpg",
+      "/worksheets/grammar/page-09.jpg",
+      "/worksheets/grammar/page-10.jpg",
+      "/worksheets/grammar/page-11.jpg",
+      "/worksheets/grammar/page-12.jpg"
+    ],
+    "questions": [
+      {
+        "id": "g6-1",
+        "number": 1,
+        "part": "单项选择",
+        "prompt": "—Simon, I’m afraid we can’t complete the model spaceship this afternoon.\n—Well, we 　　　　finish it today. It’s fine if we give it to Mr. White tomorrow.",
+        "options": [
+          "mustn’t",
+          "can’t",
+          "needn’t",
+          "shouldn’t"
+        ],
+        "label": "单项选择 · 原第 1 题",
+        "answer": 2,
+        "explanation": "明天交也可以，所以今天不必完成，用 needn't。"
+      },
+      {
+        "id": "g6-2",
+        "number": 2,
+        "part": "单项选择",
+        "prompt": "—Can we play soccer here?\n—No, you play it near the road. That’s too dangerous!",
+        "options": [
+          "can",
+          "may",
+          "won’t",
+          "mustn’t"
+        ],
+        "label": "单项选择 · 原第 2 题",
+        "answer": 3,
+        "explanation": "靠近马路踢球太危险，表示禁止用 mustn't。"
+      },
+      {
+        "id": "g6-3",
+        "number": 3,
+        "part": "单项选择",
+        "prompt": "—Did you spend much time driving back to your hometown during the National Day holiday?\n—Yes. There was too much traffic. What’s more, driving on the high-way 　　　　be very dangerous, so you 　　　　be too careful.",
+        "options": [
+          "must; should",
+          "can; can’t",
+          "might; must",
+          "may; can’t"
+        ],
+        "label": "单项选择 · 原第 3 题",
+        "explanation": "can 表示一般可能性；can't be too careful 意为再小心也不为过。may 表示可能在此语境也可解释，保留疑义。",
+        "reference": "B；D 的 may 也有可解释的语境",
+        "reviewNote": "原题存在不同解释，本题不计自动得分。"
+      },
+      {
+        "id": "g6-4",
+        "number": 4,
+        "part": "单项选择",
+        "prompt": "— I take photos here?\n—No, you mustn’t. Don’t you see the sign “NO PHOTOS”?",
+        "options": [
+          "Would",
+          "May",
+          "Must",
+          "Should"
+        ],
+        "label": "单项选择 · 原第 4 题",
+        "answer": 1,
+        "explanation": "请求许可用 May I...? 否定回答可以是 mustn't。"
+      },
+      {
+        "id": "g6-5",
+        "number": 5,
+        "part": "单项选择",
+        "prompt": "We should learn some basic life skills since we 　　　　depend on ourselves some day.",
+        "options": [
+          "can",
+          "can’t",
+          "must",
+          "mustn’t"
+        ],
+        "label": "单项选择 · 原第 5 题",
+        "answer": 2,
+        "explanation": "将来必须依靠自己，用 must 表示必须。"
+      },
+      {
+        "id": "g6-6",
+        "number": 6,
+        "part": "单项选择",
+        "prompt": "Ants are pretty small. You might think that they be rather weak. But what you might not know is that ants are actually very strong for their size.",
+        "options": [
+          "need",
+          "can’t",
+          "must",
+          "should"
+        ],
+        "label": "单项选择 · 原第 6 题",
+        "answer": 2,
+        "explanation": "从蚂蚁小推测其弱，用 must 表肯定推测。"
+      },
+      {
+        "id": "g6-7",
+        "number": 7,
+        "part": "单项选择",
+        "prompt": "—Mum, may I go to see a film with my cousin?\n—You go if you have finished your homework.",
+        "options": [
+          "must",
+          "need",
+          "should",
+          "can"
+        ],
+        "label": "单项选择 · 原第 7 题",
+        "answer": 3,
+        "explanation": "完成作业就允许去，用 can。"
+      },
+      {
+        "id": "g6-8",
+        "number": 8,
+        "part": "单项选择",
+        "prompt": "—Some people don’t show their talents at the very beginning.\n—I agree. Even Einstein read until he was seven.",
+        "options": [
+          "can’t",
+          "mustn’t",
+          "couldn’t",
+          "needn’t"
+        ],
+        "label": "单项选择 · 原第 8 题",
+        "answer": 2,
+        "explanation": "until seven 对应过去能力，couldn't read until...。"
+      },
+      {
+        "id": "g6-9",
+        "number": 9,
+        "part": "单项选择",
+        "prompt": "—Will you stay here for dinner with us?\n—Sorry, I 　　　　. My mother is waiting for me at home.",
+        "options": [
+          "mustn’t",
+          "can’t",
+          "needn’t",
+          "couldn’t"
+        ],
+        "label": "单项选择 · 原第 9 题",
+        "answer": 1,
+        "explanation": "不能留下吃饭，表示现实条件不允许，用 can't。"
+      },
+      {
+        "id": "g6-10",
+        "number": 10,
+        "part": "单项选择",
+        "prompt": "—Kangkang, I saw your English teacher in the office just now.\n—It be him. He to Shanghai on business.",
+        "options": [
+          "must; has gone",
+          "can’t; has been",
+          "must; has been",
+          "can’t; has gone"
+        ],
+        "label": "单项选择 · 原第 10 题",
+        "answer": 3,
+        "explanation": "已经出差去了，所以不可能是他：can't；has gone。"
+      },
+      {
+        "id": "g6-11",
+        "number": 11,
+        "part": "单项选择",
+        "prompt": "The pubic sign in the library means people 　　　　smoke there.",
+        "options": [
+          "could",
+          "must",
+          "couldn’t",
+          "mustn’t"
+        ],
+        "label": "单项选择 · 原第 11 题",
+        "answer": 3,
+        "explanation": "图书馆禁止吸烟，用 mustn't。"
+      }
+    ]
+  },
+  {
+    "id": "grammar-7",
+    "subject": "english",
+    "kind": "语法专项",
+    "title": "九下二轮复习 · 形容词与副词",
+    "description": "专项（7） · 选择、词形或句子表达",
+    "source": "用户提供《九下二轮复习语法3》；原卷来源标注未经核验；英语答案为独立编写的参考答案。",
+    "pages": [
+      "/worksheets/grammar/page-01.jpg",
+      "/worksheets/grammar/page-02.jpg",
+      "/worksheets/grammar/page-03.jpg",
+      "/worksheets/grammar/page-04.jpg",
+      "/worksheets/grammar/page-05.jpg",
+      "/worksheets/grammar/page-06.jpg",
+      "/worksheets/grammar/page-07.jpg",
+      "/worksheets/grammar/page-08.jpg",
+      "/worksheets/grammar/page-09.jpg",
+      "/worksheets/grammar/page-10.jpg",
+      "/worksheets/grammar/page-11.jpg",
+      "/worksheets/grammar/page-12.jpg"
+    ],
+    "questions": [
+      {
+        "id": "g7-1",
+        "number": 1,
+        "part": "单项选择",
+        "prompt": "The fish smells                  . It must be out of date.",
+        "options": [
+          "good",
+          "well",
+          "bad",
+          "badly"
+        ],
+        "label": "单项选择 · 原第 1 题",
+        "answer": 2,
+        "explanation": "smell 为系动词，用形容词 bad；out of date 提示已变质。"
+      },
+      {
+        "id": "g7-2",
+        "number": 2,
+        "part": "单项选择",
+        "prompt": "—How can I speak English                  you?—You'd better speak more. I think.",
+        "options": [
+          "as good as",
+          "more than",
+          "as well as",
+          "as much as"
+        ],
+        "label": "单项选择 · 原第 2 题",
+        "answer": 2,
+        "explanation": "speak 要用副词 well，as well as 表示和……一样好。"
+      },
+      {
+        "id": "g7-3",
+        "number": 3,
+        "part": "单项选择",
+        "prompt": "Zhong Yan's_         brother is a student. He is two years              than her.",
+        "options": [
+          "older, elder",
+          "elder, elder",
+          "elder, older",
+          "older, older"
+        ],
+        "label": "单项选择 · 原第 3 题",
+        "answer": 2,
+        "explanation": "elder brother 表示哥哥；年龄比较用 older than。"
+      },
+      {
+        "id": "g7-4",
+        "number": 4,
+        "part": "单项选择",
+        "prompt": "My sister is good at sports. She can jump_               than me.",
+        "options": [
+          "highest",
+          "very high",
+          "too high",
+          "much  higher"
+        ],
+        "label": "单项选择 · 原第 4 题",
+        "answer": 3,
+        "explanation": "than 要用比较级，much 可以修饰 higher。"
+      },
+      {
+        "id": "g7-5",
+        "number": 5,
+        "part": "单项选择",
+        "prompt": "—Roy never likes junk food.\n—Neither do I. That's probably why I am becoming                  now.",
+        "options": [
+          "healthy and weak",
+          "healthier and healthier",
+          "more and more healthy",
+          "more and more healthily"
+        ],
+        "label": "单项选择 · 原第 5 题",
+        "explanation": "healthier and healthier 表示越来越健康；more and more healthy 在部分用法中也成立，作参考核对。",
+        "reference": "B；C 在部分用法中也可成立",
+        "reviewNote": "原题存在不同解释，本题不计自动得分。"
+      },
+      {
+        "id": "g7-6",
+        "number": 6,
+        "part": "单项选择",
+        "prompt": "Oct. 15th was one of                     days in 2003. Shenzhou-V was sent up successfully.",
+        "options": [
+          "exciting",
+          "more exciting",
+          "the most exciting",
+          "much exciting."
+        ],
+        "label": "单项选择 · 原第 6 题",
+        "answer": 2,
+        "explanation": "one of + the + 形容词最高级 + 复数名词。"
+      },
+      {
+        "id": "g7-7",
+        "number": 7,
+        "part": "单项选择",
+        "prompt": "The more exercise you take, the                  you will be.",
+        "options": [
+          "weaker",
+          "healthier",
+          "luckier",
+          "worse"
+        ],
+        "label": "单项选择 · 原第 7 题",
+        "answer": 1,
+        "explanation": "the more...the healthier... 表示越运动越健康。"
+      },
+      {
+        "id": "g7-8",
+        "number": 8,
+        "part": "单项选择",
+        "prompt": "Everyone knows China is getting                .",
+        "options": [
+          "strong and strong",
+          "stronger and stronger",
+          "more strong and strong",
+          "strongest and strongest"
+        ],
+        "label": "单项选择 · 原第 8 题",
+        "answer": 1,
+        "explanation": "stronger and stronger 表示越来越强大。"
+      },
+      {
+        "id": "g7-9",
+        "number": 9,
+        "part": "单项选择",
+        "prompt": "Wuhan is larger than                  city in Guangdong.",
+        "options": [
+          "any",
+          "other",
+          "any other",
+          "another"
+        ],
+        "label": "单项选择 · 原第 9 题",
+        "answer": 0,
+        "explanation": "武汉不属于广东，跨范围比较用 any city。"
+      },
+      {
+        "id": "g7-10",
+        "number": 10,
+        "part": "单项选择",
+        "prompt": "The food here is less delicious than                  in Guangdong.",
+        "options": [
+          "it",
+          "that",
+          "one",
+          "this"
+        ],
+        "label": "单项选择 · 原第 10 题",
+        "answer": 1,
+        "explanation": "that 代替前面不可数名词 food，避免重复。"
+      },
+      {
+        "id": "g7-11",
+        "number": 11,
+        "part": "单项选择",
+        "prompt": "A                  girl named Dong Xinyi looked after her disabled father.",
+        "options": [
+          "three-year-old",
+          "three-years-old",
+          "three years old",
+          "three year old"
+        ],
+        "label": "单项选择 · 原第 11 题",
+        "answer": 0,
+        "explanation": "复合定语 three-year-old 中 year 不用复数。"
+      },
+      {
+        "id": "g7-12",
+        "number": 12,
+        "part": "单项选择",
+        "prompt": "He speaks French well, but of course not                  a person born in France.",
+        "options": [
+          "as clear as",
+          "clearer than",
+          "as clearly as",
+          "the more clearly"
+        ],
+        "label": "单项选择 · 原第 12 题",
+        "answer": 2,
+        "explanation": "修饰 speaks 用 clearly；not as clearly as 表示不如……清楚。"
+      },
+      {
+        "id": "g7-13",
+        "number": 13,
+        "part": "单项选择",
+        "prompt": "It will be             if you buy a return ticket on the train when you travel in England.",
+        "options": [
+          "much cheap",
+          "more cheaply",
+          "much cheaper",
+          "much more cheaper"
+        ],
+        "label": "单项选择 · 原第 13 题",
+        "answer": 2,
+        "explanation": "much 修饰比较级 cheaper，不能重复 more。"
+      },
+      {
+        "id": "g7-14",
+        "number": 14,
+        "part": "单项选择",
+        "prompt": "Lanzhou is the only capital city that the Yellow River, the second        river in China, passes through.",
+        "options": [
+          "long",
+          "longest",
+          "longer",
+          "length"
+        ],
+        "label": "单项选择 · 原第 14 题",
+        "answer": 1,
+        "explanation": "the second longest 表示第二长。"
+      },
+      {
+        "id": "g7-15",
+        "number": 15,
+        "part": "单项选择",
+        "prompt": "People care more about food safety now, for they want to eat",
+        "options": [
+          "health",
+          "healthier",
+          "more healthily",
+          "healthy"
+        ],
+        "label": "单项选择 · 原第 15 题",
+        "answer": 2,
+        "explanation": "修饰 eat 用副词 more healthily。"
+      }
+    ]
+  },
+  {
+    "id": "grammar-8",
+    "subject": "english",
+    "kind": "语法专项",
+    "title": "九下二轮复习 · 名词综合",
+    "description": "专项（8） · 选择、词形或句子表达",
+    "source": "用户提供《九下二轮复习语法3》；原卷来源标注未经核验；英语答案为独立编写的参考答案。",
+    "pages": [
+      "/worksheets/grammar/page-01.jpg",
+      "/worksheets/grammar/page-02.jpg",
+      "/worksheets/grammar/page-03.jpg",
+      "/worksheets/grammar/page-04.jpg",
+      "/worksheets/grammar/page-05.jpg",
+      "/worksheets/grammar/page-06.jpg",
+      "/worksheets/grammar/page-07.jpg",
+      "/worksheets/grammar/page-08.jpg",
+      "/worksheets/grammar/page-09.jpg",
+      "/worksheets/grammar/page-10.jpg",
+      "/worksheets/grammar/page-11.jpg",
+      "/worksheets/grammar/page-12.jpg"
+    ],
+    "questions": [
+      {
+        "id": "g8-1",
+        "number": 1,
+        "part": "单项选择",
+        "prompt": "—Danny,  you look so happy!     —Because I got a good           just now.",
+        "options": [
+          "news",
+          "job",
+          "advice",
+          "paper"
+        ],
+        "label": "单项选择 · 原第 1 题",
+        "answer": 1,
+        "explanation": "a good job 表示获得一份好工作。news、advice 不可数。"
+      },
+      {
+        "id": "g8-2",
+        "number": 2,
+        "part": "单项选择",
+        "prompt": "There are a lot of          in the factory. They work very hard.",
+        "options": [
+          "man workers",
+          "women workers",
+          "men worker",
+          "women worker"
+        ],
+        "label": "单项选择 · 原第 2 题",
+        "answer": 1,
+        "explanation": "man/woman 作定语修饰复数名词时也变复数：women workers。"
+      },
+      {
+        "id": "g8-3",
+        "number": 3,
+        "part": "单项选择",
+        "prompt": "—Lucy,  how much do you think is the pair of shoes?      —Twenty dollars        enough.",
+        "options": [
+          "is",
+          "were",
+          "am",
+          "be"
+        ],
+        "label": "单项选择 · 原第 3 题",
+        "answer": 0,
+        "explanation": "金额看成整体，谓语用 is。"
+      },
+      {
+        "id": "g8-4",
+        "number": 4,
+        "part": "单项选择",
+        "prompt": "—Uncle,  how far is your company from here?    —It's about            walk.",
+        "options": [
+          "ten minute",
+          "ten minutes",
+          "ten minutes'",
+          "ten minute's"
+        ],
+        "label": "单项选择 · 原第 4 题",
+        "answer": 2,
+        "explanation": "十分钟的路程用 ten minutes' walk。"
+      },
+      {
+        "id": "g8-5",
+        "number": 5,
+        "part": "单项选择",
+        "prompt": "Yesterday afternoon           fathers didn't attend the class meeting because they went to Beijing.",
+        "options": [
+          "Danny and Lily's",
+          "Danny's and Lily's",
+          "Danny and Lily",
+          "Danny's and Lily"
+        ],
+        "label": "单项选择 · 原第 5 题",
+        "answer": 1,
+        "explanation": "两人的父亲分别所有，两个名字都加 's。"
+      },
+      {
+        "id": "g8-6",
+        "number": 6,
+        "part": "单项选择",
+        "prompt": "Bill Smith, an old friend of            ,  has decided to give up smoking.",
+        "options": [
+          "fathers",
+          "my fathers.",
+          "my father's",
+          "my fathers'"
+        ],
+        "label": "单项选择 · 原第 6 题",
+        "answer": 2,
+        "explanation": "双重所有格：an old friend of my father's。"
+      },
+      {
+        "id": "g8-7",
+        "number": 7,
+        "part": "单项选择",
+        "prompt": "Jim had no         why Lisa left the party without a word.",
+        "options": [
+          "need",
+          "idea",
+          "mind",
+          "chance"
+        ],
+        "label": "单项选择 · 原第 7 题",
+        "answer": 1,
+        "explanation": "have no idea 表示不知道。"
+      },
+      {
+        "id": "g8-8",
+        "number": 8,
+        "part": "单项选择",
+        "prompt": "For many people,  it's common             that music can change how we feel.",
+        "options": [
+          "direction",
+          "information",
+          "knowledge",
+          "instruction"
+        ],
+        "label": "单项选择 · 原第 8 题",
+        "answer": 2,
+        "explanation": "common knowledge 表示常识。"
+      },
+      {
+        "id": "g8-9",
+        "number": 9,
+        "part": "单项选择",
+        "prompt": "We should speed up the Internet and lower the          .",
+        "options": [
+          "money",
+          "price",
+          "value",
+          "service"
+        ],
+        "label": "单项选择 · 原第 9 题",
+        "answer": 1,
+        "explanation": "降低价格用 lower the price。"
+      },
+      {
+        "id": "g8-10",
+        "number": 10,
+        "part": "单项选择",
+        "prompt": "I want to write to my grandmother. Please pass me         .",
+        "options": [
+          "two piece of paper",
+          "two piece of papers",
+          "two pieces of paper",
+          "two pieces of papers"
+        ],
+        "label": "单项选择 · 原第 10 题",
+        "answer": 2,
+        "explanation": "paper 表纸张不可数，two pieces of paper。"
+      },
+      {
+        "id": "g8-11",
+        "number": 11,
+        "part": "单项选择",
+        "prompt": "—Can you get a piano for me,  dear?\n—But there isn't enough          for it in our house.",
+        "options": [
+          "place",
+          "floor",
+          "room",
+          "ground"
+        ],
+        "label": "单项选择 · 原第 11 题",
+        "answer": 2,
+        "explanation": "room 表示空间，是不可数名词。"
+      },
+      {
+        "id": "g8-12",
+        "number": 12,
+        "part": "单项选择",
+        "prompt": "I want sweet milk. Put some        in my cup,  please.",
+        "options": [
+          "ice",
+          "soup",
+          "salt",
+          "sugar"
+        ],
+        "label": "单项选择 · 原第 12 题",
+        "answer": 3,
+        "explanation": "甜牛奶需要糖 sugar。"
+      },
+      {
+        "id": "g8-13",
+        "number": 13,
+        "part": "单项选择",
+        "prompt": "It's difficult to hear your             because the         of traffic is too high.",
+        "options": [
+          "voice;noise",
+          "sound;voice",
+          "noise;sound",
+          "noise;voice"
+        ],
+        "label": "单项选择 · 原第 13 题",
+        "answer": 0,
+        "explanation": "人的嗓音用 voice；交通噪声用 noise。"
+      },
+      {
+        "id": "g8-14",
+        "number": 14,
+        "part": "单项选择",
+        "prompt": "My father enjoys playing tennis. It's one of his",
+        "options": [
+          "habit",
+          "habits",
+          "hobby",
+          "hobbies"
+        ],
+        "label": "单项选择 · 原第 14 题",
+        "answer": 3,
+        "explanation": "one of 后用复数 hobbies。"
+      },
+      {
+        "id": "g8-15",
+        "number": 15,
+        "part": "单项选择",
+        "prompt": "—Where is David?\n—He's left a(n)                   saying that he has something important to do.",
+        "options": [
+          "advice",
+          "news",
+          "message",
+          "sentence"
+        ],
+        "label": "单项选择 · 原第 15 题",
+        "answer": 2,
+        "explanation": "leave a message 表示留口信。"
+      },
+      {
+        "id": "g8-16",
+        "number": 16,
+        "part": "单项选择",
+        "prompt": "—Lily, let's make vegetable salad. How many                  do we need? —One is enough.",
+        "options": [
+          "oranges",
+          "potato",
+          "tomatoes",
+          "cheese"
+        ],
+        "label": "单项选择 · 原第 16 题",
+        "explanation": "How many 后用复数；oranges 和 tomatoes 都可用于蔬菜沙拉，语境没有足够信息唯一排除其中之一。",
+        "reference": "A / C，原题信息不足以唯一确定",
+        "reviewNote": "原题存在不同解释，本题不计自动得分。"
+      },
+      {
+        "id": "g8-17",
+        "number": 17,
+        "part": "单项选择",
+        "prompt": "—Bill is ill. Do you know what's wrong with him?\n—Poor boy. His illness is the              of eating bad food.",
+        "options": [
+          "cause",
+          "result",
+          "reason",
+          "end"
+        ],
+        "label": "单项选择 · 原第 17 题",
+        "answer": 1,
+        "explanation": "疾病是吃坏食物的结果，用 result。"
+      },
+      {
+        "id": "g8-18",
+        "number": 18,
+        "part": "单项选择",
+        "prompt": "After a three-day heavy rain,  the lake rose              .",
+        "options": [
+          "two feet and a half",
+          "two and a half foot",
+          "two and half feet",
+          "two foot and a half"
+        ],
+        "label": "单项选择 · 原第 18 题",
+        "answer": 0,
+        "explanation": "两英尺半为 two feet and a half。"
+      },
+      {
+        "id": "g8-19",
+        "number": 19,
+        "part": "单项选择",
+        "prompt": "A smart phone makes a big            to our life.",
+        "options": [
+          "difference",
+          "decision",
+          "progress",
+          "prediction"
+        ],
+        "label": "单项选择 · 原第 19 题",
+        "answer": 0,
+        "explanation": "make a difference to 为固定短语。"
+      },
+      {
+        "id": "g8-20",
+        "number": 20,
+        "part": "单项选择",
+        "prompt": "—What would you like for breakfast?—I'd like             .",
+        "options": [
+          "tomato noodle",
+          "tomato noodles",
+          "tomatoes noodle",
+          "tomatoes noodles"
+        ],
+        "label": "单项选择 · 原第 20 题",
+        "answer": 1,
+        "explanation": "tomato 作名词定语通常用单数，noodles 用复数。"
+      },
+      {
+        "id": "g8-21",
+        "number": 21,
+        "part": "单项选择",
+        "prompt": "There are many websites on the Internet and there _________ a lot of useful_________on the websites.",
+        "options": [
+          "are, informations",
+          "are, information",
+          "is, informations",
+          "is, information"
+        ],
+        "label": "单项选择 · 原第 21 题",
+        "answer": 3,
+        "explanation": "information 不可数，there is a lot of useful information。"
+      },
+      {
+        "id": "g8-22",
+        "number": 22,
+        "part": "单项选择",
+        "prompt": "—You may go to Milan for a free trip.\n—It's a very kind              ,  but I really can't accept it.",
+        "options": [
+          "excuse",
+          "offer",
+          "promise",
+          "decision"
+        ],
+        "label": "单项选择 · 原第 22 题",
+        "answer": 1,
+        "explanation": "免费旅行是好意或提议，用 offer。"
+      },
+      {
+        "id": "g8-23",
+        "number": 23,
+        "part": "单项选择",
+        "prompt": "He was born in Germany, but he has made China his                 .",
+        "options": [
+          "family",
+          "address",
+          "house",
+          "home"
+        ],
+        "label": "单项选择 · 原第 23 题",
+        "answer": 3,
+        "explanation": "make China his home 表示把中国作为家园。"
+      },
+      {
+        "id": "g8-24",
+        "number": 24,
+        "part": "单项选择",
+        "prompt": "It's cold today. Take your              with you when you go out.",
+        "options": [
+          "knife",
+          "coat",
+          "brush",
+          "key"
+        ],
+        "label": "单项选择 · 原第 24 题",
+        "answer": 1,
+        "explanation": "天冷出门带 coat。"
+      },
+      {
+        "id": "g8-25",
+        "number": 25,
+        "part": "单项选择",
+        "prompt": "The broken           may cut into your hand if you touch it. You should be careful.",
+        "options": [
+          "glass",
+          "glasses",
+          "candle",
+          "candles"
+        ],
+        "label": "单项选择 · 原第 25 题",
+        "answer": 0,
+        "explanation": "broken glass 表示碎玻璃，可能割伤手。"
+      },
+      {
+        "id": "g8-26",
+        "number": 26,
+        "part": "单项选择",
+        "prompt": "It's sports time. Most            students in Class 1 are playing football on the playground.",
+        "options": [
+          "boy",
+          "boys",
+          "boy's",
+          "boys'"
+        ],
+        "label": "单项选择 · 原第 26 题",
+        "answer": 0,
+        "explanation": "boy 作定语一般用单数，boy students。"
+      },
+      {
+        "id": "g8-27",
+        "number": 27,
+        "part": "单项选择",
+        "prompt": "—Are you sure this is a photo           ,  the famous comedy actress?\n—It surprised you, didn’t it? But she was once really thin.",
+        "options": [
+          "by Jia Ling",
+          "by  Jia Ling's",
+          "of Jia Ling",
+          "of Jia Ling's"
+        ],
+        "label": "单项选择 · 原第 27 题",
+        "answer": 2,
+        "explanation": "照片上是贾玲，用 a photo of Jia Ling。"
+      },
+      {
+        "id": "g8-28",
+        "number": 28,
+        "part": "单项选择",
+        "prompt": "—Would you like           tea?   —No,  thanks. I  have  drunk  two _________ .",
+        "options": [
+          "any, bottles of orange",
+          "some, bottles of orange",
+          "many, bottles of oranges",
+          "few,  bottle of oranges"
+        ],
+        "label": "单项选择 · 原第 28 题",
+        "answer": 1,
+        "explanation": "邀请用 some tea；orange 表示橙汁时不可数，two bottles of orange。"
+      },
+      {
+        "id": "g8-29",
+        "number": 29,
+        "part": "单项选择",
+        "prompt": "It really took him                    to draw the nice horse.",
+        "options": [
+          "sometimes",
+          "hour",
+          "long  time",
+          "some time"
+        ],
+        "label": "单项选择 · 原第 29 题",
+        "answer": 3,
+        "explanation": "some time 表示一段时间；sometimes 意为有时。"
+      },
+      {
+        "id": "g8-30",
+        "number": 30,
+        "part": "单项选择",
+        "prompt": "A group of                will visit the museum tomorrow.",
+        "options": [
+          "Germany",
+          "Australian",
+          "Japanese",
+          "American"
+        ],
+        "label": "单项选择 · 原第 30 题",
+        "answer": 2,
+        "explanation": "Japanese 的单复数形式相同，其余选项不适合作复数人的名称。"
+      },
+      {
+        "id": "g8-31",
+        "number": 1,
+        "part": "词形填空",
+        "prompt": "The ground is covered with yellow__________________(leaf).",
+        "options": [],
+        "label": "词形填空 · 原第 1 题",
+        "reference": "leaves",
+        "explanation": "leaf 的复数为 leaves。"
+      },
+      {
+        "id": "g8-32",
+        "number": 2,
+        "part": "词形填空",
+        "prompt": "Danny, which do you prefer, carrots or __________________ (potato)?",
+        "options": [],
+        "label": "词形填空 · 原第 2 题",
+        "reference": "potatoes",
+        "explanation": "potato 的复数加 es。"
+      },
+      {
+        "id": "g8-33",
+        "number": 3,
+        "part": "词形填空",
+        "prompt": "Please pass me __________________ (today) newspaper on the table.",
+        "options": [],
+        "label": "词形填空 · 原第 3 题",
+        "reference": "today's",
+        "explanation": "今天的报纸用名词所有格 today's。"
+      },
+      {
+        "id": "g8-34",
+        "number": 4,
+        "part": "词形填空",
+        "prompt": "—Sometimes I feel nervous when I make __________________(communicate) with strangers.\n—Take it easy, please.",
+        "options": [],
+        "label": "词形填空 · 原第 4 题",
+        "reference": "communication",
+        "explanation": "make communication with，动词后用名词 communication；更自然表达是 communicate with。"
+      },
+      {
+        "id": "g8-35",
+        "number": 5,
+        "part": "词形填空",
+        "prompt": "Polly is one of the smartest __________________(monkey) in the zoo.",
+        "options": [],
+        "label": "词形填空 · 原第 5 题",
+        "reference": "monkeys",
+        "explanation": "one of + 复数名词，monkey 复数加 s。"
+      }
+    ]
+  },
+  {
+    "id": "reading-1",
+    "subject": "english",
+    "kind": "时文阅读",
+    "title": "野生动物与人类投喂",
+    "description": "Passage 1 · 阅读材料、词汇拓展与 4 道理解题",
+    "source": "用户提供《时文阅读1》；按原文作答；参考答案由本站独立编写。",
+    "pages": [
+      "/worksheets/reading/page-01.jpg",
+      "/worksheets/reading/page-02.jpg",
+      "/worksheets/reading/page-03.jpg"
+    ],
+    "questions": [
+      {
+        "id": "r1-1",
+        "number": 1,
+        "label": "Passage 1 · 第 1 题",
+        "prompt": "What happened to the wolf in the nature reserve?",
+        "options": [
+          "It died in the end.",
+          "Zoo workers saved it.",
+          "It became someone’s pet.",
+          "It grew fat and happy."
+        ],
+        "answer": 3,
+        "explanation": "第一段写狼因游客投喂，从瘦弱变得肥胖、快乐。"
+      },
+      {
+        "id": "r1-2",
+        "number": 2,
+        "label": "Passage 1 · 第 2 题",
+        "prompt": "How does human feeding affect bottlenose dolphins?",
+        "options": [
+          "Dolphins become more friendly to humans.",
+          "Dolphins start to know the dangers from humans.",
+          "The dolphins fed by humans die more easily.",
+          "More dolphins choose to find food by themselves."
+        ],
+        "answer": 2,
+        "explanation": "文章引用研究：从船只获取食物的海豚死亡风险更高。"
+      },
+      {
+        "id": "r1-3",
+        "number": 3,
+        "label": "Passage 1 · 第 3 题",
+        "prompt": "What problem might humans face if they feed wild animals?",
+        "options": [
+          "They will get warnings.",
+          "They may get sick.",
+          "The animals may get sick.",
+          "The animals will never depend on themselves."
+        ],
+        "answer": 1,
+        "explanation": "文中指出患病的动物可能把疾病传给投喂者。"
+      },
+      {
+        "id": "r1-4",
+        "number": 4,
+        "label": "Passage 1 · 第 4 题",
+        "prompt": "What suggestion does the story give?",
+        "options": [
+          "We should take care of wild animals by ourselves.",
+          "We should leave the wild animals to die.",
+          "Don’t feed wild animals by ourselves.",
+          "It is correct to feed wild animals."
+        ],
+        "answer": 2,
+        "explanation": "末段建议联系相关部门，而不是自行投喂。"
+      }
+    ]
+  },
+  {
+    "id": "reading-2",
+    "subject": "english",
+    "kind": "时文阅读",
+    "title": "漂亮石头背后的风险",
+    "description": "Passage 2 · 阅读材料、词汇拓展与 4 道理解题",
+    "source": "用户提供《时文阅读1》；按原文作答；参考答案由本站独立编写。",
+    "pages": [
+      "/worksheets/reading/page-03.jpg",
+      "/worksheets/reading/page-04.jpg",
+      "/worksheets/reading/page-05.jpg"
+    ],
+    "questions": [
+      {
+        "id": "r2-1",
+        "number": 1,
+        "label": "Passage 2 · 第 1 题",
+        "prompt": "Why does the writer use quotation marks with the word natural?",
+        "options": [
+          "There are no natural stones in stores and streets.",
+          "Only colorful stones are natural.",
+          "Those stones are not beautiful at all.",
+          "The lines on some stones are unnatural."
+        ],
+        "answer": 3,
+        "explanation": "引号暗示所谓天然纹路未必天然，后文提到染料。"
+      },
+      {
+        "id": "r2-2",
+        "number": 2,
+        "label": "Passage 2 · 第 2 题",
+        "prompt": "What do we know about the stones brought in by the traveler?",
+        "options": [
+          "They caused cancer in many other travelers.",
+          "Their radiation level cannot be tested at Dalian Customs.",
+          "The thorium-232 in them is much less than that in other stones.",
+          "The stones have things in them that are bad for people’s health."
+        ],
+        "answer": 3,
+        "explanation": "依据文中检测结果，石头含有危害健康的成分，其他选项超出或违背原文。"
+      },
+      {
+        "id": "r2-3",
+        "number": 3,
+        "label": "Passage 2 · 第 3 题",
+        "prompt": "What should we do when buying things overseas?",
+        "options": [
+          "Check the lines on them.",
+          "Compare them with natural stones.",
+          "Ask customs for help.",
+          "Check their component lists."
+        ],
+        "answer": 3,
+        "explanation": "原文明确建议购买前先检查成分列表。"
+      },
+      {
+        "id": "r2-4",
+        "number": 4,
+        "label": "Passage 2 · 第 4 题",
+        "prompt": "What can we learn from the last paragraph?",
+        "options": [
+          "Rubbing bead bracelets is bad for health.",
+          "Some natural stones have lead.",
+          "Dangerous stones might be around us.",
+          "Rubbing bead bracelets is good for our skin."
+        ],
+        "answer": 2,
+        "explanation": "末段说明部分染色珠子可能含危险成分，并未断言所有盘手串行为都有害。"
+      }
+    ]
+  },
+  {
+    "id": "reading-3",
+    "subject": "english",
+    "kind": "时文阅读",
+    "title": "富裕国家中的儿童贫困",
+    "description": "Passage 3 · 阅读材料、词汇拓展与 4 道理解题",
+    "source": "用户提供《时文阅读1》；按原文作答；参考答案由本站独立编写。",
+    "pages": [
+      "/worksheets/reading/page-05.jpg",
+      "/worksheets/reading/page-06.jpg"
+    ],
+    "questions": [
+      {
+        "id": "r3-1",
+        "number": 1,
+        "label": "Passage 3 · 第 1 题",
+        "prompt": "What does the video show?",
+        "options": [
+          "The UK is a poor country now.",
+          "Most of the poor children in the UK live in London.",
+          "The rich and poor live happily in London.",
+          "There are many poor children in the UK."
+        ],
+        "answer": 3,
+        "explanation": "视频引出英国仍有许多贫困儿童这一现象。"
+      },
+      {
+        "id": "r3-2",
+        "number": 2,
+        "label": "Passage 3 · 第 2 题",
+        "prompt": "What did the researchers of UNICEF find?",
+        "options": [
+          "The richer the country is, the richer the children are.",
+          "Some rich countries face growing child poverty.",
+          "There were 69,000,000 poor families in the UK in 2021.",
+          "The year 2021 saw the highest number of poor children."
+        ],
+        "answer": 1,
+        "explanation": "研究发现一些富裕国家的贫困儿童数量增长明显。"
+      },
+      {
+        "id": "r3-3",
+        "number": 3,
+        "label": "Passage 3 · 第 3 题",
+        "prompt": "According to the passage, what is the reason for the increasing number of poor children?",
+        "options": [
+          "Lower incomes of each family.",
+          "Problems in food safety.",
+          "Conflicts in their motherland.",
+          "Rising food and energy prices."
+        ],
+        "answer": 3,
+        "explanation": "文中解释食品、能源价格快速上涨，增加低收入家庭负担。"
+      },
+      {
+        "id": "r3-4",
+        "number": 4,
+        "label": "Passage 3 · 第 4 题",
+        "prompt": "Which of the following is more likely to be poor in the UK?",
+        "options": [
+          "A three-child African family.",
+          "A one-child Asian family.",
+          "A two-child white family.",
+          "A one-child white family."
+        ],
+        "answer": 0,
+        "explanation": "按文中不同背景家庭的统计比例，African families 对应比例最高；孩子数量并非文中论据。"
+      }
+    ]
+  },
+  {
+    "id": "reading-4",
+    "subject": "english",
+    "kind": "时文阅读",
+    "title": "拾金不昧与失物归还",
+    "description": "Passage 4 · 阅读材料、词汇拓展与 4 道理解题",
+    "source": "用户提供《时文阅读1》；按原文作答；参考答案由本站独立编写。",
+    "pages": [
+      "/worksheets/reading/page-06.jpg",
+      "/worksheets/reading/page-07.jpg",
+      "/worksheets/reading/page-08.jpg"
+    ],
+    "questions": [
+      {
+        "id": "r4-1",
+        "number": 1,
+        "label": "Passage 4 · 第 1 题",
+        "prompt": "What should the student do to get her phone back?",
+        "options": [
+          "Give the man 2,000 yuan.",
+          "Buy the man another phone.",
+          "Get help from the law.",
+          "Ask for help from the restaurant owner."
+        ],
+        "answer": 2,
+        "explanation": "文章写警方建议机主通过起诉解决，故选寻求法律帮助。"
+      },
+      {
+        "id": "r4-2",
+        "number": 2,
+        "label": "Passage 4 · 第 2 题",
+        "prompt": "What should finders do if they cannot reach owners?",
+        "options": [
+          "Put the things back where they were found.",
+          "Wait for the owners to look for them.",
+          "Hand over the lost things to the police.",
+          "Keep the lost things as their own."
+        ],
+        "answer": 2,
+        "explanation": "按本文第三段，应将失物交给警方。这里只考查对所给文章的理解。"
+      },
+      {
+        "id": "r4-3",
+        "number": 3,
+        "label": "Passage 4 · 第 3 题",
+        "prompt": "When can a finder ask the owner for money?",
+        "options": [
+          "The lost thing is very expensive.",
+          "The finder gives the owner back their things.",
+          "The finder spends money to help.",
+          "The owner loses the thing on purpose."
+        ],
+        "answer": 2,
+        "explanation": "文章列举保管、归还的实际支出，可以由失主偿付。"
+      },
+      {
+        "id": "r4-4",
+        "number": 4,
+        "label": "Passage 4 · 第 4 题",
+        "prompt": "In which section of a magazine can you read the text?",
+        "options": [
+          "Laws and society.",
+          "Human nature.",
+          "University courses.",
+          "Accident and safety."
+        ],
+        "answer": 0,
+        "explanation": "全文围绕归还失物的法律规则，属于法律与社会。"
+      }
+    ]
+  },
+  {
+    "id": "reading-5",
+    "subject": "english",
+    "kind": "时文阅读",
+    "title": "为什么喷嚏有气味",
+    "description": "Passage 5 · 阅读材料、词汇拓展与 4 道理解题",
+    "source": "用户提供《时文阅读1》；按原文作答；参考答案由本站独立编写。",
+    "pages": [
+      "/worksheets/reading/page-08.jpg",
+      "/worksheets/reading/page-09.jpg",
+      "/worksheets/reading/page-10.jpg"
+    ],
+    "questions": [
+      {
+        "id": "r5-1",
+        "number": 1,
+        "label": "Passage 5 · 第 1 题",
+        "prompt": "Why do sneezes sometimes smell bad?",
+        "options": [
+          "Because there are no bacteria in saliva.",
+          "Because protein smells bad in the air.",
+          "Because smelly gases in saliva come out.",
+          "Because the protein in our mouth is smelly."
+        ],
+        "answer": 2,
+        "explanation": "文章说明唾液中的气味气体随着水分散入空气而释放。"
+      },
+      {
+        "id": "r5-2",
+        "number": 2,
+        "label": "Passage 5 · 第 2 题",
+        "prompt": "What makes the sneeze of people with a cold smell worse?",
+        "options": [
+          "Saliva.",
+          "Protein in one’s mouth.",
+          "Noses and throats.",
+          "Snot and sputum with bacteria."
+        ],
+        "answer": 3,
+        "explanation": "依据第三段，是带有细菌的鼻涕和痰。"
+      },
+      {
+        "id": "r5-3",
+        "number": 3,
+        "label": "Passage 5 · 第 3 题",
+        "prompt": "What is the correct way to sneeze?",
+        "options": [
+          "Sneeze into your hands.",
+          "Sneeze into a bin.",
+          "Cover with a tissue to sneeze.",
+          "Find a clean place to sneeze in the air."
+        ],
+        "answer": 2,
+        "explanation": "本文建议用纸巾遮住口鼻，之后丢弃纸巾。"
+      },
+      {
+        "id": "r5-4",
+        "number": 4,
+        "label": "Passage 5 · 第 4 题",
+        "prompt": "What can we learn from the passage?",
+        "options": [
+          "Sneezing smells worse in cold air.",
+          "Sneezing helps people with a cold feel better.",
+          "Someone with a cold has more saliva.",
+          "Sneezing can sometimes make others sick."
+        ],
+        "answer": 3,
+        "explanation": "文章结尾说明采取合适方式可以降低使周围人患病的风险。"
+      }
+    ]
+  },
+  {
+    "id": "math-algebra",
+    "subject": "math",
+    "kind": "数学补充练习",
+    "title": "整式与分式综合练习",
+    "description": "19 道选择题 + 2 道解答题 · 原题图与完整解题过程",
+    "source": "用户提供数学组卷，原题及解析来源见页内署名。",
+    "pages": [
+      "/worksheets/math/page-01.jpg",
+      "/worksheets/math/page-02.jpg",
+      "/worksheets/math/page-03.jpg"
+    ],
+    "reviewPages": [
+      "/worksheets/math/page-04.jpg",
+      "/worksheets/math/page-05.jpg",
+      "/worksheets/math/page-06.jpg",
+      "/worksheets/math/page-07.jpg",
+      "/worksheets/math/page-08.jpg",
+      "/worksheets/math/page-09.jpg",
+      "/worksheets/math/page-10.jpg",
+      "/worksheets/math/page-11.jpg",
+      "/worksheets/math/page-12.jpg",
+      "/worksheets/math/page-13.jpg",
+      "/worksheets/math/page-14.jpg"
+    ],
+    "questions": [
+      {
+        "id": "m-1",
+        "number": 1,
+        "label": "原卷第 1 题",
+        "prompt": "请看左侧数学原卷第 1 题，选择正确选项。",
+        "page": 1,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": 2,
+        "explanation": "把一个多项式化成几个整式的积，才是因式分解。"
+      },
+      {
+        "id": "m-2",
+        "number": 2,
+        "label": "原卷第 2 题",
+        "prompt": "请看左侧数学原卷第 2 题，选择正确选项。",
+        "page": 1,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": 3,
+        "explanation": "利用平方差公式 x²−4=(x+2)(x−2)。"
+      },
+      {
+        "id": "m-3",
+        "number": 3,
+        "label": "原卷第 3 题",
+        "prompt": "请看左侧数学原卷第 3 题，选择正确选项。",
+        "page": 1,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": 3,
+        "explanation": "展开 (x−3)(x+2)=x²−x−6，对比一次项系数。"
+      },
+      {
+        "id": "m-4",
+        "number": 4,
+        "label": "原卷第 4 题",
+        "prompt": "请看左侧数学原卷第 4 题，选择正确选项。",
+        "page": 1,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": 3,
+        "explanation": "总面积 9a²+12ab+4b²=(3a+2b)²，边长为 3a+2b。"
+      },
+      {
+        "id": "m-5",
+        "number": 5,
+        "label": "原卷第 5 题",
+        "prompt": "请看左侧数学原卷第 5 题，选择正确选项。",
+        "page": 1,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": 1,
+        "explanation": "完全平方式一次项系数为 ±4，因此 m−5=±4。"
+      },
+      {
+        "id": "m-6",
+        "number": 6,
+        "label": "原卷第 6 题",
+        "prompt": "请看左侧数学原卷第 6 题，选择正确选项。",
+        "page": 1,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": 0,
+        "explanation": "先提公因式，再用公式；x²+64 在有理数范围不能继续分解。"
+      },
+      {
+        "id": "m-7",
+        "number": 7,
+        "label": "原卷第 7 题",
+        "prompt": "请看左侧数学原卷第 7 题，选择正确选项。",
+        "page": 1,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": 1,
+        "explanation": "分子整体变为原来的 27 倍，分母变为 3 倍，分式变为 9 倍。"
+      },
+      {
+        "id": "m-8",
+        "number": 8,
+        "label": "原卷第 8 题",
+        "prompt": "请看左侧数学原卷第 8 题，选择正确选项。本题选项续在下一页，请翻页查看。",
+        "page": 1,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": 2,
+        "explanation": "甲在分解分母时错误改变了符号，丁对分式的化简也不正确；乙、丙按前一步所给式子运算是正确的。正确结果为 1，故错误的是甲和丁。"
+      },
+      {
+        "id": "m-9",
+        "number": 9,
+        "label": "原卷第 9 题",
+        "prompt": "请看左侧数学原卷第 9 题，选择正确选项。",
+        "page": 2,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": 2,
+        "explanation": "0.00000000005=5×10⁻¹¹。科学记数法首项绝对值须在 1 到 10 之间。"
+      },
+      {
+        "id": "m-10",
+        "number": 10,
+        "label": "原卷第 10 题",
+        "prompt": "请看左侧数学原卷第 10 题，选择正确选项。",
+        "page": 2,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": 1,
+        "explanation": "设每包 x 本，原单价为 48/x，促销单价为 48/(x+3)，所以 48/(x+3)=0.8×48/x。只有乙所列方程正确。"
+      },
+      {
+        "id": "m-11",
+        "number": 11,
+        "label": "原卷第 11 题",
+        "prompt": "请看左侧数学原卷第 11 题，选择正确选项。",
+        "page": 2,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": 3,
+        "explanation": "步行时间为 3/x 小时，骑车为 3/(2.5x) 小时，相差 15/60 小时，故 3/x−3/(2.5x)=1/4。"
+      },
+      {
+        "id": "m-12",
+        "number": 12,
+        "label": "原卷第 12 题",
+        "prompt": "请看左侧数学原卷第 12 题，选择正确选项。",
+        "page": 2,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": 3,
+        "explanation": "同分母相减，保持分母不变，将分子相减后化简为 −1。注意减号作用于整个分子。"
+      },
+      {
+        "id": "m-13",
+        "number": 13,
+        "label": "原卷第 13 题",
+        "prompt": "请看左侧数学原卷第 13 题，选择正确选项。",
+        "page": 2,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": 2,
+        "explanation": "设修复 1 米木渠需 x 天，则石渠需 x+1 天。30 天内木渠比石渠多 5 米，方程为 30/x−30/(x+1)=5。"
+      },
+      {
+        "id": "m-14",
+        "number": 14,
+        "label": "原卷第 14 题",
+        "prompt": "请看左侧数学原卷第 14 题，选择正确选项。",
+        "page": 2,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": 1,
+        "explanation": "0.0000000018=1.8×10⁻⁹，小数点向右移动 9 位，指数为 −9。"
+      },
+      {
+        "id": "m-15",
+        "number": 15,
+        "label": "原卷第 15 题",
+        "prompt": "请看左侧数学原卷第 15 题，选择正确选项。本题选项续在下一页，请翻页查看。",
+        "page": 2,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": 1,
+        "explanation": "先将已知分式通分，得到 y−x=2xy，即 x−y=−2xy，再代入目标式并约分。完整式子见原卷解析。"
+      },
+      {
+        "id": "m-16",
+        "number": 16,
+        "label": "原卷第 16 题",
+        "prompt": "请看左侧数学原卷第 16 题，选择正确选项。",
+        "page": 3,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": 2,
+        "explanation": "第 n 次操作为 (m²+n+1)/(m+n)。①代入 n=6 正确；②令 (m²+2)/(m+1)=m 得 m=2；③第三次为 m−3+13/(m+3)，仅 m=10 得整数，故③错误，共两项正确。"
+      },
+      {
+        "id": "m-17",
+        "number": 17,
+        "label": "原卷第 17 题",
+        "prompt": "请看左侧数学原卷第 17 题，选择正确选项。",
+        "page": 3,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": 3,
+        "explanation": "分式有意义要求分母 x−1≠0，因此 x≠1。"
+      },
+      {
+        "id": "m-18",
+        "number": 18,
+        "label": "原卷第 18 题",
+        "prompt": "请看左侧数学原卷第 18 题，选择正确选项。",
+        "page": 3,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": 3,
+        "explanation": "去分母后得 (3−m)x=7。m=3 时整式方程无解；还需检查增根 x=3 和 x=−3，分别得 m=2/3 和 m=16/3。三种情况均无原方程的解。"
+      },
+      {
+        "id": "m-19",
+        "number": 19,
+        "label": "原卷第 19 题",
+        "prompt": "请看左侧数学原卷第 19 题，选择正确选项。",
+        "page": 3,
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answer": 1,
+        "explanation": "分母分解为 2(x+5) 与 (x+5)(x−5)，取系数最小公倍数及各因式最高次幂，最简公分母为 2(x+5)(x−5)。"
+      },
+      {
+        "id": "m-20",
+        "number": 20,
+        "label": "原卷第 20 题 · 解答题",
+        "prompt": "请保留计算过程。可输入文字、用 ^ 表示幂、/ 表示分式；提交后对照完整解析核对。",
+        "page": 3,
+        "options": [],
+        "reference": "(1) 2a(a+3)；(2) (5x+6y)(5x−6y)；(3) 2(x+3y)²；(4) (x+2)²(x−2)²。",
+        "explanation": "先提公因式，再使用平方差或完全平方公式；第 (4) 小题需继续分解 x²−4。完整步骤见原卷第 14 页。"
+      },
+      {
+        "id": "m-21",
+        "number": 21,
+        "label": "原卷第 21 题 · 解答题",
+        "prompt": "请保留计算过程。可输入文字、用 ^ 表示幂、/ 表示分式；提交后对照完整解析核对。",
+        "page": 3,
+        "options": [],
+        "reference": "(a−1)/a，原式定义域为 a≠0、1、−1。",
+        "explanation": "把除法改成乘以倒数，分解 a²−a=a(a−1)、a²−2a+1=(a−1)²，约分。原式两分母非零，且除数非零，因此 a≠0、1、−1。"
+      }
+    ]
+  }
+]

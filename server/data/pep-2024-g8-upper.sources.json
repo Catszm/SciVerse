@@ -1,0 +1,66 @@
+{
+  "receivedAt": "2026-11-20",
+  "bookConfirmedByUser": "八年级上册",
+  "files": [
+    {
+      "sourcePage": 111,
+      "fileName": "IMG20261120145331.jpg",
+      "sha256": "74a7fad73dd420508b6bed22278f09df6501d3b5df36eb01ee3cab8fd9f9a2f7"
+    },
+    {
+      "sourcePage": 112,
+      "fileName": "IMG20261120145336.jpg",
+      "sha256": "a80c689e712118d2fa06665171765c4fcd6c886671d8ddbc2469d74aa4709edd"
+    },
+    {
+      "sourcePage": 113,
+      "fileName": "IMG20261120145338.jpg",
+      "sha256": "e7e018dd412b71f1c5469b2b1b652225228e23e9d887922da3674cbffae4feaf"
+    },
+    {
+      "sourcePage": 114,
+      "fileName": "IMG20261120145342.jpg",
+      "sha256": "6268e115f2af4495280fce4832566898baf862c467b6cfb9c9be5dc8de80a6f5"
+    },
+    {
+      "sourcePage": 115,
+      "fileName": "IMG20261120145344.jpg",
+      "sha256": "9c1e3c5115a65d95bc13b9fd3cea70ea24325bfc6de0257d331fcfc5ab65bb84"
+    },
+    {
+      "sourcePage": 116,
+      "fileName": "IMG20261120145348.jpg",
+      "sha256": "bd4cdda9bb1e8d24fd492db61812dd5c5d720dd0009e56397248c9de13997911"
+    },
+    {
+      "sourcePage": 117,
+      "fileName": "IMG20261120145350.jpg",
+      "sha256": "bb24afbef343102f40bd040755f85fe3fbd51585aace3f64ea02bb0ba557a63a"
+    },
+    {
+      "sourcePage": 118,
+      "fileName": "IMG20261120145356.jpg",
+      "sha256": "5f424c80945d176e83b17b843630c3f2ff29441756fffbdce2f5e00fd042ac1f"
+    },
+    {
+      "sourcePage": 119,
+      "fileName": "IMG20261120145358.jpg",
+      "sha256": "519d7135ef2b3b13c2a46093f8d1dc660e062ec0ccd56f409ba20dc4bf6e124d"
+    },
+    {
+      "sourcePage": 120,
+      "fileName": "IMG20261120145401.jpg",
+      "sha256": "ef9345fb8c42f579a0d68a2cafcc29a671792b12ac6255cf85f90ef637a6f2ac"
+    },
+    {
+      "sourcePage": 121,
+      "fileName": "IMG20261120145403.jpg",
+      "sha256": "c70a17dd2c0e2b5d6404b9ac993674c6396915005e6f5a88507fbeaf3840a15c"
+    },
+    {
+      "sourcePage": 122,
+      "fileName": "IMG20261120145406.jpg",
+      "sha256": "2fe3b372121d4eb37bb28ec018fba1520a952dd5014e10e2abd13ec61c5bc332"
+    }
+  ]
+}
