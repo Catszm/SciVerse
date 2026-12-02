@@ -1,0 +1,157 @@
+{
+  "formData": null,
+  "sensorData": {
+    "data": [
+      {
+        "eqUID": "1566885052351",
+        "pageType": 2,
+        "windowRect": {
+          "x": 110.80972595214845,
+          "y": 131.5,
+          "width": 1255.8435607910155,
+          "height": 697
+        },
+        "min": false,
+        "expUID": 3,
+        "expData": {}
+      }
+    ]
+  },
+  "textPanel": {
+    "list": [
+      {
+        "title": "目的",
+        "data": "<p style=\"text-align:justify\"><span style=\"font-size:28px\"><span style=\"font-family:Calibri\"><span style=\"font-family:宋体\"><span style=\"font-family:宋体\">用</span>DIS<span style=\"font-family:宋体\">研究牛顿第三定律。</span></span></span></span></p>"
+      },
+      {
+        "title": "原理",
+        "data": "<p style=\"text-align:justify\"><span style=\"font-size:28px\"><span style=\"font-family:Calibri\"><span style=\"font-family:宋体\"><span style=\"font-family:宋体\">力的作用是相互的。</span></span></span></span></p>"
+      },
+      {
+        "title": "器材",
+        "data": "<p style=\"text-align:justify\"><span style=\"font-size:28px\"><span style=\"font-family:Calibri\"><span style=\"font-family:宋体\"><span style=\"color:#000000\"><span style=\"font-family:宋体\">力传感器</span></span></span></span></span></p>"
+      },
+      {
+        "title": "步骤",
+        "data": "<p style=\"text-align:justify\"><span style=\"font-size:28px\"><span style=\"font-family:Calibri\"><span style=\"font-family:宋体\"><span style=\"font-family:宋体\">1.点击表单中的</span>&ldquo;开始记录&rdquo;按钮；</span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:28px\"><span style=\"font-family:Calibri\"><span style=\"font-family:宋体\"><span style=\"font-family:宋体\">2.左右拖动力传感器，得到力传感器图线；</span></span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:28px\"><span style=\"font-family:Calibri\"><span style=\"font-family:宋体\"><span style=\"font-family:宋体\">3.点击</span>&ldquo;暂停记录&rdquo;按钮；</span></span></span></p>\n\n<p style=\"text-align:justify\"><span style=\"font-size:28px\"><span style=\"font-family:Calibri\"><span style=\"font-family:宋体\"><span style=\"font-family:宋体\">4.观察图线，得出结论。</span></span></span></span></p>"
+      },
+      {
+        "title": "器材",
+        "data": "<p style=\"text-align:justify\"><span style=\"font-size:28px\"><span style=\"font-family:Calibri\"><span style=\"background-color:#ffffff\"><span style=\"font-family:宋体\"><span style=\"color:#000000\"><span style=\"font-family:宋体\">相互作用的两个力大小相等，方向相反。</span></span></span></span></span></span></p>"
+      },
+      {
+        "title": "补充",
+        "data": "<p style=\"text-align:justify\"><span style=\"font-size:28px\"><span style=\"background-color:#ffffff\"><span style=\"font-family:Calibri\"><span style=\"background-color:#ffffff\"><span style=\"font-family:宋体\"><span style=\"color:#000000\"><span style=\"font-family:宋体\">两个物体之间的作用力和反作用力总是大小相等，方向相反，作用在同一条直线上。</span></span></span></span></span></span></span></p>"
+      }
+    ],
+    "x": 0,
+    "y": 0,
+    "width": 600,
+    "height": 600
+  },
+  "phyData": {
+    "properties": {
+      "data": {
+        "containsVipequ": false,
+        "version": 5,
+        "SHOWEQUVALUE": true,
+        "SHOW_FLAG_LABEL": true,
+        "VOLUME": 1,
+        "TAKE_SCREENSHOT": false,
+        "COMP_MESS": true,
+        "SENSING_AREA": true,
+        "BTN_NAME": true,
+        "RESOLUTION": 1,
+        "backgroundColorImg": {
+          "colors": { "direction": 2, "arr": ["#343941"] },
+          "textureSelected": -1
+        },
+        "dataArr": [
+          {
+            "uid": 1687168091351,
+            "classname": "SensorForce",
+            "cateid": "5",
+            "positionX": 0,
+            "positionY": 0,
+            "rotation": 4.71238898038469,
+            "loadLevel": 5,
+            "flabel1txt": "力传感器F1",
+            "notexture": "0",
+            "ismecJoint": false,
+            "isMechanics": true,
+            "thisX": 576.3795089410983,
+            "thisY": 4230.700153480307,
+            "fromEquTools": true,
+            "material": {
+              "density": 2.7,
+              "elasticity": 0.3,
+              "dynamicFriction": 0.5,
+              "staticFriction": 0.6,
+              "rollingFriction": 0.001
+            },
+            "transform": { "a": 1, "b": 0, "c": 0, "d": 1, "tx": 0, "ty": 0 },
+            "currentScale": { "x": 1, "y": 1 },
+            "posx": 576.3795089410983,
+            "posy": 4230.700153480307,
+            "lockDir": "水平向右",
+            "reversal": { "value": false },
+            "tiaoling": { "value": true }
+          },
+          {
+            "uid": 1687168091114,
+            "classname": "SensorForce",
+            "cateid": "5",
+            "positionX": 0,
+            "positionY": 0,
+            "rotation": 1.5707963267948966,
+            "loadLevel": 5,
+            "flabel1txt": "力传感器F2",
+            "notexture": "0",
+            "ismecJoint": false,
+            "isMechanics": true,
+            "thisX": 763.6683632547054,
+            "thisY": 4402.728531401484,
+            "fromEquTools": true,
+            "material": {
+              "density": 2.7,
+              "elasticity": 0.3,
+              "dynamicFriction": 0.5,
+              "staticFriction": 0.6,
+              "rollingFriction": 0.001
+            },
+            "transform": { "a": 1, "b": 0, "c": 0, "d": 1, "tx": 0, "ty": 0 },
+            "currentScale": { "x": 1, "y": 1 },
+            "posx": 763.6683632547054,
+            "posy": 4402.728531401484,
+            "lockDir": "水平向左",
+            "reversal": { "value": false },
+            "tiaoling": { "value": true }
+          }
+        ],
+        "view": {
+          "x": 986.7811883767067,
+          "y": -6937.627476571031,
+          "scaleX": 1.8028049605426766,
+          "scaleY": 1.8028049605426766
+        },
+        "confVer": "1.0.0",
+        "bigGlassData": [],
+        "moduleData": {
+          "ZULI_NUM": 9.8,
+          "napeWallW": 5000,
+          "GROUND_CC": 0.5,
+          "GROUND_ELASTIC": 0.5,
+          "SHOW_ZULI": false,
+          "SHOW_COORDINATE": false,
+          "isplay": true,
+          "TIME_RATE": 1
+        }
+      }
+    },
+    "dataVersion": 5,
+    "id": "1566885052336",
+    "DISComp": { "UID": "1566885052351" }
+  },
+  "seCompData": null,
+  "title": "用DIS研究牛顿第三定律"
+}

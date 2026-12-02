@@ -1,0 +1,51 @@
+.free-lab { padding:28px;min-width:0; }
+.free-heading { display:flex;justify-content:space-between;align-items:flex-start;gap:16px; }
+.free-heading h2 { font-size:26px;margin:4px 0 10px; }
+.free-heading p,.free-hint { color:var(--muted);font-size:14px;line-height:1.8; }
+.free-presets { display:flex;gap:8px;flex-wrap:wrap;padding:20px 0;border-bottom:1px solid var(--border);margin-bottom:15px; }
+.free-palette { display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin:14px 0; }
+.free-stage { background:linear-gradient(130deg,#102637,#173d47);border:1px solid #365362;border-radius:14px;overflow:hidden;margin:16px 0; }
+.free-circuit { display:block;width:100%;height:auto;touch-action:none; }
+.free-circuit text { font:15px 'Microsoft YaHei',sans-serif;fill:#d0e9ef; }
+.free-movable { cursor:grab;outline:none; }
+.free-movable:active { cursor:grabbing; }
+.free-movable:focus>rect { stroke:#fff;stroke-width:3px; }
+.free-terminal { cursor:crosshair;fill:#1b4053;stroke:#91e8f0;stroke-width:3px; }
+.free-terminal.active,.free-terminal:hover,.free-terminal:focus { fill:#f5c76c;stroke:#fff;outline:none; }
+.free-wire { cursor:pointer; }
+.free-wire:hover>path:last-child,.free-wire:focus>path:last-child { stroke:#ffc078; }
+.free-readings { display:flex;flex-wrap:wrap;gap:12px;margin:20px 0; }
+.free-readings>span { flex:1;background:var(--surface-soft);padding:14px;border-radius:10px;font-size:14px;color:var(--muted);min-width:120px; }
+.free-readings strong { display:block;font-size:21px;color:var(--text);margin-top:8px;font-variant-numeric:tabular-nums; }
+.free-inspector { padding:20px;background:var(--surface-soft);border:1px solid var(--border);border-radius:12px;margin:18px 0;min-width:0; }
+.free-inspector h3,.free-log h3 { font-size:17px;margin:0 0 16px; }
+.free-inspector p { font-size:14px;line-height:1.8; }
+.free-inspector label,.free-save label { display:block;font-size:14px;line-height:1.8;margin-bottom:16px; }
+.free-inspector input,.free-inspector select,.free-save input,.free-save textarea,.free-transfer select { display:block;max-width:100%;width:100%;border:1px solid var(--border);border-radius:8px;padding:10px;background:var(--surface-solid);color:var(--text);font:inherit;min-height:44px;margin:6px 0; }
+.free-inspector input[type=range] { accent-color:var(--accent-deep);padding:0; }
+.free-inspector>label { max-width:330px; }
+.free-inspector>.science-button { margin:0 9px 9px 0; }
+.free-beakers { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:16px;background:linear-gradient(130deg,#102637,#173d47);border-radius:14px;border:1px solid #365362; }
+.free-beaker { background:transparent;border:1px solid transparent;color:#d0e9ef;border-radius:10px;padding:8px;cursor:pointer;font:inherit;min-width:0; }
+.free-beaker.selected { border-color:#6bdae5;background:#245160; }
+.free-beaker svg { display:block;width:100%;max-height:230px; }
+.free-beaker svg text { font:14px 'Microsoft YaHei',sans-serif;fill:#d0e9ef; }
+.free-beaker strong,.free-beaker small { display:block;font-size:15px;line-height:1.8; }
+.free-beaker small { color:#accad3;font-size:13px; }
+.free-transfer { display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:20px; }
+.free-transfer label { min-width:160px; }
+.free-log { margin-top:24px; }
+.free-log ol { padding-left:22px;max-height:240px;overflow:auto;font-size:14px;line-height:2;color:var(--muted); }
+.free-microscopy { display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:20px;align-items:start; }
+.free-microscopy>.science-model-note { grid-column:1/-1; }
+.free-micro-view { display:block;width:100%;max-height:520px; }
+.free-micro-view text { font:16px 'Microsoft YaHei',sans-serif; }
+.free-microscopy .free-inspector { margin-top:14px; }
+.free-save { padding-top:24px;margin-top:24px;border-top:1px solid var(--border); }
+.science-actions { display:flex;gap:10px;flex-wrap:wrap; }
+.free-save textarea { resize:vertical; }
+.free-confirm { padding:18px;border:1px solid var(--accent-deep);border-radius:12px;background:var(--accent-soft);font-size:14px;line-height:1.8; }
+.free-confirm p { margin:0 0 14px; }
+.free-confirm button { margin:0 8px 8px 0; }
+@media(max-width:1000px) { .free-microscopy {grid-template-columns:1fr;} }
+@media(max-width:650px) { .free-lab {padding:18px;} .free-heading {display:block;} .free-heading>.science-chip {margin-bottom:12px;} .free-heading h2 {font-size:23px;} .free-presets {gap:7px;} .free-presets button {flex:1 1 42%;} .free-readings {gap:8px;} .free-readings>span {min-width:95px;padding:10px;} .free-readings strong {font-size:18px;} .free-beakers {grid-template-columns:repeat(2,minmax(0,1fr));padding:8px;gap:6px;} .free-inspector {padding:15px;} .free-palette .science-button {flex:1 1 40%;} .free-transfer {display:block;} .free-transfer label {min-width:0;} .free-transfer>.science-button {width:100%;} .free-save .science-actions>* {width:100%;} }

@@ -1,0 +1,26 @@
+[
+  {
+    "id": 68,
+    "name": "探究浮力的大小和排开液体所受重力的关系",
+    "dot": [
+      { "time": 0.03, "title": "测量小桶重力" },
+      { "time": 0.1, "title": "测量物体重力" },
+      { "time": 0.18, "title": "测量物体浸没水中所受拉力" },
+      { "time": 0.33, "title": "测量小桶和水总重力" },
+      { "time": 0.4, "title": "计算浮力" },
+      { "time": 0.47, "title": "重置液体体积改变物体类型重复操作" }
+    ],
+    "videoId": "2e97f5b1e9ca4894bb0ae59df908b02a",
+    "videoUrl": "video.nobook.com/original/workflow/26dac9a-16d614e2b62-0004-a982-c22-dc51d.mp4",
+    "videoM3u8": "https://video.nobook.com/2e97f5b1e9ca4894bb0ae59df908b02a/7d5889359c1f4b82b6c54ab5ed6893e7-df4012c39e997b819264c69416ff85ca-ld.m3u8",
+    "videoMp4": "https://video.nobook.com/2e97f5b1e9ca4894bb0ae59df908b02a/7d5889359c1f4b82b6c54ab5ed6893e7-5e2388c8963636d0679ccaedad1fc917-ld.mp4",
+    "thumbUrl": "https://imgcdn.nobook.com/img/20190924/201909245d89a4b48ac4f.png",
+    "more": "0.03+测量小桶重力\n0.10+测量物体重力\n0.18+测量物体浸没水中所受拉力\n0.33+测量小桶和水总重力\n0.40+计算浮力\n0.47+重置液体体积改变物体类型重复操作",
+    "cateId": 1,
+    "duration": 0,
+    "playInfo": null,
+    "createTime": 1569301720,
+    "updateTime": 0,
+    "pivot": { "experimentId": 3275, "videoIds": "68" }
+  }
+]

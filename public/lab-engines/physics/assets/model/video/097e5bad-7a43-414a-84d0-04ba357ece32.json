@@ -1,0 +1,24 @@
+[
+  {
+    "id": 62,
+    "name": "测量滑轮组的机械效率",
+    "dot": [
+      { "time": 0.01, "title": "测量拉力及滑轮、绳端移动距离" },
+      { "time": 0.19, "title": "增挂钩码，重复实验" },
+      { "time": 0.5, "title": "计算有用功、总功及机械效率" },
+      { "time": 1.16, "title": "分析数据，得出结论" }
+    ],
+    "videoId": "662ac51855c3405ea9c56b0faf68dd84",
+    "videoUrl": "video.nobook.com/original/workflow/49f0426-16d611cee2f-0004-a982-c22-dc51d.mp4",
+    "videoM3u8": "https://video.nobook.com/662ac51855c3405ea9c56b0faf68dd84/3dc2789d9aea4d7d9b75d800846db1e7-8f231c685d6f56b83cdc148d0907c5cf-ld.m3u8",
+    "videoMp4": "https://video.nobook.com/662ac51855c3405ea9c56b0faf68dd84/3dc2789d9aea4d7d9b75d800846db1e7-8577da6f7b3e09f5bdb73bc93df469c6-ld.mp4",
+    "thumbUrl": "https://imgcdn.nobook.com/img/20190924/201909245d8980469a5e7.png",
+    "more": "0.01+测量拉力及滑轮、绳端移动距离\n0.19+增挂钩码，重复实验\n0.50+计算有用功、总功及机械效率\n1.16+分析数据，得出结论",
+    "cateId": 1,
+    "duration": 0,
+    "playInfo": null,
+    "createTime": 1569292602,
+    "updateTime": 0,
+    "pivot": { "experimentId": 3278, "videoIds": "62" }
+  }
+]

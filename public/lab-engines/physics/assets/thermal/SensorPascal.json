@@ -1,0 +1,19 @@
+{
+  "frames": {
+    "SensorPascal/Bitmap 1": {
+      "frame": { "x": 2, "y": 2, "w": 526, "h": 187 },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 526, "h": 187 },
+      "sourceSize": { "w": 526, "h": 187 }
+    }
+  },
+  "meta": {
+    "app": "Adobe Animate",
+    "version": "22.0.5.191",
+    "image": "SensorPascal.png",
+    "format": "RGBA8888",
+    "size": { "w": 1024, "h": 256 },
+    "scale": "1"
+  }
+}

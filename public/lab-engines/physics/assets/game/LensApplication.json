@@ -1,0 +1,19 @@
+{
+  "frames": {
+    "LensApplication/Bitmap 5": {
+      "frame": { "x": 2, "y": 2, "w": 621, "h": 292 },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 621, "h": 292 },
+      "sourceSize": { "w": 621, "h": 292 }
+    }
+  },
+  "meta": {
+    "app": "Adobe Animate",
+    "version": "22.0.5.191",
+    "image": "LensApplication.png",
+    "format": "RGBA8888",
+    "size": { "w": 1024, "h": 512 },
+    "scale": "1"
+  }
+}

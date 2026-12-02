@@ -1,0 +1,7 @@
+{
+  "date": "2026-11-20",
+  "physicsScenes": 18,
+  "physicsDependencies": 7798,
+  "chemistryScenes": 1,
+  "notes": "Local standalone engines; no login UI, telemetry or vendor account APIs. Biology deferred."
+}

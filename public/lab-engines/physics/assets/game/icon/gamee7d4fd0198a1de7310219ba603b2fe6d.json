@@ -1,0 +1,19 @@
+﻿{
+  "frames": {
+    "LensApplication.png 实例 1": {
+      "frame": { "x": 0, "y": 0, "w": 80, "h": 80 },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 80, "h": 80 },
+      "sourceSize": { "w": 80, "h": 80 }
+    }
+  },
+  "meta": {
+    "app": "Adobe Animate",
+    "version": "22.0.5.191",
+    "image": "game.png",
+    "format": "RGBA8888",
+    "size": { "w": 128, "h": 128 },
+    "scale": "1"
+  }
+}

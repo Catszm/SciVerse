@@ -1,0 +1,442 @@
+{
+	"data": [
+		{
+			"title": "简单电路",
+			"imgUrl": "acd1e98655bc31905611518f72881b9e.png",
+			"contents": "acd1e98655bc31905611518f72881b9e",
+			"lan_key": "circuits.jddl",
+			"language_tag": "",
+			"category": []
+		},
+		{
+			"title": "局部短路",
+			"imgUrl": "6188fc9a19a1aa2bca97d9e472af9d1b.png",
+			"contents": "6188fc9a19a1aa2bca97d9e472af9d1b",
+			"lan_key": "circuits.jbdl",
+			"language_tag": "",
+			"category": []
+		},
+		{
+			"title": "用电流表测电流",
+			"imgUrl": "73222793897a0424254262e8c08a1304.png",
+			"contents": "73222793897a0424254262e8c08a1304",
+			"lan_key": "circuits.ydlbcdl",
+			"language_tag": "",
+			"category": []
+		},
+		{
+			"title": "滑动变阻器的使用",
+			"imgUrl": "16e9d2ab4110fdc61b42fc8ab5b0e1c5.png",
+			"contents": "16e9d2ab4110fdc61b42fc8ab5b0e1c5",
+			"lan_key": "circuits.hdbzqdsy",
+			"language_tag": "",
+			"category": []
+		},
+		{
+			"title": "串联电路",
+			"imgUrl": "9dd3333df9d297047da92086757f6931.png",
+			"contents": "9dd3333df9d297047da92086757f6931",
+			"lan_key": "circuits.cldl",
+			"language_tag": "",
+			"category": [
+				4
+			]
+		},
+		{
+			"title": "用电流表测串联电路电流",
+			"imgUrl": "facf2dde15c4cb7fe5d01d82f2204ecc.png",
+			"contents": "facf2dde15c4cb7fe5d01d82f2204ecc",
+			"lan_key": "circuits.ydlbccldldl",
+			"language_tag": "",
+			"category": [
+				4
+			]
+		},
+		{
+			"title": "并联电路",
+			"imgUrl": "3f77dc482686a0df20259278a87c072c.png",
+			"contents": "3f77dc482686a0df20259278a87c072c",
+			"lan_key": "circuits.bldl",
+			"language_tag": "",
+			"category": [
+				4
+			]
+		},
+		{
+			"title": "并联电路特点",
+			"imgUrl": "c7853f71a73900a87228425b4f5af553.png",
+			"contents": "c7853f71a73900a87228425b4f5af553",
+			"lan_key": "circuits.bldltd",
+			"language_tag": "",
+			"category": [
+				4
+			]
+		},
+		{
+			"title": "并联电路开关作用",
+			"imgUrl": "a50f65217d32113c88c0390877d0300e.png",
+			"contents": "a50f65217d32113c88c0390877d0300e",
+			"lan_key": "circuits.bldlkgzy",
+			"language_tag": "",
+			"category": [
+				4
+			]
+		},
+		{
+			"title": "滑动变阻器与电阻并联",
+			"imgUrl": "a53f140429b1b7bf8a69fb3416538580.png",
+			"contents": "a53f140429b1b7bf8a69fb3416538580",
+			"lan_key": "circuits.hdbzqydzbl",
+			"language_tag": "",
+			"category": [
+				4
+			]
+		},
+		{
+			"title": "电阻箱",
+			"imgUrl": "1c8b79fff008e1c70a5c4652f4955633.png",
+			"contents": "1c8b79fff008e1c70a5c4652f4955633",
+			"lan_key": "circuits.dzx",
+			"language_tag": "",
+			"category": [
+				4
+			]
+		},
+		{
+			"title": "电路分析",
+			"imgUrl": "18110d6a41193df13e928eb1f7085608.png",
+			"contents": "18110d6a41193df13e928eb1f7085608",
+			"lan_key": "circuits.dlfx",
+			"language_tag": "",
+			"category": [
+				4
+			]
+		},
+		{
+			"title": "电阻变化",
+			"imgUrl": "3ec5976e2340a1f9b45541806359beb3.png",
+			"contents": "3ec5976e2340a1f9b45541806359beb3",
+			"lan_key": "circuits.dzbh",
+			"language_tag": "",
+			"category": [
+				4
+			]
+		},
+		{
+			"title": "电路识别",
+			"imgUrl": "7ed835af1c63c87ae41c11630f13177e.png",
+			"contents": "7ed835af1c63c87ae41c11630f13177e",
+			"lan_key": "circuits.dlsb",
+			"language_tag": "",
+			"category": [
+				4
+			]
+		},
+		{
+			"title": "电路识别2",
+			"imgUrl": "6f34fb568f0975de5e9a56e5a86fa353.png",
+			"contents": "6f34fb568f0975de5e9a56e5a86fa353",
+			"lan_key": "circuits.dlsb2",
+			"language_tag": "",
+			"category": [
+				4
+			]
+		},
+		{
+			"title": "测量导体电流和电压",
+			"imgUrl": "ed7fe345cf209acc7333cb8a5cb1e041.png",
+			"contents": "ed7fe345cf209acc7333cb8a5cb1e041",
+			"lan_key": "circuits.cldtdlhdy",
+			"language_tag": "",
+			"category": [
+				1
+			]
+		},
+		{
+			"title": "描绘小灯泡伏安特性曲线",
+			"imgUrl": "bd7cd29c699ea329a6ad2a58bae4bb51.png",
+			"contents": "bd7cd29c699ea329a6ad2a58bae4bb51",
+			"lan_key": "circuits.mhxdpfatxqx",
+			"language_tag": "",
+			"category": [
+				1
+			]
+		},
+		{
+			"title": "研究路端电压",
+			"imgUrl": "c4e43c8a6c08c3e79af62d864cf68e0e.png",
+			"contents": "c4e43c8a6c08c3e79af62d864cf68e0e",
+			"lan_key": "circuits.yjlddy",
+			"language_tag": "",
+			"category": []
+		},
+		{
+			"title": "测电源电动势和内阻",
+			"imgUrl": "247fb1256aa2b3e0eda23397107e8498.png",
+			"contents": "247fb1256aa2b3e0eda23397107e8498",
+			"lan_key": "circuits.cdyddshnz",
+			"language_tag": "",
+			"category": []
+		},
+		{
+			"title": "欧姆定律应用",
+			"imgUrl": "19ee3a36cd054a480a9d64a920174135.png",
+			"contents": "19ee3a36cd054a480a9d64a920174135",
+			"lan_key": "circuits.omdlyy",
+			"language_tag": "",
+			"category": [
+				1
+			]
+		},
+		{
+			"title": "伏安法测电阻",
+			"imgUrl": "1f5d2e31dbead0bac893cae27216de48.png",
+			"contents": "1f5d2e31dbead0bac893cae27216de48",
+			"lan_key": "circuits.fafcdz",
+			"language_tag": "",
+			"category": [
+				1
+			]
+		},
+		{
+			"title": "伏阻法测电阻1",
+			"imgUrl": "eaaab3a52357a415994ed84ed7485578.png",
+			"contents": "eaaab3a52357a415994ed84ed7485578",
+			"lan_key": "circuits.fzfcdz",
+			"language_tag": "",
+			"category": [
+				1
+			]
+		},
+		{
+			"title": "伏阻法测电阻2",
+			"imgUrl": "657f16b5118f92290201060dccb16c37.png",
+			"contents": "657f16b5118f92290201060dccb16c37",
+			"lan_key": "circuits.fzfcdz2",
+			"language_tag": "",
+			"category": [
+				1
+			]
+		},
+		{
+			"title": "安阻法测电阻1",
+			"imgUrl": "5dab3c0e8ef9db503c81086a44c88b0d.png",
+			"contents": "5dab3c0e8ef9db503c81086a44c88b0d",
+			"lan_key": "circuits.azfcdz1",
+			"language_tag": "",
+			"category": [
+				1
+			]
+		},
+		{
+			"title": "安阻法测电阻2",
+			"imgUrl": "eef22bc8fdc22b6a71ef0c0956b3726a.png",
+			"contents": "eef22bc8fdc22b6a71ef0c0956b3726a",
+			"lan_key": "circuits.azfcdz2",
+			"language_tag": "",
+			"category": [
+				1
+			]
+		},
+		{
+			"title": "安阻法测电阻3",
+			"imgUrl": "9123c14b2faec486df3b96bec426fbdb.png",
+			"contents": "9123c14b2faec486df3b96bec426fbdb",
+			"lan_key": "circuits.azfcdz3",
+			"language_tag": "",
+			"category": [
+				1
+			]
+		},
+		{
+			"title": "双伏法测电阻",
+			"imgUrl": "610afa5b80ded460214a7dff6616b8a1.png",
+			"contents": "610afa5b80ded460214a7dff6616b8a1",
+			"lan_key": "circuits.sffcdz",
+			"language_tag": "",
+			"category": [
+				1
+			]
+		},
+		{
+			"title": "双安法测电阻1",
+			"imgUrl": "ab7ab19adb73f3555f68e755511a5339.png",
+			"contents": "ab7ab19adb73f3555f68e755511a5339",
+			"lan_key": "circuits.safcdz1",
+			"language_tag": "",
+			"category": [
+				1
+			]
+		},
+		{
+			"title": "双安法测电阻2",
+			"imgUrl": "d3d0d3444b3bd86c3256fcc61c8039e7.png",
+			"contents": "d3d0d3444b3bd86c3256fcc61c8039e7",
+			"lan_key": "circuits.safcdz2",
+			"language_tag": "",
+			"category": [
+				1
+			]
+		},
+		{
+			"title": "动态电路（1）",
+			"imgUrl": "dd699e83257cae866776a456b400edfc.png",
+			"contents": "dd699e83257cae866776a456b400edfc",
+			"lan_key": "circuits.dddl1",
+			"language_tag": "",
+			"category": [
+				2
+			]
+		},
+		{
+			"title": "动态电路（2）",
+			"imgUrl": "5e10f355276446d125782090aa6f1383.png",
+			"contents": "5e10f355276446d125782090aa6f1383",
+			"lan_key": "circuits.dddl2",
+			"language_tag": "",
+			"category": [
+				2
+			]
+		},
+		{
+			"title": "动态电路（3）",
+			"imgUrl": "abe97ae961bce23c16637682943d9a4f.png",
+			"contents": "abe97ae961bce23c16637682943d9a4f",
+			"lan_key": "circuits.dddl3",
+			"language_tag": "",
+			"category": [
+				2
+			]
+		},
+		{
+			"title": "动态电路（4）",
+			"imgUrl": "b66c6fdf385462a25b693b94eb7a07eb.png",
+			"contents": "b66c6fdf385462a25b693b94eb7a07eb",
+			"lan_key": "circuits.dtfx",
+			"language_tag": "",
+			"category": [
+				2
+			]
+		},
+		{
+			"title": "动态电路（5）",
+			"imgUrl": "0321b3d857a8d53e903d9ee416be4fc7.png",
+			"contents": "0321b3d857a8d53e903d9ee416be4fc7",
+			"lan_key": "circuits.dddl5",
+			"language_tag": "",
+			"category": [
+				2
+			]
+		},
+		{
+			"title": "动态电路（6）",
+			"imgUrl": "a7ec7bcdc868f553fbcf638d5fe668f0.png",
+			"contents": "a7ec7bcdc868f553fbcf638d5fe668f0",
+			"lan_key": "circuits.dddl6",
+			"language_tag": "",
+			"category": [
+				2
+			]
+		},
+		{
+			"title": "动态电路（7）",
+			"imgUrl": "65fcc334daa836cf41d7afa0031102bd.png",
+			"contents": "65fcc334daa836cf41d7afa0031102bd",
+			"lan_key": "circuits.dddl7",
+			"language_tag": "",
+			"category": [
+				2
+			]
+		},
+		{
+			"title": "动态电路（8）",
+			"imgUrl": "4f40cb6ec6a87a9233fc832e96eb3e3c.png",
+			"contents": "4f40cb6ec6a87a9233fc832e96eb3e3c",
+			"lan_key": "circuits.dddl8",
+			"language_tag": "",
+			"category": [
+				2
+			]
+		},
+		{
+			"title": "玩具警车",
+			"imgUrl": "2474a7ccb865be804a3d01f170377cfd.png",
+			"contents": "2474a7ccb865be804a3d01f170377cfd",
+			"lan_key": "circuits.wjjc",
+			"language_tag": "",
+			"category": [
+				3
+			]
+		},
+		{
+			"title": "答题电路",
+			"imgUrl": "289d645835fcdf043691bb1f9503b46e.png",
+			"contents": "289d645835fcdf043691bb1f9503b46e",
+			"lan_key": "circuits.dtdl",
+			"language_tag": "zh",
+			"category": [
+				3
+			]
+		},
+		{
+			"title": "病房呼叫电路",
+			"imgUrl": "215bcfc02c0257b7c58c03fb4919cd39.png",
+			"contents": "215bcfc02c0257b7c58c03fb4919cd39",
+			"lan_key": "circuits.bchjdl",
+			"language_tag": "zh",
+			"category": [
+				3
+			]
+		},
+		{
+			"title": "声控灯电路",
+			"imgUrl": "0058c0257277b9e7434fa307f73faaf1.png",
+			"contents": "0058c0257277b9e7434fa307f73faaf1",
+			"lan_key": "circuits.skddl",
+			"language_tag": "zh",
+			"category": [
+				3
+			]
+		},
+		{
+			"title": "养牛场电路",
+			"imgUrl": "ca26f9faf61f541a7be84b248f279eb0.png",
+			"contents": "ca26f9faf61f541a7be84b248f279eb0",
+			"lan_key": "circuits.yncdl",
+			"language_tag": "zh",
+			"category": [
+				3
+			]
+		},
+		{
+			"title": "吹风机电路",
+			"imgUrl": "d7506c07008c95b377e017abacf39639.png",
+			"contents": "d7506c07008c95b377e017abacf39639",
+			"lan_key": "circuits.cfjdl",
+			"language_tag": "zh",
+			"category": [
+				3
+			]
+		},
+		{
+			"title": "床头灯控制电路",
+			"imgUrl": "ed57cbd5549c6373cf7786f9b0857db2.png",
+			"contents": "ed57cbd5549c6373cf7786f9b0857db2",
+			"lan_key": "circuits.ctdkzdl",
+			"language_tag": "zh",
+			"category": [
+				3
+			]
+		},
+		{
+			"title": "酒精测试仪原理",
+			"imgUrl": "c71105af898247f99ba366592c5c70b4.png",
+			"contents": "c71105af898247f99ba366592c5c70b4",
+			"lan_key": "circuits.jzcsyyl",
+			"language_tag": "zh",
+			"category": [
+				3
+			]
+		}
+	]
+}

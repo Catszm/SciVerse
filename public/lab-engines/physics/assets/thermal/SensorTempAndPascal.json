@@ -1,0 +1,19 @@
+{
+  "frames": {
+    "SensorTempAndPascal/Bitmap 1.png": {
+      "frame": { "x": 2, "y": 2, "w": 673, "h": 1614 },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": { "x": 0, "y": 0, "w": 673, "h": 1614 },
+      "sourceSize": { "w": 673, "h": 1614 }
+    }
+  },
+  "meta": {
+    "app": "Adobe Animate",
+    "version": "22.0.5.191",
+    "image": "SensorTempAndPascal.png",
+    "format": "RGBA8888",
+    "size": { "w": 1024, "h": 2048 },
+    "scale": "1"
+  }
+}

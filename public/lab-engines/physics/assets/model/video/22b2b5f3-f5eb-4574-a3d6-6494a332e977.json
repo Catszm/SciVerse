@@ -1,0 +1,24 @@
+[
+  {
+    "id": 34,
+    "name": "探究杠杆平衡条件",
+    "dot": [
+      { "time": "0.03", "title": "调节杠杆水平平衡" },
+      { "time": "0.06", "title": "探究杠杆平衡条件" },
+      { "time": "0.28", "title": "改变钩码个数再做一次" },
+      { "time": "0.43", "title": "得到杠杆平衡条件" }
+    ],
+    "videoId": "54a27d6cedb143e1b6cdf3505a21d987",
+    "videoUrl": "video.nobook.com/original/workflow/20d41c4b-16ce1448683-0004-a982-c22-dc51d.mp4",
+    "videoM3u8": "https://video.nobook.com/54a27d6cedb143e1b6cdf3505a21d987/848f7629fa084fbeae624a5299d99143-bf46b1ce469eb3cffd50b437a95d677b-ld.m3u8",
+    "videoMp4": "https://video.nobook.com/54a27d6cedb143e1b6cdf3505a21d987/848f7629fa084fbeae624a5299d99143-c927f2260c0505208e8adbd9174021f4-ld.mp4",
+    "thumbUrl": "https://imgcdn.nobook.com/img/20190830/201908305d688ee2563e6.png",
+    "more": "0.03+调节杠杆水平平衡\n0.06+探究杠杆平衡条件\n0.28+改变钩码个数再做一次\n0.43+得到杠杆平衡条件",
+    "cateId": 1,
+    "duration": 0,
+    "playInfo": null,
+    "createTime": 1567147473,
+    "updateTime": 0,
+    "pivot": { "experimentId": 3279, "videoIds": "34" }
+  }
+]
