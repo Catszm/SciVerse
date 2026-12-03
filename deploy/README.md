@@ -43,6 +43,13 @@ HTTPS 全站生效后再启用 Secure Cookie。修改后重新运行 `deploy/sta
 HTTPS 域名登录使用 Secure Cookie；私有局域网 HTTP 入口由 Nginx 调整 Cookie，可正常保留登录。公网使用 HTTPS 域名。
 不需要开放后端 API 的端口。首次安装应由站长在内网完成后再开放公网。
 
+## 加载优化
+
+页面按需加载，首页背景使用 WebP；Nginx 对脚本、样式与 JSON 开启 gzip。
+实验引擎的脚本使用 defer，保持执行顺序并并行下载。器材资源缓存 1 天，入口与适配脚本每次校验更新。
+PNG 器材贴图可提供无损 WebP 旁路文件，支持 WebP 的浏览器自动使用，其他浏览器仍使用原 PNG。
+需要重新生成时安装 Pillow 并运行 `python scripts/optimize-lab-images.py`，再执行 `npm run build`。
+
 ## 更新与备份
 
 新发布放入独立发布目录，再运行其 `deploy/start.sh`。

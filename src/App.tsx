@@ -1,16 +1,19 @@
-import { useEffect } from 'react';
-import { AccountPage } from './auth/AccountPage';
-import { PaperPage as EnglishPage } from './english/PaperPage';
-import { WorksheetPage } from './english/WorksheetPage';
+import { lazy, Suspense, useEffect } from 'react';
 import { api } from './auth/api';
 import { useState, createContext, useContext } from 'react';
-import { AssistantPage, AdminPage, type SiteConfig } from './tools/ToolPages';
-import { SciencePage } from './science/SciencePage';
+import type { SiteConfig } from './tools/ToolPages';
 import { useAuth } from './auth/AuthProvider';
 import { Link, NavLink, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { SubjectIcon } from './components/SubjectIcon';
 import { assistantSubject, subjects, type Subject } from './data/subjects';
 import { useTheme } from './theme/ThemeProvider';
+
+const AccountPage = lazy(() => import('./auth/AccountPage').then(m => ({default: m.AccountPage})));
+const EnglishPage = lazy(() => import('./english/PaperPage').then(m => ({default: m.PaperPage})));
+const WorksheetPage = lazy(() => import('./english/WorksheetPage').then(m => ({default: m.WorksheetPage})));
+const SciencePage = lazy(() => import('./science/SciencePage').then(m => ({default: m.SciencePage})));
+const AssistantPage = lazy(() => import('./tools/ToolPages').then(m => ({default: m.AssistantPage})));
+const AdminPage = lazy(() => import('./tools/ToolPages').then(m => ({default: m.AdminPage})));
 
 const allDestinations = [...subjects, assistantSubject];
 const SiteContext=createContext<Partial<SiteConfig>>({});
@@ -132,6 +135,6 @@ export function App() {
   const [config,setConfig]=useState<Partial<SiteConfig>>({});
   const location=useLocation();
   useEffect(()=>{api<SiteConfig>('/site').then(setConfig).catch(()=>{})},[location.pathname]);
-  return <SiteContext.Provider value={config}><div style={config.homeBackground?{'--home-background':`url("${config.homeBackground}")`} as React.CSSProperties:undefined}><Shell><Routes><Route path="/" element={<Home />} /><Route path="/english" element={<EnglishPage/>}/><Route path="/practice" element={<WorksheetPage/>}/>{configuredSubjects(config).filter(subject=>subject.id!=='english').map((subject) => <Route key={subject.id} path={subject.path} element={['physics','chemistry','biology'].includes(subject.id)?<SciencePage subject={subject}/>:<SubjectPage subject={subject} />} />)}<Route path="/assistant" element={<AssistantPage />} /><Route path="/admin" element={<AdminPage />} /><Route path="/account" element={<AccountPage />} /><Route path="/home" element={<Navigate to="/" replace />} /><Route path="*" element={<NotFound />} /></Routes></Shell></div></SiteContext.Provider>;
+  return <SiteContext.Provider value={config}><div style={config.homeBackground?{'--home-background':`url("${config.homeBackground === '/images/lab-museum.png' ? '/images/lab-museum.webp' : config.homeBackground}")`} as React.CSSProperties:undefined}><Shell><Suspense fallback={<section className="panel simple-panel" role="status">正在打开学习空间…</section>}><Routes><Route path="/" element={<Home />} /><Route path="/english" element={<EnglishPage/>}/><Route path="/practice" element={<WorksheetPage/>}/>{configuredSubjects(config).filter(subject=>subject.id!=='english').map((subject) => <Route key={subject.id} path={subject.path} element={['physics','chemistry','biology'].includes(subject.id)?<SciencePage subject={subject}/>:<SubjectPage subject={subject} />} />)}<Route path="/assistant" element={<AssistantPage />} /><Route path="/admin" element={<AdminPage />} /><Route path="/account" element={<AccountPage />} /><Route path="/home" element={<Navigate to="/" replace />} /><Route path="*" element={<NotFound />} /></Routes></Suspense></Shell></div></SiteContext.Provider>;
 }
 
